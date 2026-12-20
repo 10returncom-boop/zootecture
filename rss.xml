@@ -1,18 +1,1276 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>ZooTecture 入梯毛孩</title>
+    <title>ZooTecture 入梯空間</title>
     <link>https://zootecture.com</link>
     <description>專業寵物知識部落格，涵蓋寵物健康、行為訓練、空間規劃、品種介紹等全方位內容，與毛孩共創美好生活。</description>
     <language>zh-Hant</language>
-    <copyright>Copyright 2026 ZooTecture 入梯毛孩</copyright>
+    <copyright>Copyright 2026 ZooTecture 入梯空間</copyright>
     <lastBuildDate>Thu, 27 Aug 2026 17:52:06 +0800</lastBuildDate>
     <atom:link href="https://zootecture.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://zootecture.com/images/logo.webp</url>
-      <title>ZooTecture 入梯毛孩</title>
+      <title>ZooTecture 入梯空間</title>
       <link>https://zootecture.com</link>
     </image>
+<!-- VNEW-START -->
+  <item>
+    <title><![CDATA[寵物宅改造五步驟：從動線到收納的實際順序]]></title>
+    <link>https://zootecture.com/posts/pet-space-renovation-steps.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-space-renovation-steps.html</guid>
+    <pubDate>Mon, 15 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[寵物宅裝修最怕順序錯，做完才發現砂盆沒地方放。這篇用兩張表整理五個改造步驟、各步驟的重點與常見失誤。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪盯著空氣看：視力、聽力與狩獵本能的科學解釋]]></title>
+    <link>https://zootecture.com/posts/cat-staring-science.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-staring-science.html</guid>
+    <pubDate>Sat, 25 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓常盯著某個空點看很久，甚至突然撲過去。這篇用兩張表解釋貓的視覺、聽覺與狩獵本能，並說明什麼情況需要留意。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓為什麼不喜歡被直視？慢眨眼才是牠的告白]]></title>
+    <link>https://zootecture.com/posts/cat-gaze-trust-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-gaze-trust-guide.html</guid>
+    <pubDate>Sat, 07 Feb 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪教育]]></category>
+    <description><![CDATA[直視對貓是壓力訊號，緩慢眨眼才是信任。這篇用兩張表說明眼神溝通的原則、慢眨眼的練習方式與常見誤解。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[寵物空間設計三原則：安全、順寵、可持續]]></title>
+    <link>https://zootecture.com/posts/pet-space-three-principles.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-space-three-principles.html</guid>
+    <pubDate>Tue, 16 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[好的寵物空間不是好看，是安全、順著天性、能長期維持。這篇用兩張表拆解三個原則與對應做法，適合裝修前或租屋族參考。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[寄生蟲預防怎麼安排？環境、外出與例行檢查的完整節奏]]></title>
+    <link>https://zootecture.com/posts/pet-parasite-prevention.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-parasite-prevention.html</guid>
+    <pubDate>Sun, 23 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[預防寄生蟲不只靠產品，環境與外出習慣同樣關鍵。這篇用兩張表整理居家環境、外出回家流程與例行檢查安排，並說明何時該諮詢獸醫。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[「我是不是害了牠？」飼主罪惡感的五個來源與鬆綁方式]]></title>
+    <link>https://zootecture.com/posts/pet-owner-guilt-relief.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-owner-guilt-relief.html</guid>
+    <pubDate>Tue, 16 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[毛孩生病或行為出問題時，飼主常陷入自責。這篇用兩張表整理五個罪惡感來源、可執行的鬆綁做法與求助時機，幫你把自責換成行動。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[台灣潮濕怎麼顧皮膚？五個環境指標與每日做法]]></title>
+    <link>https://zootecture.com/posts/pet-humidity-skin-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-humidity-skin-care.html</guid>
+    <pubDate>Sat, 29 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[潮濕是台灣毛孩皮膚狀況反覆的主因之一。這篇用兩張表整理五個環境指標、每日擦乾流程與居家除濕安排，並說明何時該就醫。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[腸胃保健怎麼做？從餵食節奏到觀察紀錄的四件事]]></title>
+    <link>https://zootecture.com/posts/pet-gut-health-routine.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-gut-health-routine.html</guid>
+    <pubDate>Wed, 26 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[軟便、食慾起伏常與餵食節奏、換食方式與環境壓力有關。這篇用兩張表整理四項日常做法與觀察紀錄方式，並說明就醫時機。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[狗看到機車就暴衝？四週減敏訓練的完整步驟]]></title>
+    <link>https://zootecture.com/posts/dog-scooter-desensitization.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-scooter-desensitization.html</guid>
+    <pubDate>Fri, 12 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[台灣巷弄機車密集，很多狗對機車過度反應。這篇用兩張表說明反應成因、四週減敏步驟與散步路線安排，幫你安全地降低刺激。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[柴犬皮膚反覆出狀況？從環境與飲食找到三個關鍵]]></title>
+    <link>https://zootecture.com/posts/shiba-skin-care-diet.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/shiba-skin-care-diet.html</guid>
+    <pubDate>Fri, 31 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[柴犬皮膚容易因潮濕、飲食與清潔習慣出現反覆狀況。這篇用兩張表整理環境、飲食與日常照護的可調整項目，並說明何時該就醫。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[在台灣養布偶貓前，先看這六件事]]></title>
+    <link>https://zootecture.com/posts/ragdoll-buying-guide-taiwan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/ragdoll-buying-guide-taiwan.html</guid>
+    <pubDate>Mon, 01 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[布偶貓價格高、長毛難整理、社交需求強。這篇用兩張表整理購買前該確認的來源、預算、照護負擔與常見話術，幫你做出不後悔的決定。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[家有毛孩怎麼清？五類清潔用品的選擇與使用順序]]></title>
+    <link>https://zootecture.com/posts/pet-safe-cleaning-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-safe-cleaning-guide.html</guid>
+    <pubDate>Sat, 19 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[清潔劑殘留、香氛與地板濕滑，都是毛孩日常的隱形風險。這篇用兩張表整理五類清潔用品的選擇原則、使用順序與安全做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪掉毛很多是正常嗎？五個判斷指標與居家做法]]></title>
+    <link>https://zootecture.com/posts/cat-excessive-shedding-check.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-excessive-shedding-check.html</guid>
+    <pubDate>Sat, 05 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[換毛季掉毛正常，但異常掉毛要看分布、皮膚與行為。這篇用兩張表整理五個判斷指標、居家照護與就醫時機。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[棄養的五個真實原因：不是不愛，是撐不住]]></title>
+    <link>https://zootecture.com/posts/cat-abandonment-reasons.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-abandonment-reasons.html</guid>
+    <pubDate>Fri, 29 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[棄養很少是單一原因，多半是經濟、居住、行為與支持系統同時出問題。這篇用兩張表整理五個常見原因與事前可做的準備，並提供求助方向。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短在台灣的十個現實：氣候、掉毛、體重與房東]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-10-facts-taiwan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-10-facts-taiwan.html</guid>
+    <pubDate>Wed, 10 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短在台灣很受歡迎，但潮濕、掉毛、體重與租屋限制都是現實問題。這篇用兩張表整理十個在地觀察與對應做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[布偶貓真的像布娃娃嗎？個性、黏人程度與照護現實]]></title>
+    <link>https://zootecture.com/posts/ragdoll-personality-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/ragdoll-personality-guide.html</guid>
+    <pubDate>Thu, 09 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[布偶貓以溫順、黏人、抱起來鬆軟聞名，但牠需要更多梳毛與陪伴。這篇用兩張表整理個性特質、照護負擔與常見誤解。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[讀懂毛孩的行為邏輯：五個步驟找出問題的真正原因]]></title>
+    <link>https://zootecture.com/posts/pet-behavior-logic-decoding.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-behavior-logic-decoding.html</guid>
+    <pubDate>Wed, 03 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[亂尿、破壞、吠叫，行為只是結果。這篇用兩張表提供五步分析流程，幫你從事件、環境與需求找出真正原因，再對應處理方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓尾巴角度圖解：五種高度與速度的完整判讀]]></title>
+    <link>https://zootecture.com/posts/cat-tail-position-chart.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-tail-position-chart.html</guid>
+    <pubDate>Thu, 24 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪教育]]></category>
+    <description><![CDATA[尾巴是貓最容易讀的訊號，但角度與速度要一起看。這篇用兩張表整理五種尾巴高度、三種擺動速度與對應含義。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪半夜暴衝怎麼辦？三個調整救回你的睡眠]]></title>
+    <link>https://zootecture.com/posts/cat-night-zoomies-sleep.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-night-zoomies-sleep.html</guid>
+    <pubDate>Fri, 12 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪教育]]></category>
+    <description><![CDATA[半夜三點，家裡像有賽馬。貓的夜間暴衝有原因，也有解法。這篇用兩張表整理暴衝類型、誘因與三週調整計畫。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪踩奶的真正原因：本能、安定與三個回應方式]]></title>
+    <link>https://zootecture.com/posts/cat-kneading-ritual-meaning.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-kneading-ritual-meaning.html</guid>
+    <pubDate>Tue, 18 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓在被子、腿上踩來踩去，是幼貓本能的殘留。這篇用兩張表說明踩奶的原因、不同情境的含義與被踩痛時的處理方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[橘白英短為什麼特別受歡迎？花色、個性與挑選重點]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-orange-white.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-orange-white.html</guid>
+    <pubDate>Tue, 07 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[橘白英短結合了英短的圓潤與橘貓的討喜，是台灣熱門選項。這篇用兩張表整理花色分布、個性觀察與挑選時該注意的細節。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短冷知識十則：圓臉之外，你可能不知道的事]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-little-known-facts.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-little-known-facts.html</guid>
+    <pubDate>Thu, 15 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短不只圓臉與胖腮，牠的骨架、被毛結構、發育速度與叫聲都有特色。這篇整理十則冷知識，用兩張表帶你重新認識這個品種。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短健康檢查表：十個每週要看的部位與頻率]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-health-checklist.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-health-checklist.html</guid>
+    <pubDate>Sat, 17 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[英短骨架厚、易胖、底絨密，需要固定的居家檢查。這篇用兩張表列出十個檢查部位、每週頻率與異常徵兆，幫你提早發現變化。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短飲食與體重管理：從熱量到餵食節奏的完整做法]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-diet-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-diet-care.html</guid>
+    <pubDate>Tue, 13 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[英短食慾好、代謝偏慢、骨架厚重，最容易在不知不覺中過重。這篇用兩張表整理熱量估算、餵食節奏與體重監控方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短的十個日常小習慣：牠的溫柔都藏在細節裡]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-daily-habits.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-daily-habits.html</guid>
+    <pubDate>Wed, 14 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短的日常有很多固定儀式：固定位置、固定時段、固定順序。這篇整理十個常見習慣與背後原因，幫你讀懂牠看似淡定的日常。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短十個萌行為的真實含義：從跟廁所到踩被子]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-cute-behaviors.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-cute-behaviors.html</guid>
+    <pubDate>Tue, 11 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短看似淡定，其實有一堆固定小動作。這篇解讀十個常見萌行為背後的社交、領域與安定需求，並教你怎麼回應最合適。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短在台灣怎麼養？氣候、空間與預算的完整評估]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-breed-profile-taiwan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-breed-profile-taiwan.html</guid>
+    <pubDate>Thu, 16 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短在台灣是熱門品種，但潮濕氣候、小宅空間與照護預算都需要先想清楚。這篇用兩張表做完整評估，並給出實際的飼養規劃。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[玩具多久該丟？五項安全檢查與淘汰標準]]></title>
+    <link>https://zootecture.com/posts/pet-toy-safety-inspection.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-toy-safety-inspection.html</guid>
+    <pubDate>Fri, 09 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[玩具破損、掉棉、藏細菌，是最常被忽略的風險。這篇用兩張表列出五項檢查重點、各材質壽命與淘汰時機，幫你建立每月檢查習慣。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[玩具分四類才買得對：狩獵、啃咬、益智、陪伴]]></title>
+    <link>https://zootecture.com/posts/pet-toy-category-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-toy-category-guide.html</guid>
+    <pubDate>Thu, 01 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[玩具買一堆卻沒興趣，通常是因為沒有分類。這篇用兩張表把玩具分成四大類，說明各類用途、挑選重點與每日搭配方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[檢查都正常卻一直有狀況？壓力在身體留下的五種訊號]]></title>
+    <link>https://zootecture.com/posts/pet-stress-body-signals.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-stress-body-signals.html</guid>
+    <pubDate>Sat, 03 Jan 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[貓狗在壓力下常出現腸胃不穩、掉毛、反覆舔舐等狀況，檢查卻找不到明顯原因。這篇用兩張表整理五種壓力訊號與居家調整方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[新成員來了，舊毛孩開始亂尿：多寵家庭的退化行為怎麼處理]]></title>
+    <link>https://zootecture.com/posts/multi-pet-old-pet-regression.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/multi-pet-old-pet-regression.html</guid>
+    <pubDate>Tue, 16 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[家裡增加新貓或新狗後，原本穩定的舊毛孩可能出現亂尿、躲藏、不吃飯。這篇用兩張表解析退化行為的原因與分階段修復做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[你家的貓是「地面求生者」還是「天空之神」？垂直自信自我檢測]]></title>
+    <link>https://zootecture.com/posts/cat-vertical-confidence-check.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-vertical-confidence-check.html</guid>
+    <pubDate>Fri, 12 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓對高度的使用方式，能反映牠的安全感。這篇用兩張表帶你做垂直自信檢測，判斷家中的高度配置是否足夠，並給出改善順序。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[換毛季怎麼梳？三把梳子＋每天十分鐘的除毛流程]]></title>
+    <link>https://zootecture.com/posts/cat-shedding-season-tools.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-shedding-season-tools.html</guid>
+    <pubDate>Sat, 10 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[換毛季貓咪掉毛量倍增，梳錯工具反而拉扯皮膚。這篇用兩張表對照三種梳子的用途、每日流程與環境除毛做法，讓家裡少一半毛。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[20 個貓狗冷知識：從鼻子紋路到睡眠時數，一次看懂]]></title>
+    <link>https://zootecture.com/posts/pet-trivia-20-list.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-trivia-20-list.html</guid>
+    <pubDate>Fri, 19 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[貓狗的鼻子紋路像指紋、狗做夢會抽動、貓一天睡十幾小時。這篇整理 20 個有趣又好用的冷知識，用兩張表分類，讓你更懂牠們的身體與行為。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[新手飼主 30 項基礎檢查清單：從第一天到第一年]]></title>
+    <link>https://zootecture.com/posts/pet-basics-30-checklist.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-basics-30-checklist.html</guid>
+    <pubDate>Fri, 14 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[養貓養狗該準備什麼？這篇把 30 項基礎整理成四個階段清單，用兩張表對照必備項目、常見遺漏與時間點，讓新手不會漏掉關鍵事。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[一顆毛球就能救空間焦慮？用遊戲重新安排人貓互動]]></title>
+    <link>https://zootecture.com/posts/pet-ball-play-space-anxiety.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-ball-play-space-anxiety.html</guid>
+    <pubDate>Thu, 30 Apr 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[空間不足帶來的焦慮，有時不是靠改造，而是靠互動節奏解決。這篇用兩張表說明遊戲如何補足空間，並給出每天 15 分鐘的可執行方案。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[別用養狗的方式養貓：七個根本差異與常見錯誤]]></title>
+    <link>https://zootecture.com/posts/cat-vs-dog-living-difference.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-vs-dog-living-difference.html</guid>
+    <pubDate>Thu, 17 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[很多人把狗的那套訓練與相處方式套在貓身上，結果兩邊都挫折。這篇用兩張表整理貓狗在動機、獎勵、空間與互動上的七個根本差異。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪 10 個隱藏訊號：蹭人、呼嚕、慢慢眨眼到底在說什麼]]></title>
+    <link>https://zootecture.com/posts/cat-secret-signals-10.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-secret-signals-10.html</guid>
+    <pubDate>Wed, 17 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓的溝通藏在細節裡：尾巴角度、耳朵方向、眨眼速度、呼嚕時機。這篇用兩張表整理 10 個常見訊號的真正含義，幫你減少誤判。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓為什麼愛咬紙箱？從狩獵、磨牙到壓力釋放的三種原因]]></title>
+    <link>https://zootecture.com/posts/cat-cardboard-biting.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-cardboard-biting.html</guid>
+    <pubDate>Sun, 10 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓咬紙箱不只是愛玩，可能與狩獵本能、換牙、壓力或纖維需求有關。這篇用兩張表分辨原因與對應做法，並提醒什麼情況該留意。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[山東獅子貓（臨清獅貓）介紹：異色瞳、長毛與少見的古老品種]]></title>
+    <link>https://zootecture.com/posts/shandong-lion-cat-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/shandong-lion-cat-guide.html</guid>
+    <pubDate>Sat, 15 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[山東獅子貓是中國古老長毛品種，常見異色瞳與蓬鬆被毛。這篇用兩張表整理外觀特徵、照護負擔與在台灣飼養的實際考量，適合想認識少見品種的人。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[為什麼越來越多人養毛孩不生小孩？從數字看台灣家庭結構的改變]]></title>
+    <link>https://zootecture.com/posts/pet-parenting-trend-taiwan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-parenting-trend-taiwan.html</guid>
+    <pubDate>Thu, 30 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[台灣犬貓登記數已超過新生兒，這不只是流行，是家庭結構的改變。這篇用兩張表整理數字變化、飼主型態與隨之而來的責任，並談這種選擇的現實面。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[從郎世寧《十駿犬》到法藍瓷：寵物藝術裡的東西方相遇]]></title>
+    <link>https://zootecture.com/posts/pet-art-imperial-painting.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-art-imperial-painting.html</guid>
+    <pubDate>Thu, 06 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物藝術]]></category>
+    <description><![CDATA[郎世寧以西方寫實技法畫中國宮廷名犬，法藍瓷則把平面畫作轉成立體瓷藝。這篇用兩張表比較東西方寵物藝術的表現方式，並談毛孩形象如何進入家居。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[不花大錢也能做貓豪宅：三種預算的空間升級順序]]></title>
+    <link>https://zootecture.com/posts/cat-luxury-space-budget.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-luxury-space-budget.html</guid>
+    <pubDate>Mon, 23 Feb 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓咪空間不需要昂貴裝潢，需要的是正確順序。這篇用兩張表把預算分成三個級距，並列出每個級距最值得先做的項目與實際花費。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓為什麼咬人？從玩耍、撫摸到恐懼的四種咬與應對]]></title>
+    <link>https://zootecture.com/posts/cat-biting-emotion-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-biting-emotion-guide.html</guid>
+    <pubDate>Thu, 02 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓咬人的原因完全不同：玩耍性咬、撫摸過度、轉移性攻擊、恐懼防禦。這篇用兩張表分辨四種咬的時機與身體訊號，並給出對應處理方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短還是美短？從臉型、體態到個性的七個分辨重點]]></title>
+    <link>https://zootecture.com/posts/british-vs-american-shorthair.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-vs-american-shorthair.html</guid>
+    <pubDate>Thu, 23 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短與美短都是熱門短毛貓，但臉型、骨架、活動力與叫聲都不同。這篇用兩張表做七項對照，並說明新手最常混淆的地方與選擇建議。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[高齡毛孩的生活品質怎麼看？最後一段路的居家安排與評估指標]]></title>
+    <link>https://zootecture.com/posts/senior-pet-comfort-living.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/senior-pet-comfort-living.html</guid>
+    <pubDate>Fri, 12 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[高齡貓狗照護的重點不是延長壽命，是維持生活品質。這篇用兩張表整理居家改造、日常評估指標與家庭溝通方式，幫助飼主做出可持續的安排。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[「我是不是不夠格當飼主？」寵物育兒冒名頂替症的自我檢測]]></title>
+    <link>https://zootecture.com/posts/pet-owner-imposter-syndrome.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-owner-imposter-syndrome.html</guid>
+    <pubDate>Thu, 11 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[明明盡力照顧，卻總覺得自己做得不夠好，這種感覺在飼主之間很常見。這篇用兩張表整理常見想法、自我檢測與實際調整方式，幫你把焦慮換成可執行的行動。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[看著牠不舒服，你也跟著難受：飼主的同理心過載與自我照顧]]></title>
+    <link>https://zootecture.com/posts/pet-owner-compassion-fatigue.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-owner-compassion-fatigue.html</guid>
+    <pubDate>Thu, 11 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[長期照顧生病的毛孩，飼主常出現疲累、失眠、罪惡感，這稱為同理心過載。這篇用兩張表整理常見徵兆與可執行的自我照顧安排，並說明什麼時候該求助。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[家為什麼讓牠焦慮？從「神經建築學」看空間對毛孩的壓力]]></title>
+    <link>https://zootecture.com/posts/neuroarchitecture-pet-anxiety.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/neuroarchitecture-pet-anxiety.html</guid>
+    <pubDate>Wed, 17 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[噪音、光線、氣味與動線，會直接影響貓狗的壓力程度。這篇用兩張表把居家環境拆成五個感官變數，並給出低成本的微整形做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[跑了五公裡回家還拆家？問題可能不是運動量，是興奮度]]></title>
+    <link>https://zootecture.com/posts/dog-exercise-overarousal.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-exercise-overarousal.html</guid>
+    <pubDate>Fri, 12 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[有些狗運動越多越亢奮，因為問題不在體力，在情緒調節。這篇用兩張表分辨「累」與「過度興奮」，並提供降頻、降溫與休息的實際做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪發情完整解析：行為變化、結紮時機與居家安撫做法]]></title>
+    <link>https://zootecture.com/posts/cat-heat-cycle-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-heat-cycle-guide.html</guid>
+    <pubDate>Fri, 06 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[母貓發情會出現叫春、翻滾、翹屁股等行為，可能持續數天並反覆出現。這篇用兩張表整理發情週期、行為表現與居家安撫做法，並說明結紮的考量。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[寵物推車值得買嗎？適用情境、選購規格與使用禮儀]]></title>
+    <link>https://zootecture.com/posts/pet-stroller-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-stroller-guide.html</guid>
+    <pubDate>Sun, 07 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[戶外探險]]></category>
+    <description><![CDATA[推車不是給懶人用的，是給老犬、短吻犬、術後或怕生的毛孩多一個選擇。這篇用兩張表整理適用情境與選購規格，並說明使用時該注意的通風與社交禮儀。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[牠明明吃飽了還一直討吃？從覓食天性看「討食」這件事]]></title>
+    <link>https://zootecture.com/posts/pet-begging-foraging-needs.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-begging-foraging-needs.html</guid>
+    <pubDate>Mon, 06 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓狗討食很少是餓，多半是覓食天性沒有出口。這篇用兩張表解釋討食的四個原因與對應做法，並提供不靠餵食也能滿足的替代方案。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[多寵家庭別再混餵：分食的動線、速度與資源配置]]></title>
+    <link>https://zootecture.com/posts/multi-pet-separate-feeding.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/multi-pet-separate-feeding.html</guid>
+    <pubDate>Sun, 19 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[多寵家庭最容易出問題的不是打架，是吃飯。這篇用兩張表整理分食的空間配置、進食速度管理與常見衝突，並提供多貓多狗家庭的實際做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[長毛臘腸的三個甜蜜負擔：脊椎、體重與那身長毛]]></title>
+    <link>https://zootecture.com/posts/longhaired-dachshund-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/longhaired-dachshund-guide.html</guid>
+    <pubDate>Tue, 23 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[長毛臘腸可愛又好抱，但長背短腿的結構讓脊椎負擔變高。這篇用兩張表整理抱姿、跳躍管理、體重控制與長毛照護，適合已經養或正在考慮的人。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[黃金獵犬在公寓怎麼放電？每天九十分鐘的分段安排]]></title>
+    <link>https://zootecture.com/posts/golden-retriever-energy-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/golden-retriever-energy-guide.html</guid>
+    <pubDate>Tue, 30 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[黃金獵犬是為工作而生的犬種，公寓生活最容易出現運動不足。這篇用兩張表規劃每天九十分鐘的分段放電、室內遊戲與嗅聞安排，並提醒過度運動的風險。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[柯基不是只有屁股：牧牛犬的體力、脊椎與掉毛現實]]></title>
+    <link>https://zootecture.com/posts/corgi-care-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/corgi-care-guide.html</guid>
+    <pubDate>Sat, 13 Jun 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[柯基是牧牛犬，不是沙發犬。這篇用兩張表整理柯基的運動需求、脊椎與體重管理、掉毛量與訓練重點，適合被屁股吸引但還沒做功課的人。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[租屋養寵怎麼改造？不釘牆、不破壞格局的六個軟裝做法]]></title>
+    <link>https://zootecture.com/posts/rental-pet-friendly-renovation.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/rental-pet-friendly-renovation.html</guid>
+    <pubDate>Tue, 16 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[租屋不能釘牆、不能改地板，還是可以為毛孩做很多事。這篇用兩張表整理低破壞改造與預算分配，並說明退租時怎麼回復原狀。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[養幼犬後想哭不是你的錯：幼犬憂鬱的五個徵兆與度過方法]]></title>
+    <link>https://zootecture.com/posts/puppy-blues-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/puppy-blues-guide.html</guid>
+    <pubDate>Sun, 21 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[幼犬到家後，飼主出現疲累、後悔、想哭的情緒很常見，國外稱 Puppy Blues。這篇用兩張表整理常見徵兆、可執行的分工與作息安排，並說明什麼時候該求助。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[裝修養寵五大地雷：選錯建材，毛孩天天在受傷]]></title>
+    <link>https://zootecture.com/posts/pet-home-renovation-pitfalls.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-home-renovation-pitfalls.html</guid>
+    <pubDate>Mon, 15 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[居家設計]]></category>
+    <description><![CDATA[裝修時最容易忽略的是毛孩的日常接觸面。這篇用兩張表整理地板、牆面、櫃體、門片與通風的五個地雷，並給出替代材質與驗收清單。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[買了五千塊貓跳台牠卻只睡紙箱？用「垂直自信指數」檢查你的配置]]></title>
+    <link>https://zootecture.com/posts/cat-vertical-confidence-index.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-vertical-confidence-index.html</guid>
+    <pubDate>Sat, 13 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓願不願意用高處，取決於路線連續性、寬度與退路，不是價格。這篇用兩張表帶你算出家裡的垂直自信指數，並找出跳台被冷落的具體原因。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[抓爛好幾組沙發的貓，為什麼「慢下來」就好了？]]></title>
+    <link>https://zootecture.com/posts/cat-scratch-sofa-slow-approach.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-scratch-sofa-slow-approach.html</guid>
+    <pubDate>Mon, 15 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓抓沙發很少是壞習慣，多半是需求沒被滿足或節奏太急。這篇用兩張表分析抓家具的四個原因與對應解法，並說明「慢下來」在行為調整裡的意思。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[你覺得香，牠覺得嗆：貓咪居家氣味安全指南（精油、香氛、清潔劑）]]></title>
+    <link>https://zootecture.com/posts/cat-scent-safety-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-scent-safety-guide.html</guid>
+    <pubDate>Sun, 14 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[精油、擴香、香氛蠟燭對貓的負擔比人多得多。這篇用兩張表整理常見香氛產品的風險等級與替代做法，並說明通風與清潔才是根本。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[領養的浪浪不親人？3-3-3 法則與前三個月的實際安排]]></title>
+    <link>https://zootecture.com/posts/rescue-pet-3-3-3-rule.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/rescue-pet-3-3-3-rule.html</guid>
+    <pubDate>Mon, 22 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[新領養的貓狗需要 3 天、3 週、3 個月三個階段適應。這篇用兩張表說明每個階段會發生什麼、飼主該做與不該做的事，並整理最常見的退養原因。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[多貓家庭的領地重疊率：牠們不是在相愛，是在冷戰]]></title>
+    <link>https://zootecture.com/posts/multi-cat-territory-overlap.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/multi-cat-territory-overlap.html</guid>
+    <pubDate>Tue, 23 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[多貓家庭最常見的問題不是打架，是無聲的壓力。這篇用兩張表說明領地重疊率、資源配置與衝突訊號，並提供降低重疊的實際做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓砂盆放哪裡才不臭？氣流、動線與清潔頻率的三角佈局]]></title>
+    <link>https://zootecture.com/posts/litter-box-airflow-layout.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/litter-box-airflow-layout.html</guid>
+    <pubDate>Sun, 04 Jan 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓砂盆的位置決定味道會不會擴散全屋。這篇用兩張表說明氣流方向、動線位置與清潔頻率的搭配，並整理常見的錯誤擺放與改善順序。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[人類邏輯 vs 毛孩邏輯：為什麼你的好意，牠收到的是壓力]]></title>
+    <link>https://zootecture.com/posts/human-logic-vs-pet-logic.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/human-logic-vs-pet-logic.html</guid>
+    <pubDate>Sat, 03 Jan 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[你覺得的疼愛，可能是牠的壓力來源。這篇用兩張對照表拆解人類與貓狗在空間、時間、觸碰、食物上的邏輯差異，並給出可立即調整的做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[狗看到機車就失控？從觸發距離、堆疊壓力到減敏訓練的順序]]></title>
+    <link>https://zootecture.com/posts/dog-motorcycle-reactivity.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-motorcycle-reactivity.html</guid>
+    <pubDate>Fri, 26 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[對機車、腳踏車、滑板車吠叫或撲咬，是常見的反應問題。這篇用兩張表說明觸發距離、壓力堆疊與減敏步驟，並提醒為什麼「多帶出門習慣就好」常常反效果。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[把貓狗當人養，哪裡出問題？「去擬人化」照護觀的六個實際調整]]></title>
+    <link>https://zootecture.com/posts/de-anthropomorphism-pet-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/de-anthropomorphism-pet-care.html</guid>
+    <pubDate>Sat, 21 Feb 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[擬人化讓人更親近毛孩，但也常造成誤判：把躲藏當冷戰、把哈氣當不孝、把食物當愛。這篇用兩張表整理擬人化誤判與對應做法，回到牠們真正的需求。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[遛狗不是急行軍：嗅聞散步的原理、時間配置與路線規劃]]></title>
+    <link>https://zootecture.com/posts/dog-sniff-walk-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-sniff-walk-guide.html</guid>
+    <pubDate>Fri, 12 Dec 2025 09:00:00 +0800</pubDate>
+    <category><![CDATA[戶外探險]]></category>
+    <description><![CDATA[狗散步時一直停下來聞，不是偷懶，是在讀新聞。這篇用兩張表比較「運動型散步」與「嗅聞型散步」的差異，並給出每天的時間配置與路線設計。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[看到毛線就失控？貓與線狀物的狩獵本能與安全界線]]></title>
+    <link>https://zootecture.com/posts/cat-wool-string-instinct.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-wool-string-instinct.html</guid>
+    <pubDate>Sun, 15 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓對毛線、緞帶、耳機線的狂熱來自狩獵本能與觸覺回饋。這篇用兩張表分辨「可以玩的線」與「危險的線」，並提供替代玩具與收納做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪理想空間的六個條件：從高度、躲藏到動線的實際配置]]></title>
+    <link>https://zootecture.com/posts/cat-space-six-needs.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-space-six-needs.html</guid>
+    <pubDate>Sun, 08 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓要的不是大空間，是對的結構。這篇用兩張表整理貓咪空間的六大需求與坪數對應配置，並說明小宅也能做到的垂直改造。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓的世界是用聞的：嗅覺能力、氣味標記與居家氣味的安排]]></title>
+    <link>https://zootecture.com/posts/cat-sense-of-smell.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-sense-of-smell.html</guid>
+    <pubDate>Wed, 11 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓的嗅覺受器數量遠高於人，牠靠氣味辨識家人、劃分領域與判斷安全。這篇用兩張表說明嗅覺能力與氣味對行為的影響，並提供搬家、換用品時的做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓能陪你幾年？影響壽命的六個變數與延長相處時間的做法]]></title>
+    <link>https://zootecture.com/posts/cat-lifespan-factors.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-lifespan-factors.html</guid>
+    <pubDate>Tue, 17 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[室內貓平均可活到十四到十八歲，但實際壽命受體重、口腔、環境豐富度與就醫頻率影響。這篇用兩張表整理影響壽命的變數與可執行的調整。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[飛機耳不是只有生氣：貓耳朵十種角度背後的情緒翻譯]]></title>
+    <link>https://zootecture.com/posts/cat-ear-language.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-ear-language.html</guid>
+    <pubDate>Sun, 22 Feb 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓的耳朵能轉向獨立收音，角度變化透露專注、緊張、害怕與放鬆。這篇用兩張表把耳朵姿勢拆成可觀察的訊號，並說明什麼組合才是真的危險。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓為什麼吃完飯要洗臉？從鬍鬚、肉墊到本能的清潔儀式]]></title>
+    <link>https://zootecture.com/posts/why-cats-wipe-face.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-cats-wipe-face.html</guid>
+    <pubDate>Wed, 22 Apr 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓吃完飯用手抹臉，是清潔也是儀式。這篇解釋前掌、鬍鬚與唾液在這個動作裡的角色，並說明什麼情況下「洗臉變少或變多」需要留意。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[帶緊張的毛孩看診：從提籠訓練到診間配合的減壓流程]]></title>
+    <link>https://zootecture.com/posts/vet-visit-calm-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/vet-visit-calm-guide.html</guid>
+    <pubDate>Thu, 19 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[看診最難的不是醫療，是讓牠願意進提籠。這篇用兩張表整理提籠訓練、車程安排與診間配合的做法，並說明為什麼「偶爾去醫院走走」比臨時抱佛腳有效。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[台灣犬貓登記新制上路：飼主一定要懂的登記、晶片與數量變化]]></title>
+    <link>https://zootecture.com/posts/taiwan-pet-registration-policy.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/taiwan-pet-registration-policy.html</guid>
+    <pubDate>Thu, 26 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[台灣家貓強制登記上路後，犬貓登記數快速累積，全台犬貓數量已超過新生兒。這篇整理登記制度的重點、晶片與絕育的關聯，以及飼主實際要辦的事。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[老狗站不起來那天：居家無障礙改造的四個層次與實際尺寸]]></title>
+    <link>https://zootecture.com/posts/senior-dog-mobility-home.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/senior-dog-mobility-home.html</guid>
+    <pubDate>Tue, 31 Mar 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[高齡犬的活動力下降不是突然的，是慢慢累積。這篇用兩張表整理居家無障礙改造的四個層次、地板與坡道的實際尺寸，並說明什麼時候該開始做。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓狗第一次見面怎麼安排？從氣味、空間到第一次同室的六步流程]]></title>
+    <link>https://zootecture.com/posts/cat-dog-introduction-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-dog-introduction-guide.html</guid>
+    <pubDate>Fri, 01 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓狗共處不是靠緣分，是靠流程。這篇提供第一次見面的六步安排、空間配置對照表，以及常見失敗原因，適合已經養一種、準備迎接另一種的家庭。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓的牙齒只有一套：從乳牙換牙到日常潔牙的完整時間表]]></title>
+    <link>https://zootecture.com/posts/cat-dental-care-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-dental-care-guide.html</guid>
+    <pubDate>Sat, 02 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[貓一生只有一套恆牙，約三十顆，換牙期在四到六個月。這篇用兩張表整理換牙時間表與潔牙工具比較，並說明口臭、流口水、單側咀嚼時該先做什麼。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[巴哥還是法鬥？從呼吸結構、運動耐受到台灣天氣的選擇指南]]></title>
+    <link>https://zootecture.com/posts/pug-vs-french-bulldog.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pug-vs-french-bulldog.html</guid>
+    <pubDate>Fri, 15 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[巴哥與法國鬥牛犬都是短吻犬，但體型、活動力與照護難度不同。這篇用兩張表比較外觀、運動耐受與氣候適應，並說明在台灣飼養短吻犬的實際門檻。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓眼中的世界長什麼樣？夜視、視野與居家光線的實用配置]]></title>
+    <link>https://zootecture.com/posts/cat-vision-night-light.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-vision-night-light.html</guid>
+    <pubDate>Wed, 06 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓看得見黑暗中的人類看不見的東西，但近距離反而不清楚。這篇用兩張表解釋貓的視覺特性，並給出居家照明與夜燈的實際配置建議。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓為什麼能塞進任何容器？浮動鎖骨、無肩關節與脊椎的液體工程學]]></title>
+    <link>https://zootecture.com/posts/cat-liquid-body-anatomy.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-liquid-body-anatomy.html</guid>
+    <pubDate>Sat, 23 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓能鑽進比頭還小的縫、從高處落地卻沒事，關鍵在浮動鎖骨、脊椎節數與身體比例。這篇用兩張表拆解貓的「液體結構」，並說明為什麼這些優勢也有它的極限。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓最舒服的溫度是幾度？從年齡、體態到冷氣房的實測調整]]></title>
+    <link>https://zootecture.com/posts/cat-comfort-temperature-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-comfort-temperature-guide.html</guid>
+    <pubDate>Wed, 13 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓的舒適溫度比人高，約在 30 度上下，但幼貓、老貓與胖貓的需求都不同。這篇用兩張表整理各年齡的溫度需求與冷氣房配置，並說明怎麼看牠到底冷不冷。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓到底要不要洗澡？頻率、流程與台灣潮濕氣候的實際做法]]></title>
+    <link>https://zootecture.com/posts/cat-bathing-guide-taiwan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-bathing-guide-taiwan.html</guid>
+    <pubDate>Wed, 20 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[貓會自己清潔，但台灣的濕度與長毛品種讓洗澡變成選擇題。這篇用兩張表比較不同情況的洗澡頻率與流程，並整理讓貓不抓狂的三個操作技巧。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[藍眼白貓的祕密：基因、聽力關聯與飼養前該知道的事]]></title>
+    <link>https://zootecture.com/posts/blue-eyed-white-cat-genetics.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/blue-eyed-white-cat-genetics.html</guid>
+    <pubDate>Sun, 03 May 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[全白藍眼的貓很迷人，但這個組合在遺傳上與聽力有統計關聯。這篇用兩張表說明白色被毛與藍眼的基因機制、常見品種，以及飼主可以做的觀察與環境調整。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[為什麼幾千塊的貓床不睡，偏要擠紙箱？從安全感、溫度到退路的三個解答]]></title>
+    <link>https://zootecture.com/posts/why-cats-love-cardboard-boxes.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-cats-love-cardboard-boxes.html</guid>
+    <pubDate>Sat, 05 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓咪愛紙箱不是怪癖，是躲藏需求、保溫效果與退路設計三件事疊起來的結果。這篇用兩張表比較貓窩類型與貓的實際選擇邏輯，並教你自己做一個牠真的會用的紙箱。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[家裡有毛孩味怎麼辦？從源頭、材質到通風的除味順序（不是噴香劑）]]></title>
+    <link>https://zootecture.com/posts/pet-odor-removal-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-odor-removal-guide.html</guid>
+    <pubDate>Wed, 15 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[居家設計]]></category>
+    <description><![CDATA[寵物味道不是靠香氛蓋掉，而是找出源頭、處理材質、改善通風。這篇用兩張表整理異味來源與對應處理方式，並說明為什麼市售芳香劑常常越用越糟。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓、狗、鳥能不能同住一個屋簷？多物種家庭的動線設計與分區SOP]]></title>
+    <link>https://zootecture.com/posts/multi-pet-cat-dog-bird.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/multi-pet-cat-dog-bird.html</guid>
+    <pubDate>Tue, 01 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[同時養貓、狗與鳥，最大的風險不是打架，是壓力與意外。這篇用兩張表做物種相容度評估與空間分區規劃，並提供第一次介紹的六步流程。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[緬因貓不是放大版家貓：體型、關節與公寓生活的真實門檻]]></title>
+    <link>https://zootecture.com/posts/maine-coon-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/maine-coon-guide.html</guid>
+    <pubDate>Tue, 14 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[緬因貓體長可達一公尺，叫聲、食量、家具承重都跟一般貓不同。這篇用兩張表比較緬因與一般家貓的實際差異，並整理台灣公寓飼養這種大型貓的必要條件。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[七個台灣貓奴最常誤會的養貓觀念：從「貓很獨立」到「貓會報復」]]></title>
+    <link>https://zootecture.com/posts/cat-myths-7-misunderstandings.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-myths-7-misunderstandings.html</guid>
+    <pubDate>Tue, 22 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓很獨立、貓會報復、貓要喝牛奶、貓怕孤單所以要養兩隻——這些說法一半對一半錯。這篇用兩張表拆解七個常見誤解與對應的正確做法，適合剛養貓第一年的飼主。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[英短不是只會圓臉發呆：體型標準、食量曲線與十年照護地圖]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-complete-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-complete-guide.html</guid>
+    <pubDate>Thu, 27 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英國短毛貓在台灣是國民貓款，但圓臉背後的體重管理、心臟議題與掉毛量，常被可愛掩蓋。這篇用兩張表整理英短的體型判讀與各年齡照護重點，適合新手與已養三年的飼主對照。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪與盆栽能不能共存？常見居家植物的風險分級與擺放策略]]></title>
+    <link>https://zootecture.com/posts/toxic-houseplants-for-cats.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/toxic-houseplants-for-cats.html</guid>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[百合、萬年青、黃金葛、龜背芋…家裡常見的植物，對貓的風險差很多。這篇用兩張表把常見植物分成三級，並提供吊掛、隔離與替代植栽的具體做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[布偶貓為什麼會攤成一片？從骨架、毛量到遺傳篩檢的飼養筆記]]></title>
+    <link>https://zootecture.com/posts/ragdoll-cat-care-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/ragdoll-cat-care-guide.html</guid>
+    <pubDate>Thu, 01 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[布偶貓被叫「仙女貓」，但牠的鬆軟、大體型與長毛，其實對應三套不同的照護工作。這篇用兩張表比較布偶的花色與照護負擔，並整理台灣氣候下最實際的飼養策略。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[毛孩月餅自己做：不用糖不用油的五種餡料組合與份量算法]]></title>
+    <link>https://zootecture.com/posts/pet-mooncake-recipe-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-mooncake-recipe-guide.html</guid>
+    <pubDate>Wed, 30 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[節日寵物]]></category>
+    <description><![CDATA[中秋想讓毛孩一起吃月餅，但市售月餅的糖與油對貓狗負擔太大。這篇提供五種安全餡料組合、依照體重計算份量的表格，以及保存與餵食時機的實務建議。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[最後一程怎麼安排：寵物禮儀服務的流程、費用結構與事前準備]]></title>
+    <link>https://zootecture.com/posts/pet-funeral-memorial-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-funeral-memorial-guide.html</guid>
+    <pubDate>Sun, 12 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[寵物離世那天，多數人是邊哭邊查資料。這篇把寵物禮儀的服務流程、個別與集體火化的差異、費用結構與事前準備清單整理成兩張表，讓你在最慌的時候有一份可以照著走的順序。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[短腿不是只有可愛：曼基康貓的骨架現實、遺傳風險與居家改造清單]]></title>
+    <link>https://zootecture.com/posts/munchkin-cat-care-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/munchkin-cat-care-guide.html</guid>
+    <pubDate>Sun, 04 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[曼基康（矮腳貓）在台灣很紅，但短腿背後是一整套骨架與關節的取捨。這篇用兩張表比較矮腳貓三大類型、列出居家改造的具體尺寸，並談繁殖倫理與新手最常踩的坑。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[餐桌上的地雷：貓狗誤食人類食物的風險分級與現場處理順序]]></title>
+    <link>https://zootecture.com/posts/human-foods-toxic-to-pets.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/human-foods-toxic-to-pets.html</guid>
+    <pubDate>Sun, 27 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[巧克力、葡萄、洋蔥、木糖醇、酒精、夏威夷豆，這六類食物對貓狗的風險差異很大。這篇用兩張表整理風險等級與出現時間，並給出誤食後 0 到 60 分鐘的行動順序。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[上班十小時，牠在家做什麼？讓獨處變安全的五個安排]]></title>
+    <link>https://zootecture.com/posts/working-owner-pet-emotional-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/working-owner-pet-emotional-care.html</guid>
+    <pubDate>Fri, 17 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[上班族養寵最大的風險不是沒時間陪，而是獨處變成焦慮。這篇用兩張表規劃出門前、獨處中、回家後三段流程，並給你可執行的獨處訓練階梯。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[台灣遛狗十件事：牽繩、地面溫度與那些沒人教你的禮儀]]></title>
+    <link>https://zootecture.com/posts/taiwan-dog-walking-etiquette.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/taiwan-dog-walking-etiquette.html</guid>
+    <pubDate>Thu, 13 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[戶外探險]]></category>
+    <description><![CDATA[台灣遛狗最常出問題的不是狗，是環境：柏油燙腳、機車多、公園規則各異。這篇用兩張表整理十個實用知識，從牽繩長度、地面測試到遇到其他狗的處理方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貴賓犬的聰明，是優點也是麻煩：高智商犬的照護現實]]></title>
+    <link>https://zootecture.com/posts/poodle-intelligence-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/poodle-intelligence-care.html</guid>
+    <pubDate>Tue, 04 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[貴賓犬學習快、掉毛少，但聰明也代表容易無聊、容易學會壞習慣。這篇用兩張表講體型分級、被毛照護、訓練重點與分離焦慮的預防。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[一到三個月的小貓：最脆弱也最關鍵的六十天]]></title>
+    <link>https://zootecture.com/posts/kitten-first-months-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/kitten-first-months-care.html</guid>
+    <pubDate>Wed, 12 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[一到三個月是幼貓存活風險最高的階段。這篇用兩張表整理餵食頻率、保暖、排泄觀察與五個不能做的事，並列出必須立刻就醫的警訊。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[哈士奇的藍眼不是必備：一隻藍一隻棕才是常態]]></title>
+    <link>https://zootecture.com/posts/husky-eye-color-facts.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/husky-eye-color-facts.html</guid>
+    <pubDate>Tue, 21 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[哈士奇的眼睛有棕、藍、綠，也可能左右不同色。這篇用兩張表講異色瞳的成因、藍眼與聽力的關聯、毛色搭配，以及台灣飼養這種高活動犬的實際難題。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[又尿在床上了：貓亂尿的五種原因與「味道」為什麼是關鍵]]></title>
+    <link>https://zootecture.com/posts/cat-urine-marking-on-bed.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-urine-marking-on-bed.html</guid>
+    <pubDate>Tue, 22 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓亂尿在床上通常不是報復。這篇用兩張表分辨發情標記、焦慮、砂盆問題、地盤衝突與身體因素，並說明為什麼只要殘留一點味道就會復發，以及正確的清潔方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[台灣貓派時代：貓咪登記十年成長三倍，商機在哪裡]]></title>
+    <link>https://zootecture.com/posts/taiwan-cat-economy-market.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/taiwan-cat-economy-market.html</guid>
+    <pubDate>Sun, 26 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[貓咪登記數十年間從 4 萬多成長到 17 萬多，貓經濟正式成為主流。這篇用兩張表拆解成長動能、消費結構與五個仍在成長的賽道，並說明經營者最容易誤判的地方。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[棄養不是一個人的事：一隻狗進收容所，背後是整個系統在付錢]]></title>
+    <link>https://zootecture.com/posts/pet-abandonment-responsibility.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-abandonment-responsibility.html</guid>
+    <pubDate>Sat, 18 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[全台流浪狗從 2022 年近 16 萬降到 2024 年約 14 萬，靠的是絕育與 TNVR。這篇用兩張表說明棄養的連鎖成本、五個最常見的棄養理由與替代做法，以及認養前該問自己的四題。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[挪威森林貓：一身雙層毛與圍脖，是為了對抗北歐冬天]]></title>
+    <link>https://zootecture.com/posts/norwegian-forest-cat-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/norwegian-forest-cat-guide.html</guid>
+    <pubDate>Thu, 20 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[挪威森林貓是大型長毛貓，雙層被毛、圍脖、耳飾毛與大腳掌都是寒帶演化的結果。這篇用兩張表講牠的外觀特徵、性格、長毛照護重點與台灣室內飼養的實際難題。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[法鬥的十件事：可愛的代價，是牠比你先覺得熱]]></title>
+    <link>https://zootecture.com/posts/french-bulldog-care-facts.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/french-bulldog-care-facts.html</guid>
+    <pubDate>Tue, 28 Jul 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[法國鬥牛犬是短頭犬，散熱差、怕熱、易打呼。這篇用兩張表整理十個照護重點、夏天風險與日常清潔頻率，並說明為什麼牠不適合長時間獨處與激烈運動。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓把頭靠在牆上睡覺，是放鬆還是求救？兩個訊號這樣分]]></title>
+    <link>https://zootecture.com/posts/cat-wall-leaning-behavior.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-wall-leaning-behavior.html</guid>
+    <pubDate>Sun, 02 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貼牆躺多數是放鬆，因為背面有支撐就不用警戒；但頭部持續頂牆、身體緊繃就是另一回事。這篇用兩張表教你從姿勢、肌肉、食慾與時間四個線索分辨。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[美國惡霸犬：長得像保鑣，個性像保母]]></title>
+    <link>https://zootecture.com/posts/american-bully-breed-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/american-bully-breed-guide.html</guid>
+    <pubDate>Sat, 08 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[美國惡霸犬外型壯、皺褶多，性格卻黏人溫和。這篇用兩張表講牠的體型分級、性格反差、皺褶清潔重點與台灣潮濕氣候下的照護難題。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[一掌把水杯推下桌：貓在做的其實是「拍擊測試」]]></title>
+    <link>https://zootecture.com/posts/why-cats-push-things-off-table.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-cats-push-things-off-table.html</guid>
+    <pubDate>Tue, 25 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓推東西不是報復，是狩獵本能與無聊的組合。這篇用兩張表解釋拍擊測試、注意力索取與環境單調三種原因，並給你五個比推杯子更有趣的替代方案。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[狗不吃飯不是心情不好：先看運動量，再看餵食節奏]]></title>
+    <link>https://zootecture.com/posts/dog-picky-eating-correction.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-picky-eating-correction.html</guid>
+    <pubDate>Wed, 19 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[狗挑食常見於運動不足、零食過量與餵食時間混亂。這篇用兩張表分辨行為型與身體型不吃，並給你可執行的四步驟矯正、運動量建議與必須就醫的警訊。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[你愈追牠愈跑：貓的安全半徑，與正確靠近的三個動作]]></title>
+    <link>https://zootecture.com/posts/cat-safety-radius-approach.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-safety-radius-approach.html</guid>
+    <pubDate>Thu, 03 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓有一個看不見的安全半徑，愈追愈逃、不理又回來偷看。這篇用兩張表解釋警戒圈、觀察圈、互動圈，並給你可照做的三個靠近動作與五個追貓禁忌。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[只吃零食不吃飯：貓咪挑食的四個階段矯正法]]></title>
+    <link>https://zootecture.com/posts/cat-picky-eating-correction.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-picky-eating-correction.html</guid>
+    <pubDate>Fri, 07 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[貓挑食多數是被養出來的，不是天生。這篇用兩張表分辨壞習慣型、環境型與身體型挑食，並給你四階段矯正流程、七天換食比例與千萬不能做的三件事。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[叫十次只回一次：貓不是笨，是牠的「划算」跟你不一樣]]></title>
+    <link>https://zootecture.com/posts/cat-not-obedient-just-independent.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-not-obedient-just-independent.html</guid>
+    <pubDate>Tue, 08 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓聽得見，只是不一定想回應。這篇用兩張表說明貓的選擇性回應、牠的安全半徑與信任建立順序，教你怎麼用「低姿態」換來牠主動靠近。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[在牠眼裡，你是那條會呼吸的毯子：貓踏踏的真正原因]]></title>
+    <link>https://zootecture.com/posts/cat-kneading-why-and-how.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-kneading-why-and-how.html</guid>
+    <pubDate>Sat, 12 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[踏踏不是撒嬌表演，是幼貓時期留下來的安撫行為。這篇用兩張表解釋踏踏的四種情境、為什麼有些貓從不踏，以及被踩到很痛時該怎麼處理指甲與毯子。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[新貓一進門就開戰？多寵磨合的四階段流程，別讓第一次見面決定一輩子]]></title>
+    <link>https://zootecture.com/posts/multi-pet-introduction-sop.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/multi-pet-introduction-sop.html</guid>
+    <pubDate>Wed, 16 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[多寵衝突多數不是個性不合，是磨合流程錯了。這篇用兩張表給你可照做的四階段流程（氣味、隔門、短暫共處、完全放養），以及資源配置公式與五個常見失敗原因。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[叫了八次都不來？問題可能出在你的叫法]]></title>
+    <link>https://zootecture.com/posts/how-to-call-your-cat.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/how-to-call-your-cat.html</guid>
+    <pubDate>Thu, 10 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓不是叫不動，是你的叫法變成背景噪音。這篇用兩張表整理叫貓的聲音、時機與禁忌，教你三次以內成功的節奏，以及為什麼不能叫牠來做討厭的事。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[半夜三點又被吠聲叫醒？先找出牠在警戒什麼]]></title>
+    <link>https://zootecture.com/posts/dog-night-barking-solutions.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-night-barking-solutions.html</guid>
+    <pubDate>Mon, 07 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[狗半夜吠叫有四種常見原因：聲音警戒、精力過剩、分離焦慮、生理需求。這篇用兩張表對照原因、訊號與處理方式，並給你可執行的睡前 90 分鐘流程。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓尾巴是一支天線：豎直、勾狀、炸毛各代表什麼]]></title>
+    <link>https://zootecture.com/posts/cat-tail-language-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-tail-language-guide.html</guid>
+    <pubDate>Tue, 15 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓的尾巴是情緒廣播器。這篇用兩張表解讀尾巴高度、形狀與擺動速度的差異，並教你怎麼搭配耳朵與瞳孔一起讀，避免把「興奮」誤判成「生氣」。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[你一忙牠就來壓鍵盤：貓的「反向關注」其實有邏輯]]></title>
+    <link>https://zootecture.com/posts/cat-attention-seeking-pattern.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-attention-seeking-pattern.html</guid>
+    <pubDate>Sat, 19 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[你加班牠坐鍵盤，你放假牠躲床底。這不是貓在鬧，是牠在挑「最有價值的時段」出手。這篇用兩張表拆解反向關注的三個機制，並給你四種不打斷工作的回應方式。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[新手養寵最常踩的四個坑：不是不愛牠，是愛錯方向]]></title>
+    <link>https://zootecture.com/posts/beginner-pet-care-pitfalls.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/beginner-pet-care-pitfalls.html</guid>
+    <pubDate>Mon, 14 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[亂餵人食、零食過量、突然換食、環境太吵，這些都是新手最常犯的錯。這篇用兩張表整理飲食、護理、環境、行為四大誤區與正確做法，讓毛孩少跑一趟醫院。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[幼犬到家第一週：五件不能做的事，與七天安穩著陸計畫]]></title>
+    <link>https://zootecture.com/posts/puppy-first-week-home-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/puppy-first-week-home-care.html</guid>
+    <pubDate>Wed, 02 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[幼犬到家第一週是應激高峰期。這篇給你可照做的七天日程表（含餵食、睡眠、排泄紀錄），以及千萬不能做的五件事：立刻洗澡、馬上換食、帶出門、頻繁抱玩、一次見太多人。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[牠不會喊熱：貓狗中暑的三個階段，與五個真正有效的降溫法]]></title>
+    <link>https://zootecture.com/posts/pet-summer-heatstroke-prevention.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-summer-heatstroke-prevention.html</guid>
+    <pubDate>Wed, 05 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[貓狗汗腺少、散熱差，人覺得微熱時牠可能已經過熱。這篇用兩張表整理中暑前兆、輕度與重度症狀，以及有效與無效的降溫方式，並點名五個夏天千萬不能犯的錯。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[牽繩一拉就咳？項圈與胸背帶的差別，關係到牠的氣管]]></title>
+    <link>https://zootecture.com/posts/dog-harness-vs-collar-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-harness-vs-collar-guide.html</guid>
+    <pubDate>Wed, 09 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[項圈施力集中在脖子，胸背帶分散在胸背肩。這篇用兩張表對比兩者優缺點與適用犬型，教你怎麼量尺寸（一指到兩指）、爆衝犬為什麼要用前扣，以及幼犬與短鼻犬該怎麼選。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓對你慢慢眨眼，其實是在說我信任你：三個步驟學會回眨]]></title>
+    <link>https://zootecture.com/posts/cat-slow-blink-communication.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-slow-blink-communication.html</guid>
+    <pubDate>Sat, 22 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[在貓的世界，直視是挑釁，慢眨眼是放下戒心。這篇用兩張表解讀瞳孔、耳朵、尾巴與眨眼的訊號差異，並給你可照做的三步驟慢眨眼法與五個常見錯誤。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓砂買錯，貓就憋尿：粉塵、結團、除臭三個參數怎麼看]]></title>
+    <link>https://zootecture.com/posts/cat-litter-selection-parameters.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-litter-selection-parameters.html</guid>
+    <pubDate>Fri, 11 Sep 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[貓砂不是愈貴愈好，而是粉塵低、三秒結團、真除臭。這篇用兩張表比較豆腐砂、礦砂、混合砂與木屑砂的優缺點，並給你可照做的九天換砂節奏與砂盆數量算法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓窩買了不睡？六種材質的耐抓、透氣、清洗度一次比]]></title>
+    <link>https://zootecture.com/posts/cat-bed-material-selection.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-bed-material-selection.html</guid>
+    <pubDate>Mon, 17 Aug 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[貓不睡新窩，通常不是挑剔，是材質與位置不對。這篇用兩張表比較毛氈、羊羔絨、藤編、帆布、紙板與記憶棉的優缺點，並教你四季配置與三個擺放位置的地雷。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[玩具買回來三天就報廢？用咬合力分級挑貓狗玩具，才不會又花錢又冒險]]></title>
+    <link>https://zootecture.com/posts/safe-pet-toy-selection-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/safe-pet-toy-selection-guide.html</guid>
+    <pubDate>Thu, 08 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[萌寵日常]]></category>
+    <description><![CDATA[同一款玩具，溫和小型犬能玩半年，高破壞力大型犬三分鐘咬爛。這篇用兩張表教你按咬合力分級挑狗玩具、按狩獵流程挑貓玩具，還有安全檢查清單、輪換法與該淘汰的五個訊號。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[亂尿、拆家、狂舔毛：九成壞行為其實是壓力，不是牠故意報復你]]></title>
+    <link>https://zootecture.com/posts/pet-misbehavior-is-stress-signal.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-misbehavior-is-stress-signal.html</guid>
+    <pubDate>Sat, 03 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[貓亂尿、狗拆家，多數飼主第一反應是罵，但超過九成行為問題來自長期壓力與無聊。這篇用兩張表對照貓狗壓力訊號，拆解環境豐容四類資源，並給你可執行的七天改善順序。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[同體重食量差一倍？用 RER 與 MER 算出毛孩真正該吃多少]]></title>
+    <link>https://zootecture.com/posts/pet-daily-calorie-rer-mer-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-daily-calorie-rer-mer-guide.html</guid>
+    <pubDate>Wed, 07 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[算出基礎熱量就照著餵，很容易太多或太少。這篇用兩張表列出貓與狗的 MER 生活型態係數，教你 RER 怎麼算、五公斤貓的實例、體態評分怎麼看，以及四個常見的計算錯誤。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[同一包飼料餵貓又餵狗？先搞懂牠們的營養需求差在哪裡]]></title>
+    <link>https://zootecture.com/posts/cat-dog-nutrition-needs-difference.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-dog-nutrition-needs-difference.html</guid>
+    <pubDate>Sun, 18 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[貓是專性肉食動物，狗是雜食動物，兩者對蛋白質、牛磺酸、維生素A、碳水與飲水的需求完全不同。這篇用兩張表講清楚主食型態怎麼挑、七天地雷食物清單、七天換食法與四個常見迷思。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[安靜、慢熟、愛躺平：英短八個讓人越養越上癮的日常習慣]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-daily-habits.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-daily-habits.html</guid>
+    <pubDate>Sat, 17 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[英短不吵、不黏、不亂衝，卻會固定坐在你旁邊。這篇拆解八個日常習慣背後的意思，並用兩張表比較英短與高活動貓種的生活節奏，教你怎麼跟這種室友型貓咪相處。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[圓臉不等於英短：從骨架、被毛到尾巴，10個地方認出真正的英國短毛貓]]></title>
+    <link>https://zootecture.com/posts/british-shorthair-10-appearance-traits.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/british-shorthair-10-appearance-traits.html</guid>
+    <pubDate>Wed, 21 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[很多人看到圓臉貓就喊英短，其實英短的圓是骨架撐出來的。這篇用兩張表帶你從五短比例、雙層被毛、頭型臉頰、眼睛顏色、尾巴腳掌一路檢查，還教你分辨英短與蘇格蘭立耳、圓臉米克斯的差別。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪一直躲在床底下？先別拉牠出來，先讀懂牠在說什麼]]></title>
+    <link>https://zootecture.com/posts/why-cats-hide-under-bed.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-cats-hide-under-bed.html</guid>
+    <pubDate>Wed, 28 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[床底、沙發後、衣櫃下，這些三面有牆的狹長空間符合貓的躲藏條件。這篇用兩張表分辨「正常躲藏」與「健康警訊」，並比較四種床底處理方式，告訴你什麼時候該保留、什麼時候該封起來。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[抬頭看，老巷子牆頭上有一整座貓的城市]]></title>
+    <link>https://zootecture.com/posts/stray-cat-urban-jumping.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/stray-cat-urban-jumping.html</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[戶外探險]]></category>
+    <description><![CDATA[老城區的斑駁牆面、生鏽鐵窗、寬窄不一的牆頭，對街貓來說是一條立體巡邏通道。這篇講貓的跳躍構造、為什麼牠們偏愛高處、九條命的迷思，以及觀察街貓該保持的距離。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[飼料、牽繩、藥品全散在客廳？毛孩家庭收納該分四區]]></title>
+    <link>https://zootecture.com/posts/pet-supply-storage-system.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-supply-storage-system.html</guid>
+    <pubDate>Thu, 19 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[養寵久了，家裡會被大包飼料、玩具、藥品、清潔耗材淹沒。這篇用兩張表講清楚四大收納模組怎麼分、容器材質怎麼挑、藥品為什麼一定要上鎖，以及每月該做的效期盤點。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[陽台只裝側欄等於沒防護：貓狗戶外空間的四道底線]]></title>
+    <link>https://zootecture.com/posts/pet-balcony-garden-design.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-balcony-garden-design.html</guid>
+    <pubDate>Sun, 01 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[陽台與庭院是毛孩的緩衝空間，也是意外最常發生的地方。這篇用兩張表講清楚圍欄縫隙與高度怎麼算、哪些植物不能種、地面與排水怎麼做，以及中暑與毒餌的實際防護。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[滿屋子都是貓毛？先分清楚是換毛，還是皮膚在求救]]></title>
+    <link>https://zootecture.com/posts/cat-shedding-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-shedding-guide.html</guid>
+    <pubDate>Wed, 28 Oct 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[掉毛分兩種：生理性換毛與異常落毛。這篇用兩張表教你怎麼分辨、梳毛頻率怎麼排、四種除毛工具哪個真的有效，以及哪些狀況要交給獸醫而不是自己擦藥。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪咬電線不是皮在癢：最危險的那條，通常藏在桌子後面]]></title>
+    <link>https://zootecture.com/posts/cat-chewing-electrical-wires.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-chewing-electrical-wires.html</guid>
+    <pubDate>Sun, 01 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓咬電線有兩個原因：換牙期的不適與狩獵般的遊戲感。這篇用兩張表點出家裡最危險的五個電線位置、四種防護做法哪個真的有效，以及發現咬痕時該怎麼處理。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[狗狗一見面就衝去聞屁股？那不是沒禮貌，是在交換名片]]></title>
+    <link>https://zootecture.com/posts/why-dogs-sniff-butt.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-dogs-sniff-butt.html</guid>
+    <pubDate>Thu, 19 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[狗狗日記]]></category>
+    <description><![CDATA[聞屁股是狗狗最重要的社交方式，一次就能讀出性別、年齡、情緒與健康狀態。這篇用兩張表教你分辨「友善打招呼」與「快要打起來」的身體語言，以及飼主最常犯的拉扯與責罵錯誤。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[老狗半夜繞圈哀嚎、卡在牆角？這可能不是「老了正常」]]></title>
+    <link>https://zootecture.com/posts/senior-dog-cognitive-decline-care.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/senior-dog-cognitive-decline-care.html</guid>
+    <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[老狗變糊塗、半夜亂叫、在家亂尿，常被當成正常老化，其實可能是認知功能退化。這篇用兩張表分辨正常老化與異常徵兆，並給出四個居家調整方向：環境固定、夜間照明、短暫互動、固定作息。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[幫毛孩洗澡像打水仗？洗護區動線、排水與防滑一次規劃好]]></title>
+    <link>https://zootecture.com/posts/pet-bathroom-grooming-station-design.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-bathroom-grooming-station-design.html</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[在一般淋浴間幫狗洗澡，結果滿地浮毛、排水堵塞、牠還一直滑倒？這篇用兩張表講清楚洗護區該選在哪、浴槽尺寸怎麼算、排水與恆溫怎麼配，以及乾濕分區與日常維護的實際做法。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[散步一看到狗就爆衝狂吠？先搞懂牠是「太想玩」還是「太害怕」]]></title>
+    <link>https://zootecture.com/posts/dog-leash-reactivity-training.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-leash-reactivity-training.html</guid>
+    <pubDate>Mon, 16 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[反應性行為不是調皮，是情緒超過牠能承受的界線。這篇用兩張表分辨興奮型與恐懼型、四種牽繩裝備怎麼選，並給出「觀察→標記→獎勵」的四步訓練與散步應急流程。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪亂尿、舔到沒毛？先看家裡有沒有牠能躲的地方]]></title>
+    <link>https://zootecture.com/posts/cat-safe-haven-stress-relief.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-safe-haven-stress-relief.html</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓遇到壓力時的第一個反應不是找人，是找地方躲。這篇用兩張表講清楚什麼才算合格的避難窩、高低點怎麼配、多貓家庭怎麼分配，以及四個最常被踩到的錯誤。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[水碗滿滿一碗牠不喝，卻守著水龍頭？貓咪挑水的六個真相]]></title>
+    <link>https://zootecture.com/posts/cat-drinking-tap-water.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-drinking-tap-water.html</guid>
+    <pubDate>Thu, 19 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓不喝碗裡的水，多半不是挑食，是本能：流動的水對牠代表新鮮。這篇用兩張表講清楚貓為什麼偏愛水龍頭、五種補水方案怎麼選、飲水機反而更髒的關鍵，以及喝水量突然變多時該注意什麼。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[毛孩在家總是緊繃？問題可能出在燈光、噪音和味道（附檢核表）]]></title>
+    <link>https://zootecture.com/posts/pet-home-light-sound-scent-control.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-home-light-sound-scent-control.html</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[行為訓練一直卡關，問題有時不在狗貓，而在環境一直持續輸出壓力。這篇從光、聲、氣三個維度拆解：色溫怎麼配、隔音從哪裡下手、除臭為什麼不能靠香氛，並附上三張可直接照抄的檢核表。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[越拖越臭？養寵家庭的清潔順序，其實跟你想的剛好相反]]></title>
+    <link>https://zootecture.com/posts/pet-home-cleaning-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-home-cleaning-guide.html</guid>
+    <pubDate>Wed, 25 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[居家設計]]></category>
+    <description><![CDATA[很多家庭反覆拖地、噴芳香劑，臭味卻很快回來，問題通常在清潔劑種類與步驟順序。這篇用兩張表講清楚：該用什麼、不能混什麼、尿漬為什麼要「按壓」不能「來回擦」，以及每日到每月的頻率規劃。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓狗共居怎麼裝才不吵架？動線、地板、機能的七個關鍵配置]]></title>
+    <link>https://zootecture.com/posts/pet-friendly-home-layout-plan.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-friendly-home-layout-plan.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[好的寵物裝潢不是隔一間寵物房，而是把毛孩的需求融進原本的格局。這篇用兩張比較表講清楚：貓與狗的空間邏輯差在哪、五種地板怎麼選、洗爪池與隔離角怎麼配，以及入住後最後悔的五個地雷。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪對著空氣哈氣、死盯牆角？先別說有鬼，4 個真正原因與判斷表]]></title>
+    <link>https://zootecture.com/posts/cat-staring-at-nothing.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-staring-at-nothing.html</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[貓咪突然定住、瞳孔放大、死盯著空無一物的牆角，還會對半空哈氣甩尾巴？九成以上不是靈異，是感官、本能或身體狀況。這篇用兩張表教你分辨「正常狩獵」與「該送醫」，以及當下該做與不該做的事。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[貓咪啃塑膠袋啃到沙沙響？那聲音對牠是獵物，對你是急診]]></title>
+    <link>https://zootecture.com/posts/cat-chewing-plastic-bags.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/cat-chewing-plastic-bags.html</guid>
+    <pubDate>Thu, 26 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[塑膠袋的沙沙聲對貓來說像小蟲、像老鼠，咬了不會痛，一吞就可能腸道阻塞。這篇用兩張表講清楚貓為什麼啃塑膠、哪些異物最危險、四招怎麼改，以及萬一已經吞下去該怎麼判斷。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[抱不到三秒就掙脫，貓真的不愛你嗎？]]></title>
+    <link>https://zootecture.com/posts/why-cats-hate-being-held.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/why-cats-hate-being-held.html</guid>
+    <pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[貓咪物語]]></category>
+    <description><![CDATA[滿心歡喜把貓抱起來，三秒後牠就扭動、哈氣、揮爪逃走，讓人懷疑自己是不是被討厭了。其實問題多半不在感情，而在「雙腳離地」這件事違背貓的天性。看完這篇，你會知道怎麼抱、什麼時候該放手。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[沙發三天就報銷？養寵家庭的傢俱挑選生存指南]]></title>
+    <link>https://zootecture.com/posts/pet-friendly-furniture-guide.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-friendly-furniture-guide.html</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物空間規劃]]></category>
+    <description><![CDATA[沙發一週全是抓痕、抱枕被咬破、小擺飾天天被推倒？養寵家庭的傢俱不是只能買醜醜的寵物專用品，而是抓住材質、結構、風險、行為四件事。這篇把沙發、桌櫃、織品、飾品一次講清楚。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[整晚留一盞夜燈陪毛孩睡，其實是害牠睡不好？]]></title>
+    <link>https://zootecture.com/posts/pet-night-light-sleep.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/pet-night-light-sleep.html</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[很多人怕毛孩怕黑，睡前留一盞小夜燈，結果牠半夜暴衝、白天昏睡。貓狗的眼睛比人敏感太多，一點微光就足以打亂生理時鐘。這篇用四個調整，把牠的睡眠品質慢慢拉回來。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[狗狗狂舔你的傷口，是暖心還是幫倒忙？]]></title>
+    <link>https://zootecture.com/posts/dog-licking-wound-risk.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-licking-wound-risk.html</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物健康]]></category>
+    <description><![CDATA[手上一個小破皮，狗狗湊過來猛舔，很多人覺得牠在幫忙清潔、在安慰你。其實狗的口腔細菌很多，舔破皮傷口反而可能紅腫。這篇講清楚牠為什麼要舔、被舔到該怎麼處理，以及哪些情況要趕快找獸醫。]]></description>
+  </item>
+  <item>
+    <title><![CDATA[摸個腳像要命？狗狗「碰不得」的四階段破解法（完整比較表）]]></title>
+    <link>https://zootecture.com/posts/dog-paw-tolerance-training.html</link>
+    <guid isPermaLink="true">https://zootecture.com/posts/dog-paw-tolerance-training.html</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +0800</pubDate>
+    <category><![CDATA[寵物教育]]></category>
+    <description><![CDATA[平常叫就來、坐下握手樣樣行，偏偏手一伸到腳邊牠就縮、就低吼、就張嘴？問題不在脾氣，在「被碰」這件事從來沒跟好事連在一起。這篇用四階段流程、兩張比較表、每天一分鐘的節奏，把剪指甲、梳毛、看診從摔角大賽變成日常小事。]]></description>
+  </item>
+<!-- VNEW-END -->
   <item>
     <title><![CDATA[寵物滑雪渡假村空間設計：冬季的雪地樂園]]></title>
     <link>https://zootecture.com/posts/post-250.html</link>
@@ -35,7 +1293,7 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-248.html</guid>
     <pubDate>Sun, 06 Sep 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[寵物餐廳是新興的餐飲業態。本文介紹人寵共食區、寵物專屬菜單、清潔消毒、安全圍籬、座位設計、空氣品質，以及法規與衛生管理。]]></description>
+    <description><![CDATA[寵物餐廳是新興的餐飲業態。本文介紹人寵共食區、寵物專屬菜單、清潔、安全圍籬、座位設計、空氣品質，以及法規與衛生管理。]]></description>
   </item>
   <item>
     <title><![CDATA[衣櫃內的隱藏貓窩：收納與寵物空間的完美結合]]></title>
@@ -83,10 +1341,10 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-242.html</guid>
     <pubDate>Mon, 31 Aug 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[寵物復健中心需要專業的設備與空間。本文介紹水療池、水下跑步機、雷射治療區、針灸區、按摩區、運動訓練區，以及復健設備的空間配置。]]></description>
+    <description><![CDATA[寵物復健中心需要專業的設備與空間。本文介紹水療池、水下跑步機、雷射照護區、針灸區、按摩區、運動訓練區，以及復健設備的空間配置。]]></description>
   </item>
   <item>
-    <title><![CDATA[寵物醫院空間規劃：降低焦慮的醫療環境]]></title>
+    <title><![CDATA[寵物醫院空間規劃：降低焦慮的就醫環境]]></title>
     <link>https://zootecture.com/posts/post-241.html</link>
     <guid isPermaLink="true">https://zootecture.com/posts/post-241.html</guid>
     <pubDate>Sun, 30 Aug 2026 00:00:00 +0800</pubDate>
@@ -115,7 +1373,7 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-238.html</guid>
     <pubDate>Thu, 27 Aug 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[寵物旅館需要兼顧舒適與安全。本文介紹房型設計、通風除臭系統、安全圍籬、活動區規劃、清潔消毒、監控系統，以及不同寵物的空間需求差異。]]></description>
+    <description><![CDATA[寵物旅館需要兼顧舒適與安全。本文介紹房型設計、通風除臭系統、安全圍籬、活動區規劃、清潔、監控系統，以及不同寵物的空間需求差異。]]></description>
   </item>
   <item>
     <title><![CDATA[寵物咖啡廳空間設計：營造人寵共樂的場域]]></title>
@@ -123,7 +1381,7 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-237.html</guid>
     <pubDate>Wed, 26 Aug 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[寵物咖啡廳是近年熱門業態。本文介紹動線規劃、貓咪/狗狗區域設計、安全防護、清潔消毒系統、座位與互動區、空氣品質，以及法規與衛生要求。]]></description>
+    <description><![CDATA[寵物咖啡廳是近年熱門業態。本文介紹動線規劃、貓咪/狗狗區域設計、安全防護、清潔系統、座位與互動區、空氣品質，以及法規與衛生要求。]]></description>
   </item>
   <item>
     <title><![CDATA[寵物空間預算規劃與DIY：小資族也能打造夢幻空間]]></title>
@@ -203,7 +1461,7 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-227.html</guid>
     <pubDate>Sun, 16 Aug 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[愛寵物也愛地球。本文介紹環保材質選擇、節水設計、廚餘堆肥、再生傢俱、無毒塗料、永續清潔產品，以及寵物廢棄物的環保處理。]]></description>
+    <description><![CDATA[愛寵物也愛地球。本文介紹環保材質選擇、節水設計、廚餘堆肥、再生傢俱、成分單純塗料、永續清潔產品，以及寵物廢棄物的環保處理。]]></description>
   </item>
   <item>
     <title><![CDATA[智慧寵物空間設計：科技改變寵物生活]]></title>
@@ -251,7 +1509,7 @@
     <guid isPermaLink="true">https://zootecture.com/posts/post-221.html</guid>
     <pubDate>Mon, 10 Aug 2026 00:00:00 +0800</pubDate>
     <category>寵物空間規劃</category>
-    <description><![CDATA[花園是寵物的天然遊樂場。本文介紹圍籬安全、無毒植物選擇、挖掘區設計、遮陽休息區、戲水設施、糞便處理站，以及防逃脫設計。]]></description>
+    <description><![CDATA[花園是寵物的天然遊樂場。本文介紹圍籬安全、對貓狗安全的植物選擇、挖掘區設計、遮陽休息區、戲水設施、糞便處理站，以及防逃脫設計。]]></description>
   </item>
   <item>
     <title><![CDATA[寵物睡眠區域規劃：給毛孩子一個好夢]]></title>

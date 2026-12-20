@@ -1,0 +1,263 @@
+/* === ZooTecture 側邊分類 MegaMenu（DDC 三層）共用樣式 === */
+/* 全部選擇器以 zsb- 前綴隔離，不影響原有版型 */
+
+.zsb-toggle {
+  position: fixed;
+  left: 0;
+  top: 38%;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 10px;
+  border: none;
+  border-radius: 0 10px 10px 0;
+  background: #4A3222;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 2px 3px 12px rgba(0, 0, 0, 0.22);
+  transition: background 0.2s, transform 0.2s;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+.zsb-toggle:hover { background: #F5B841; color: #4A3222; }
+.zsb-toggle .zsb-tg-icon { writing-mode: horizontal-tb; font-size: 1rem; }
+
+.zsb-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  z-index: 9998;
+}
+.zsb-backdrop.is-open { opacity: 1; pointer-events: auto; }
+
+.zsb-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 344px;
+  max-width: 90vw;
+  height: 100%;
+  background: #fff;
+  border-right: 1px solid #f0e6c8;
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.18);
+  transform: translateX(-102%);
+  transition: transform 0.28s ease;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  color: #2c3e50;
+  text-align: left;
+}
+.zsb-sidebar.is-open { transform: translateX(0); }
+
+.zsb-head {
+  padding: 18px 18px 14px;
+  background: #4A3222;
+  color: #fff;
+  flex: 0 0 auto;
+}
+.zsb-head h2 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fff;
+  line-height: 1.4;
+}
+.zsb-head p {
+  margin: 0;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.5;
+}
+.zsb-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.zsb-close:hover { background: #F5B841; color: #2c3e50; }
+
+.zsb-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 10px 10px 40px;
+  -webkit-overflow-scrolling: touch;
+}
+.zsb-body::-webkit-scrollbar { width: 6px; }
+.zsb-body::-webkit-scrollbar-thumb { background: #e2d6b4; border-radius: 99px; }
+
+.zsb-group { border-bottom: 1px solid #f4ecd8; }
+.zsb-group > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 8px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #2c3e50;
+  border-radius: 8px;
+}
+.zsb-group > summary::-webkit-details-marker { display: none; }
+.zsb-group > summary:hover { background: #FFF8E1; }
+.zsb-group[open] > summary { background: #FFF8E1; }
+
+.zsb-code {
+  flex: 0 0 auto;
+  min-width: 34px;
+  padding: 2px 5px;
+  border-radius: 5px;
+  background: #4A3222;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+.zsb-name { flex: 1 1 auto; line-height: 1.35; }
+.zsb-count {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #8a7a52;
+  background: #f7f2e6;
+  border-radius: 99px;
+  padding: 1px 7px;
+}
+.zsb-arrow {
+  flex: 0 0 auto;
+  font-size: 0.65rem;
+  color: #b0a077;
+  transition: transform 0.2s ease;
+}
+.zsb-group[open] > summary .zsb-arrow { transform: rotate(90deg); }
+
+.zsb-cat-link {
+  display: block;
+  margin: 0 8px 8px 50px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #b8860b;
+  text-decoration: none;
+}
+.zsb-cat-link:hover { color: #2c3e50; text-decoration: underline; }
+
+.zsb-sub { margin: 0 0 6px; }
+.zsb-sub > summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 8px 7px 18px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3c5064;
+  border-radius: 8px;
+  border-left: 3px solid #f0e6c8;
+}
+.zsb-sub > summary::-webkit-details-marker { display: none; }
+.zsb-sub > summary:hover { background: #fdf8ec; }
+.zsb-sub[open] > summary { border-left-color: #F5B841; color: #2c3e50; }
+.zsb-sub .zsb-code {
+  background: #eae3d0;
+  color: #5c4f2c;
+  min-width: 32px;
+}
+.zsb-sub .zsb-arrow { margin-left: auto; }
+
+.zsb-list {
+  margin: 2px 0 8px;
+  padding: 0 0 0 34px;
+  list-style: none;
+}
+.zsb-list li { margin: 0; }
+.zsb-list a {
+  display: block;
+  padding: 5px 8px;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  color: #555;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.zsb-list a:hover { background: #FFF8E1; color: #2c3e50; }
+.zsb-list a::before {
+  content: "·";
+  margin-right: 5px;
+  color: #c8b98f;
+}
+
+.zsb-foot {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border-top: 1px solid #f0e6c8;
+  background: #fffdf7;
+  font-size: 0.76rem;
+  color: #7a6f55;
+  line-height: 1.6;
+}
+.zsb-foot a { color: #b8860b; text-decoration: none; font-weight: 600; }
+.zsb-foot a:hover { text-decoration: underline; }
+
+.zsb-noscroll { overflow: hidden; }
+
+@media (max-width: 640px) {
+  .zsb-sidebar { width: 92vw; }
+  .zsb-toggle { font-size: 0.8rem; padding: 10px 8px; top: 32%; }
+}
+@media print {
+  .zsb-toggle, .zsb-sidebar, .zsb-backdrop { display: none !important; }
+}
+
+/* 主題分類側欄：無代碼、無篇數 */
+.zsb-group-body { padding: 0 0 6px; }
+.zsb-catlink {
+  display: block;
+  margin: 2px 0 8px;
+  padding: 8px 10px;
+  font-size: .86rem;
+  font-weight: 600;
+  color: #C8830F;
+  text-decoration: none;
+  background: rgba(245, 184, 65, .10);
+  border-left: 3px solid #F5B841;
+  border-radius: 0 8px 8px 0;
+}
+.zsb-catlink:hover { background: rgba(245, 184, 65, .2); }
+.zsb-list { list-style: none; margin: 0; padding: 0 0 4px 4px; }
+.zsb-list li a {
+  display: block;
+  padding: 7px 10px;
+  font-size: .85rem;
+  line-height: 1.5;
+  color: #3f4b57;
+  text-decoration: none;
+  border-radius: 6px;
+  white-space: normal;
+}
+.zsb-list li a:hover { background: rgba(245, 184, 65, .14); color: #8a5a00; }
+
+.zsb-toggle { white-space: nowrap; width: auto; max-width: 64px; }
+.zsb-toggle span { white-space: nowrap; }
+
+.zsb-toggle { max-width: none !important; writing-mode: horizontal-tb !important; flex-direction: row !important; }
