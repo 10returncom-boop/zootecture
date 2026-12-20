@@ -2485,72 +2485,120 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/index-1200x630.jpg</image:loc>
+      <image:title>人寵共居・空間設計 × 行為科普</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/blog.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/blog-1200x630.jpg</image:loc>
+      <image:title>全部文章｜依分類與關鍵字找文章</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/cat-story.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/cat-story-1200x630.jpg</image:loc>
+      <image:title>貓咪物語｜貓咪護理、行為與品種指南</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/dog-diary.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/dog-diary-1200x630.jpg</image:loc>
+      <image:title>狗狗日記｜訓練、健康與品種介紹</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/home-design.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/home-design-1200x630.jpg</image:loc>
+      <image:title>居家設計｜寵物友善的佈置與收納</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/outdoor-adventure.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/outdoor-adventure-1200x630.jpg</image:loc>
+      <image:title>戶外探險｜散步、旅行與外出安全</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/pet-art.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/pet-art-1200x630.jpg</image:loc>
+      <image:title>寵物藝術｜畫作、文創與美感生活</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/pet-daily.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/pet-daily-1200x630.jpg</image:loc>
+      <image:title>萌寵日常｜可愛療癒的毛孩日常故事</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/pet-education.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/pet-education-1200x630.jpg</image:loc>
+      <image:title>寵物教育｜行為矯正與正向訓練</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/pet-health.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/pet-health-1200x630.jpg</image:loc>
+      <image:title>寵物健康｜預防、照護與營養實務</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/pet-space.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/pet-space-1200x630.jpg</image:loc>
+      <image:title>寵物空間規劃｜動線、貓道與收納配置</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/tags.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+      <image:image>
+      <image:loc>https://zootecture.com/images/og/tags-1200x630.jpg</image:loc>
+      <image:title>主題標籤｜依標籤快速跳轉主題</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://zootecture.com/posts/cat-scratch-solution.html</loc>
@@ -4171,5 +4219,25 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://zootecture.com/shop.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://zootecture.com/images/og/shop-1200x630.jpg</image:loc>
+      <image:title>入梯城商城｜知識選物與毛孩好物</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://zootecture.com/search.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <image:image>
+      <image:loc>https://zootecture.com/images/og/search-1200x630.jpg</image:loc>
+      <image:title>站內搜尋｜用關鍵字找需要的文章</image:title>
+    </image:image>
   </url>
 </urlset>
