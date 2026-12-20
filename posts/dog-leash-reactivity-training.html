@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -462,7 +479,7 @@ main.container article{min-width:0;max-width:100%}
 <p>先講最重要的一件事：<strong>用力拉、大聲罵、噴水，這些做法都會讓它變嚴重。</strong>因為牠會把「其他狗出現」跟「我會痛、會被罵」綁在一起，恐懼加深，反應更激烈。</p>
 <h2>先分清楚：興奮型還是恐懼型？</h2>
 <p>兩種外表很像，內在完全相反，但訓練的核心邏輯其實一樣：拉開距離、建立正向連結。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>興奮型與恐懼型反應對照<span>外觀接近，內在動力相反</span></caption><thead><tr><th>觀察點</th><th>興奮型</th><th>恐懼型</th></tr></thead><tbody><tr><th>想幹嘛</th><td data-label="興奮型">想衝過去玩、打招呼</td><td data-label="恐懼型">想讓對方離開、保持距離</td></tr><tr><th>身體</th><td data-label="興奮型">前傾、尾巴高擺、屁股扭</td><td data-label="恐懼型">後縮、尾巴夾、重心往後</td></tr><tr><th>聲音</th><td data-label="興奮型">短促高音吠叫、嗚嗚叫</td><td data-label="恐懼型">低吼、連續吠、邊吠邊退</td></tr><tr><th>被拉開後</th><td data-label="興奮型">還是很亢奮，回頭一直看</td><td data-label="恐懼型">鬆一口氣，但仍在警戒</td></tr><tr><th>常見說法</th><td data-label="興奮型">「牠只是想玩」</td><td data-label="恐懼型">「牠很兇」</td></tr><tr><th>風險</th><td data-label="興奮型">挫折累積後轉為防禦</td><td class="warn" data-label="恐懼型">跳過警告直接撲咬</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>看牠「往哪個方向用力」</strong>。往前是興奮，往後或往側是恐懼。這一項比叫聲更能判斷。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>興奮型與恐懼型反應對照<span>外觀接近，內在動力相反</span></caption><thead><tr><th>觀察點</th><th>重點</th></tr></thead><tbody><tr><th>想幹嘛</th><td><div class="kv"><span class="k">興奮型</span><span class="v">想衝過去玩、打招呼</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">想讓對方離開、保持距離</span></div></td></tr><tr><th>身體</th><td><div class="kv"><span class="k">興奮型</span><span class="v">前傾、尾巴高擺、屁股扭</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">後縮、尾巴夾、重心往後</span></div></td></tr><tr><th>聲音</th><td><div class="kv"><span class="k">興奮型</span><span class="v">短促高音吠叫、嗚嗚叫</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">低吼、連續吠、邊吠邊退</span></div></td></tr><tr><th>被拉開後</th><td><div class="kv"><span class="k">興奮型</span><span class="v">還是很亢奮，回頭一直看</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">鬆一口氣，但仍在警戒</span></div></td></tr><tr><th>常見說法</th><td><div class="kv"><span class="k">興奮型</span><span class="v">「牠只是想玩」</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">「牠很兇」</span></div></td></tr><tr><th>風險</th><td><div class="kv"><span class="k">興奮型</span><span class="v">挫折累積後轉為防禦</span></div><div class="kv"><span class="k">恐懼型</span><span class="v">跳過警告直接撲咬</span></div></td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>看牠「往哪個方向用力」</strong>。往前是興奮，往後或往側是恐懼。這一項比叫聲更能判斷。</p></div>
 <h2>關鍵概念：每隻狗都有一條「看不見的線」</h2>
 <p>這條線叫<strong>閾值</strong>，也就是牠還能思考、還能吃零食、還能回應你的最遠距離。</p>
 <ul>
@@ -489,7 +506,7 @@ main.container article{min-width:0;max-width:100%}
 </ul>
 <p>目的是讓牠有一個穩定的動作可以做，而不是只能盯著刺激源累積情緒。這對「很難轉移」的狗特別有效。</p>
 <h2>裝備怎麼選？這四種差很多</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種牽繩裝備比較<span>反應性狗狗的裝備選擇，直接影響你能不能控制</span></caption><thead><tr><th>裝備</th><th>控制力</th><th>對頸部負擔</th><th>適合反應性狗</th><th>備註</th></tr></thead><tbody><tr><th>項圈</th><td data-label="控制力">★★</td><td class="warn" data-label="對頸部負擔">高</td><td class="warn" data-label="適合反應性狗">不建議</td><td data-label="備註">爆衝時壓力全在氣管</td></tr><tr><th>後扣胸背</th><td data-label="控制力">★★★</td><td class="good" data-label="對頸部負擔">低</td><td data-label="適合反應性狗">可用</td><td data-label="備註">爆衝時仍會被往前帶</td></tr><tr><th>前扣胸背</th><td data-label="控制力">★★★★★</td><td class="good" data-label="對頸部負擔">低</td><td class="good" data-label="適合反應性狗">首選</td><td data-label="備註">力量往側邊導引，牠會自然轉身</td></tr><tr><th>伸縮牽繩</th><td data-label="控制力">★</td><td data-label="對頸部負擔">中</td><td class="warn" data-label="適合反應性狗">不建議</td><td data-label="備註">距離難控，來不及收回</td></tr></tbody></table><p class="cmp-note">選購重點：<strong>腋下不要磨、胸前不要壓</strong>。裝備不合身，牠會更抗拒，訓練效果直接打折。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四種牽繩裝備比較<span>反應性狗狗的裝備選擇，直接影響你能不能控制</span></caption><thead><tr><th>裝備</th><th>重點</th></tr></thead><tbody><tr><th>項圈</th><td><div class="kv"><span class="k">控制力</span><span class="v">★★</span></div><div class="kv"><span class="k">對頸部負擔</span><span class="v">高</span></div><div class="kv"><span class="k">適合反應性狗</span><span class="v">不建議</span></div><div class="kv"><span class="k">備註</span><span class="v">爆衝時壓力全在氣管</span></div></td></tr><tr><th>後扣胸背</th><td><div class="kv"><span class="k">控制力</span><span class="v">★★★</span></div><div class="kv"><span class="k">對頸部負擔</span><span class="v">低</span></div><div class="kv"><span class="k">適合反應性狗</span><span class="v">可用</span></div><div class="kv"><span class="k">備註</span><span class="v">爆衝時仍會被往前帶</span></div></td></tr><tr><th>前扣胸背</th><td><div class="kv"><span class="k">控制力</span><span class="v">★★★★★</span></div><div class="kv"><span class="k">對頸部負擔</span><span class="v">低</span></div><div class="kv"><span class="k">適合反應性狗</span><span class="v">首選</span></div><div class="kv"><span class="k">備註</span><span class="v">力量往側邊導引，牠會自然轉身</span></div></td></tr><tr><th>伸縮牽繩</th><td><div class="kv"><span class="k">控制力</span><span class="v">★</span></div><div class="kv"><span class="k">對頸部負擔</span><span class="v">中</span></div><div class="kv"><span class="k">適合反應性狗</span><span class="v">不建議</span></div><div class="kv"><span class="k">備註</span><span class="v">距離難控，來不及收回</span></div></td></tr></tbody></table><p class="cmp-note">選購重點：<strong>腋下不要磨、胸前不要壓</strong>。裝備不合身，牠會更抗拒，訓練效果直接打折。</p></div>
 <h2>散步遇到突發狀況的應急流程</h2>
 <ol>
 <li><strong>不要站在原地對峙</strong>：站在路中間是壓力最高的位置。</li>

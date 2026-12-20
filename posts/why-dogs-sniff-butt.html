@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -464,10 +481,10 @@ main.container article{min-width:0;max-width:100%}
 <p>這不是玄學，是嗅覺系統的資訊處理能力。人類靠眼睛看長相，狗靠鼻子讀資料。</p>
 <h3>牠的視力沒那麼好，嗅覺才是主頻道</h3>
 <p>狗的視力在近距離還行，但遠距離的細節很差。面對面聞鼻子只能算「打個招呼、確認一下」，資訊量很少；要真正認識一個新朋友，還是得靠屁股那一區的氣味。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>聞哪裡，能讀到什麼<span>狗狗的「社交資料庫」其實分區很清楚</span></caption><thead><tr><th>聞的位置</th><th>能讀到的資訊</th><th>社交意義</th><th>常見時機</th></tr></thead><tbody><tr><th>肛門周圍</th><td data-label="能讀到的資訊">性別、年齡、情緒、健康、飲食</td><td class="good" data-label="社交意義">深度認識，等於交換完整檔案</td><td data-label="常見時機">第一次見面、久違重逢</td></tr><tr><th>口鼻</th><td data-label="能讀到的資訊">剛剛吃了什麼、去過哪裡</td><td data-label="社交意義">基本問候</td><td data-label="常見時機">見面頭幾秒</td></tr><tr><th>耳朵與頸側</th><td data-label="能讀到的資訊">個體氣味、熟悉的同伴</td><td data-label="社交意義">確認是不是熟人</td><td data-label="常見時機">回家後互相檢查</td></tr><tr><th>尿痕、電線桿</th><td data-label="能讀到的資訊">誰來過、什麼時候來</td><td data-label="社交意義">環境情報，非社交</td><td data-label="常見時機">散步沿途</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>牠聞的不是「屁股」，是「訊息」</strong>。把這件事想成讀訊息，你就比較不會覺得尷尬。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>聞哪裡，能讀到什麼<span>狗狗的「社交資料庫」其實分區很清楚</span></caption><thead><tr><th>聞的位置</th><th>重點</th></tr></thead><tbody><tr><th>肛門周圍</th><td><div class="kv"><span class="k">能讀到的資訊</span><span class="v">性別、年齡、情緒、健康、飲食</span></div><div class="kv"><span class="k">社交意義</span><span class="v">深度認識，等於交換完整檔案</span></div><div class="kv"><span class="k">常見時機</span><span class="v">第一次見面、久違重逢</span></div></td></tr><tr><th>口鼻</th><td><div class="kv"><span class="k">能讀到的資訊</span><span class="v">剛剛吃了什麼、去過哪裡</span></div><div class="kv"><span class="k">社交意義</span><span class="v">基本問候</span></div><div class="kv"><span class="k">常見時機</span><span class="v">見面頭幾秒</span></div></td></tr><tr><th>耳朵與頸側</th><td><div class="kv"><span class="k">能讀到的資訊</span><span class="v">個體氣味、熟悉的同伴</span></div><div class="kv"><span class="k">社交意義</span><span class="v">確認是不是熟人</span></div><div class="kv"><span class="k">常見時機</span><span class="v">回家後互相檢查</span></div></td></tr><tr><th>尿痕、電線桿</th><td><div class="kv"><span class="k">能讀到的資訊</span><span class="v">誰來過、什麼時候來</span></div><div class="kv"><span class="k">社交意義</span><span class="v">環境情報，非社交</span></div><div class="kv"><span class="k">常見時機</span><span class="v">散步沿途</span></div></td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>牠聞的不是「屁股」，是「訊息」</strong>。把這件事想成讀訊息，你就比較不會覺得尷尬。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/why-dogs-sniff-butt-2.webp" alt="環境安全、兩隻狗都放鬆時，給牠幾秒鐘完成社交是合理的｜狗狗日記" title="環境安全、兩隻狗都放鬆時，給牠幾秒鐘完成社交是合理的" loading="lazy"><figcaption>環境安全、兩隻狗都放鬆時，給牠幾秒鐘完成社交是合理的</figcaption></figure>
 <h2>不是每次聞屁股都友善：看身體語言</h2>
-<p>同樣是湊過去聞，放鬆的聞跟施壓的聞，長得完全不一樣。這張表建議存下來。</p><div class="cmp-wrap"><table class="cmp-table"><caption>友善打招呼 vs 該立刻隔開<span>出現右欄兩項以上，直接把狗帶走</span></caption><thead><tr><th>觀察點</th><th>友善：可以讓牠完成社交</th><th>警訊：立刻溫和帶離</th></tr></thead><tbody><tr><th>身體線條</th><td data-label="友善：可以讓牠完成社交">柔軟、曲線、會微微擺動</td><td class="warn" data-label="警訊：立刻溫和帶離">僵硬、像塊木板</td></tr><tr><th>尾巴</th><td data-label="友善：可以讓牠完成社交">自然擺動、位置放鬆</td><td class="warn" data-label="警訊：立刻溫和帶離">僵直高舉、快速小幅度抖動</td></tr><tr><th>毛髮</th><td data-label="友善：可以讓牠完成社交">平順</td><td class="warn" data-label="警訊：立刻溫和帶離">背部毛整片豎起</td></tr><tr><th>動作</th><td data-label="友善：可以讓牠完成社交">聞幾秒就分開，輪流聞</td><td class="warn" data-label="警訊：立刻溫和帶離">一路往前壓、把對方逼到牆角</td></tr><tr><th>聲音</th><td data-label="友善：可以讓牠完成社交">安靜或輕微鼻音</td><td class="warn" data-label="警訊：立刻溫和帶離">低吼、喘氣突然變重</td></tr><tr><th>眼神</th><td data-label="友善：可以讓牠完成社交">眼神柔和、會移開</td><td class="warn" data-label="警訊：立刻溫和帶離">死盯、眼白露出</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>「一直往前壓」是最容易被誤判的訊號</strong>。飼主常以為牠很熱情，其實那是施壓，對方已經在退了。</p></div>
+<p>同樣是湊過去聞，放鬆的聞跟施壓的聞，長得完全不一樣。這張表建議存下來。</p><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>友善打招呼 vs 該立刻隔開<span>出現右欄兩項以上，直接把狗帶走</span></caption><thead><tr><th>觀察點</th><th>重點</th></tr></thead><tbody><tr><th>身體線條</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">柔軟、曲線、會微微擺動</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">僵硬、像塊木板</span></div></td></tr><tr><th>尾巴</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">自然擺動、位置放鬆</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">僵直高舉、快速小幅度抖動</span></div></td></tr><tr><th>毛髮</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">平順</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">背部毛整片豎起</span></div></td></tr><tr><th>動作</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">聞幾秒就分開，輪流聞</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">一路往前壓、把對方逼到牆角</span></div></td></tr><tr><th>聲音</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">安靜或輕微鼻音</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">低吼、喘氣突然變重</span></div></td></tr><tr><th>眼神</th><td><div class="kv"><span class="k">友善：可以讓牠完成社交</span><span class="v">眼神柔和、會移開</span></div><div class="kv"><span class="k">警訊：立刻溫和帶離</span><span class="v">死盯、眼白露出</span></div></td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>「一直往前壓」是最容易被誤判的訊號</strong>。飼主常以為牠很熱情，其實那是施壓，對方已經在退了。</p></div>
 <h2>飼主最常犯的錯：一聞就猛拉、順便開罵</h2>
 <p>這是最常見、也最傷的一個動作。每次牠想聞，你就用力扯牽繩、大聲制止。久了牠會學到一件事：<strong>「其他狗出現 = 我會被拉、被罵」</strong>。</p>
 <p>結果是什麼？牠開始對所有狗都緊張，先發制人地吠叫、撲上去。你以為牠變兇了，其實是你把「社交」跟「處罰」綁在一起了。</p>

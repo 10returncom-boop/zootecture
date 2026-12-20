@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,7 +477,7 @@ main.container article{min-width:0;max-width:100%}
 <p>這篇不勸退也不勸敗，只把「短腿」這件事拆開來看。你看完再決定，會比看一百張萌照有用。</p>
 <h2>一、先分清楚：矮腳貓不是一個品種</h2>
 <p>很多人以為「矮腳貓」就是一個品種，其實市面上至少有三種名字，骨架來源與外觀都不一樣。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>矮腳貓三大類型比較<span>名字很像，血統與外觀差很多</span></caption><thead><tr><th>類型</th><th>外觀特徵</th><th>毛長</th><th>常見混淆</th></tr></thead><tbody><tr><th>曼基康</th><td data-label="外觀特徵">短腿、身形正常</td><td data-label="毛長">短毛為主</td><td data-label="常見混淆">被當成「所有矮腳貓」的代稱</td></tr><tr><th>米努特</th><td data-label="外觀特徵">短腿＋圓臉＋蓬毛</td><td data-label="毛長">長毛</td><td class="warn" data-label="常見混淆">常被誤叫「布偶矮腳」</td></tr><tr><th>巴比諾</th><td data-label="外觀特徵">短腿＋無毛或極短毛</td><td data-label="毛長">無毛</td><td data-label="常見混淆">皮膚照護需求完全不同</td></tr><tr><th>混種短腿</th><td data-label="外觀特徵">腿短但血統不明</td><td data-label="毛長">不一定</td><td class="warn" data-label="常見混淆">健康資訊最不透明</td></tr></tbody></table><p class="cmp-note">名稱不等於健康無虞。<strong>血統不明的短腿貓，骨架風險最難預測</strong>，買之前務必看過父母與幼貓的活動影片。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>矮腳貓三大類型比較<span>名字很像，血統與外觀差很多</span></caption><thead><tr><th>類型</th><th>重點</th></tr></thead><tbody><tr><th>曼基康</th><td><div class="kv"><span class="k">外觀特徵</span><span class="v">短腿、身形正常</span></div><div class="kv"><span class="k">毛長</span><span class="v">短毛為主</span></div><div class="kv"><span class="k">常見混淆</span><span class="v">被當成「所有矮腳貓」的代稱</span></div></td></tr><tr><th>米努特</th><td><div class="kv"><span class="k">外觀特徵</span><span class="v">短腿＋圓臉＋蓬毛</span></div><div class="kv"><span class="k">毛長</span><span class="v">長毛</span></div><div class="kv"><span class="k">常見混淆</span><span class="v">常被誤叫「布偶矮腳」</span></div></td></tr><tr><th>巴比諾</th><td><div class="kv"><span class="k">外觀特徵</span><span class="v">短腿＋無毛或極短毛</span></div><div class="kv"><span class="k">毛長</span><span class="v">無毛</span></div><div class="kv"><span class="k">常見混淆</span><span class="v">皮膚照護需求完全不同</span></div></td></tr><tr><th>混種短腿</th><td><div class="kv"><span class="k">外觀特徵</span><span class="v">腿短但血統不明</span></div><div class="kv"><span class="k">毛長</span><span class="v">不一定</span></div><div class="kv"><span class="k">常見混淆</span><span class="v">健康資訊最不透明</span></div></td></tr></tbody></table><p class="cmp-note">名稱不等於健康無虞。<strong>血統不明的短腿貓，骨架風險最難預測</strong>，買之前務必看過父母與幼貓的活動影片。</p></div>
 <h2>二、短腿的代價：不是「不會痛」，是「吃力」</h2>
 <p>曼基康的短腿來自軟骨發育相關的基因變異。這個變異讓長骨變短，但身體其他部位照正常比例長。結果就是：一隻體重正常的貓，用更短的力臂去撐同樣的重量。</p>
 <p>實務上會看到幾件事：</p>
@@ -473,7 +490,7 @@ main.container article{min-width:0;max-width:100%}
 <p>所以獸醫常說的一句話很實在：<strong>矮腳貓的照護核心是體重，不是補品</strong>。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/munchkin-cat-care-guide-2.webp" alt="洗澡不用太常，約1～2個月一次即可，選用貓專用洗毛劑，洗完務必吹乾。日常也要定期清潔耳朵、修剪指甲，避免指甲過長勾住東西。｜貓咪物語" title="洗澡不用太常，約1～2個月一次即可，選用貓專用洗毛劑，洗完務必吹乾。日常也要定期清潔耳朵、修剪指甲，避免指甲過長勾住東西。" loading="lazy"><figcaption>洗澡不用太常，約1～2個月一次即可，選用貓專用洗毛劑，洗完務必吹乾。日常也要定期清潔耳朵、修剪指甲，避免指甲過長勾住東西。</figcaption></figure>
 <h2>三、居家改造：尺寸比你想的精細</h2>
-<p>一般貓的跳台高度可以拉到天花板，矮腳貓不行。差距不在「能不能跳」，在「落地安不安全」。</p><div class="cmp-wrap"><table class="cmp-table"><caption>一般貓與矮腳貓的空間配置對照<span>同一個家，兩套尺寸</span></caption><thead><tr><th>項目</th><th>一般成貓</th><th>矮腳貓建議</th><th>原因</th></tr></thead><tbody><tr><th>跳台層高</th><td data-label="一般成貓">40–50 公分</td><td data-label="矮腳貓建議">20–30 公分</td><td data-label="原因">降低落地衝擊</td></tr><tr><th>砂盆門檻</th><td data-label="一般成貓">可加高防砂</td><td data-label="矮腳貓建議">低門檻或前開</td><td data-label="原因">跨欄吃力</td></tr><tr><th>食碗高度</th><td data-label="一般成貓">平放即可</td><td data-label="矮腳貓建議">略墊高 3–5 公分</td><td data-label="原因">減少前肢與頸部負擔</td></tr><tr><th>貓抓板</th><td data-label="一般成貓">直立式</td><td data-label="矮腳貓建議">斜面或平躺式</td><td data-label="原因">站直伸展較費力</td></tr><tr><th>地板</th><td data-label="一般成貓">不拘</td><td data-label="矮腳貓建議">止滑、避免光滑磁磚</td><td class="warn" data-label="原因">滑倒風險高</td></tr><tr><th>沙發落差</th><td data-label="一般成貓">直接跳</td><td data-label="矮腳貓建議">加踏板或軟墊</td><td data-label="原因">落地緩衝</td></tr></tbody></table><p class="cmp-note">預算有限的話，先做兩件事：<strong>止滑地墊</strong>與<strong>沙發前的踏板</strong>。這兩項對日常安全影響最大。</p></div>
+<p>一般貓的跳台高度可以拉到天花板，矮腳貓不行。差距不在「能不能跳」，在「落地安不安全」。</p><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>一般貓與矮腳貓的空間配置對照<span>同一個家，兩套尺寸</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>跳台層高</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">40–50 公分</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">20–30 公分</span></div><div class="kv"><span class="k">原因</span><span class="v">降低落地衝擊</span></div></td></tr><tr><th>砂盆門檻</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">可加高防砂</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">低門檻或前開</span></div><div class="kv"><span class="k">原因</span><span class="v">跨欄吃力</span></div></td></tr><tr><th>食碗高度</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">平放即可</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">略墊高 3–5 公分</span></div><div class="kv"><span class="k">原因</span><span class="v">減少前肢與頸部負擔</span></div></td></tr><tr><th>貓抓板</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">直立式</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">斜面或平躺式</span></div><div class="kv"><span class="k">原因</span><span class="v">站直伸展較費力</span></div></td></tr><tr><th>地板</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">不拘</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">止滑、避免光滑磁磚</span></div><div class="kv"><span class="k">原因</span><span class="v">滑倒風險高</span></div></td></tr><tr><th>沙發落差</th><td><div class="kv"><span class="k">一般成貓</span><span class="v">直接跳</span></div><div class="kv"><span class="k">矮腳貓建議</span><span class="v">加踏板或軟墊</span></div><div class="kv"><span class="k">原因</span><span class="v">落地緩衝</span></div></td></tr></tbody></table><p class="cmp-note">預算有限的話，先做兩件事：<strong>止滑地墊</strong>與<strong>沙發前的踏板</strong>。這兩項對日常安全影響最大。</p></div>
 <h2>四、繁殖倫理：為什麼獸醫多半不鼓勵買</h2>
 <p>短腿基因是顯性，兩隻短腿交配會出現「雙顯性」的胚胎，這在文獻中與嚴重骨骼發育問題有關，往往無法存活。因此負責任的繁殖者會用短腿配長腿。</p>
 <p>問題是，市面上不少來源並不遵循這件事。你在寵物店看到的一窩短腿，可能看不出父母是誰、做過什麼檢查。</p>

@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,8 +476,8 @@ main.container article{min-width:0;max-width:100%}
 <p>很多飼主以為是「吃醋」，其實是<strong>資源與地位感被打破</strong>。</p>
 <p>處理原則不是處罰舊的，也不是偏愛新的，是重建秩序。</p>
 <h2>一、五種退化行為與原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>退化行為與真正原因<span>不是報復</span></caption><thead><tr><th>行為</th><th>真正原因</th><th>常見誤解</th><th>優先處理</th></tr></thead><tbody><tr><th>亂尿</th><td data-label="真正原因">領域與砂盆壓力</td><td data-label="常見誤解">報復</td><td data-label="優先處理">砂盆數量與位置</td></tr><tr><th>躲藏</th><td data-label="真正原因">安全感不足</td><td data-label="常見誤解">自閉</td><td data-label="優先處理">增加高處與出口</td></tr><tr><th>不吃</th><td data-label="真正原因">資源競爭</td><td data-label="常見誤解">挑食</td><td data-label="優先處理">分開餵食</td></tr><tr><th>黏人</th><td data-label="真正原因">地位不確定</td><td data-label="常見誤解">撒嬌</td><td data-label="優先處理">固定一對一時間</td></tr><tr><th>攻擊新成員</th><td data-label="真正原因">防禦與界線</td><td data-label="常見誤解">兇</td><td data-label="優先處理">降低相遇頻率</td></tr></tbody></table><p class="cmp-note">最常見的誤判是<strong>把亂尿當報復</strong>。處罰只會讓牠更沒安全感。</p></div>
-<h2>二、分階段修復</h2><div class="cmp-wrap"><table class="cmp-table"><caption>四階段修復流程<span>寧慢不要快</span></caption><thead><tr><th>階段</th><th>時間</th><th>做法</th><th>觀察</th></tr></thead><tbody><tr><th>分區</th><td data-label="時間">第 1 週</td><td data-label="做法">完全分開，各自生活</td><td data-label="觀察">舊毛孩是否恢復進食</td></tr><tr><th>氣味</th><td data-label="時間">第 1–2 週</td><td data-label="做法">交換布料、隔門相處</td><td data-label="觀察">是否願意靠近門</td></tr><tr><th>短暫見面</th><td data-label="時間">第 3 週</td><td data-label="做法">3–5 分鐘，有零食</td><td data-label="觀察">是否出現警訊</td></tr><tr><th>共處</th><td data-label="時間">第 4 週起</td><td data-label="做法">延長時間、增加資源</td><td data-label="觀察">是否回穩</td></tr></tbody></table><p class="cmp-note"><strong>資源要加倍</strong>：砂盆、水碗、睡窩、藏身處各多一套。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>退化行為與真正原因<span>不是報復</span></caption><thead><tr><th>行為</th><th>重點</th></tr></thead><tbody><tr><th>亂尿</th><td><div class="kv"><span class="k">真正原因</span><span class="v">領域與砂盆壓力</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">報復</span></div><div class="kv"><span class="k">優先處理</span><span class="v">砂盆數量與位置</span></div></td></tr><tr><th>躲藏</th><td><div class="kv"><span class="k">真正原因</span><span class="v">安全感不足</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">自閉</span></div><div class="kv"><span class="k">優先處理</span><span class="v">增加高處與出口</span></div></td></tr><tr><th>不吃</th><td><div class="kv"><span class="k">真正原因</span><span class="v">資源競爭</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">挑食</span></div><div class="kv"><span class="k">優先處理</span><span class="v">分開餵食</span></div></td></tr><tr><th>黏人</th><td><div class="kv"><span class="k">真正原因</span><span class="v">地位不確定</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">撒嬌</span></div><div class="kv"><span class="k">優先處理</span><span class="v">固定一對一時間</span></div></td></tr><tr><th>攻擊新成員</th><td><div class="kv"><span class="k">真正原因</span><span class="v">防禦與界線</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">兇</span></div><div class="kv"><span class="k">優先處理</span><span class="v">降低相遇頻率</span></div></td></tr></tbody></table><p class="cmp-note">最常見的誤判是<strong>把亂尿當報復</strong>。處罰只會讓牠更沒安全感。</p></div>
+<h2>二、分階段修復</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四階段修復流程<span>寧慢不要快</span></caption><thead><tr><th>階段</th><th>重點</th></tr></thead><tbody><tr><th>分區</th><td><div class="kv"><span class="k">時間</span><span class="v">第 1 週</span></div><div class="kv"><span class="k">做法</span><span class="v">完全分開，各自生活</span></div><div class="kv"><span class="k">觀察</span><span class="v">舊毛孩是否恢復進食</span></div></td></tr><tr><th>氣味</th><td><div class="kv"><span class="k">時間</span><span class="v">第 1–2 週</span></div><div class="kv"><span class="k">做法</span><span class="v">交換布料、隔門相處</span></div><div class="kv"><span class="k">觀察</span><span class="v">是否願意靠近門</span></div></td></tr><tr><th>短暫見面</th><td><div class="kv"><span class="k">時間</span><span class="v">第 3 週</span></div><div class="kv"><span class="k">做法</span><span class="v">3–5 分鐘，有零食</span></div><div class="kv"><span class="k">觀察</span><span class="v">是否出現警訊</span></div></td></tr><tr><th>共處</th><td><div class="kv"><span class="k">時間</span><span class="v">第 4 週起</span></div><div class="kv"><span class="k">做法</span><span class="v">延長時間、增加資源</span></div><div class="kv"><span class="k">觀察</span><span class="v">是否回穩</span></div></td></tr></tbody></table><p class="cmp-note"><strong>資源要加倍</strong>：砂盆、水碗、睡窩、藏身處各多一套。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/multi-pet-old-pet-regression-2.webp" alt="新成員來了，舊毛孩開始亂尿：多寵家庭的退化行為怎麼處理｜寵物教育" title="新成員來了，舊毛孩開始亂尿：多寵家庭的退化行為怎麼處理" loading="lazy"><figcaption></figcaption></figure>
 <h2>三、五個不敗原則</h2>
 <ol>

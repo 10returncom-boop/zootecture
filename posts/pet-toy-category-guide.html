@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -458,9 +475,9 @@ main.container article{min-width:0;max-width:100%}
 <p>「買了十個玩具，牠只玩那個破紙箱。」</p>
 <p>問題通常不在數量，在<strong>類別</strong>。玩具要滿足不同需求，不是堆一堆同類的。</p>
 <h2>一、四大類與用途</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>玩具四大類<span>各滿足不同需求</span></caption><thead><tr><th>類別</th><th>滿足什麼</th><th>例子</th><th>頻率</th></tr></thead><tbody><tr><th>狩獵</th><td data-label="滿足什麼">追逐與捕捉</td><td data-label="例子">逗貓棒、飛盤、拉扯繩</td><td data-label="頻率">每天</td></tr><tr><th>啃咬</th><td data-label="滿足什麼">口腔與減壓</td><td data-label="例子">咬膠、耐咬骨、貓草玩具</td><td data-label="頻率">每天</td></tr><tr><th>益智</th><td data-label="滿足什麼">思考與解決問題</td><td data-label="例子">藏食球、嗅聞墊、慢食盤</td><td data-label="頻率">每週 2–3 次</td></tr><tr><th>陪伴</th><td data-label="滿足什麼">安全感</td><td data-label="例子">絨毛玩偶、可抱墊</td><td data-label="頻率">常駐</td></tr><tr><th>破壞型</th><td data-label="滿足什麼">撕咬出口</td><td data-label="例子">紙箱、可撕紙</td><td data-label="頻率">視情況</td></tr></tbody></table><p class="cmp-note">四類都有，行為問題會少一半。只買一類，需求就不均衡。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>玩具四大類<span>各滿足不同需求</span></caption><thead><tr><th>類別</th><th>重點</th></tr></thead><tbody><tr><th>狩獵</th><td><div class="kv"><span class="k">滿足什麼</span><span class="v">追逐與捕捉</span></div><div class="kv"><span class="k">例子</span><span class="v">逗貓棒、飛盤、拉扯繩</span></div><div class="kv"><span class="k">頻率</span><span class="v">每天</span></div></td></tr><tr><th>啃咬</th><td><div class="kv"><span class="k">滿足什麼</span><span class="v">口腔與減壓</span></div><div class="kv"><span class="k">例子</span><span class="v">咬膠、耐咬骨、貓草玩具</span></div><div class="kv"><span class="k">頻率</span><span class="v">每天</span></div></td></tr><tr><th>益智</th><td><div class="kv"><span class="k">滿足什麼</span><span class="v">思考與解決問題</span></div><div class="kv"><span class="k">例子</span><span class="v">藏食球、嗅聞墊、慢食盤</span></div><div class="kv"><span class="k">頻率</span><span class="v">每週 2–3 次</span></div></td></tr><tr><th>陪伴</th><td><div class="kv"><span class="k">滿足什麼</span><span class="v">安全感</span></div><div class="kv"><span class="k">例子</span><span class="v">絨毛玩偶、可抱墊</span></div><div class="kv"><span class="k">頻率</span><span class="v">常駐</span></div></td></tr><tr><th>破壞型</th><td><div class="kv"><span class="k">滿足什麼</span><span class="v">撕咬出口</span></div><div class="kv"><span class="k">例子</span><span class="v">紙箱、可撕紙</span></div><div class="kv"><span class="k">頻率</span><span class="v">視情況</span></div></td></tr></tbody></table><p class="cmp-note">四類都有，行為問題會少一半。只買一類，需求就不均衡。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-toy-category-guide-2.webp" alt="逗貓棒（羽毛 / 絨毛替換頭）、激光筆、彈跳小球、響紙老鼠。模擬獵物移動，釋放狩獵本能；激光筆記得最後要有實體玩具讓貓「抓到」，避免挫折感。｜寵物教育" title="逗貓棒（羽毛 / 絨毛替換頭）、激光筆、彈跳小球、響紙老鼠。模擬獵物移動，釋放狩獵本能；激光筆記得最後要有實體玩具讓貓「抓到」，避免挫折感。" loading="lazy"><figcaption>逗貓棒（羽毛 / 絨毛替換頭）、激光筆、彈跳小球、響紙老鼠。模擬獵物移動，釋放狩獵本能；激光筆記得最後要有實體玩具讓貓「抓到」，避免挫折感。</figcaption></figure>
-<h2>二、挑選重點</h2><div class="cmp-wrap"><table class="cmp-table"><caption>各類挑選重點<span>看體型與咬合力</span></caption><thead><tr><th>類別</th><th>尺寸</th><th>材質</th><th>避免</th></tr></thead><tbody><tr><th>狩獵</th><td data-label="尺寸">略小於獵物</td><td data-label="材質">布、羽毛、繩</td><td data-label="避免">長細線</td></tr><tr><th>啃咬</th><td data-label="尺寸">大於口部</td><td data-label="材質">食品級橡膠</td><td data-label="避免">易碎硬塑膠</td></tr><tr><th>益智</th><td data-label="尺寸">依體型分級</td><td data-label="材質">可拆洗</td><td data-label="避免">縫隙過小</td></tr><tr><th>陪伴</th><td data-label="尺寸">接近身體大小</td><td data-label="材質">無小零件</td><td data-label="避免">易掉毛絨</td></tr><tr><th>破壞型</th><td data-label="尺寸">可整片撕</td><td data-label="材質">無油墨紙</td><td data-label="避免">有膠帶</td></tr></tbody></table><p class="cmp-note">最常買錯的是<strong>益智玩具</strong>。太難會放棄，太簡單會無聊。</p></div>
+<h2>二、挑選重點</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>各類挑選重點<span>看體型與咬合力</span></caption><thead><tr><th>類別</th><th>重點</th></tr></thead><tbody><tr><th>狩獵</th><td><div class="kv"><span class="k">尺寸</span><span class="v">略小於獵物</span></div><div class="kv"><span class="k">材質</span><span class="v">布、羽毛、繩</span></div><div class="kv"><span class="k">避免</span><span class="v">長細線</span></div></td></tr><tr><th>啃咬</th><td><div class="kv"><span class="k">尺寸</span><span class="v">大於口部</span></div><div class="kv"><span class="k">材質</span><span class="v">食品級橡膠</span></div><div class="kv"><span class="k">避免</span><span class="v">易碎硬塑膠</span></div></td></tr><tr><th>益智</th><td><div class="kv"><span class="k">尺寸</span><span class="v">依體型分級</span></div><div class="kv"><span class="k">材質</span><span class="v">可拆洗</span></div><div class="kv"><span class="k">避免</span><span class="v">縫隙過小</span></div></td></tr><tr><th>陪伴</th><td><div class="kv"><span class="k">尺寸</span><span class="v">接近身體大小</span></div><div class="kv"><span class="k">材質</span><span class="v">無小零件</span></div><div class="kv"><span class="k">避免</span><span class="v">易掉毛絨</span></div></td></tr><tr><th>破壞型</th><td><div class="kv"><span class="k">尺寸</span><span class="v">可整片撕</span></div><div class="kv"><span class="k">材質</span><span class="v">無油墨紙</span></div><div class="kv"><span class="k">避免</span><span class="v">有膠帶</span></div></td></tr></tbody></table><p class="cmp-note">最常買錯的是<strong>益智玩具</strong>。太難會放棄，太簡單會無聊。</p></div>
 <h2>三、每日搭配建議</h2>
 <ol>
 <li><strong>早上</strong>：藏食或嗅聞，消耗精力。</li>

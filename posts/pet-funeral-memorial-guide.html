@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,9 +477,9 @@ main.container article{min-width:0;max-width:100%}
 <p>這篇把流程拆成可以照著做的步驟。</p>
 <h2>一、先搞懂服務類型：四種方案差在哪</h2>
 <p>寵物禮儀的核心是遺體處理方式，其他都是加購。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種常見寵物後事方案<span>先選處理方式，再談紀念品</span></caption><thead><tr><th>方案</th><th>做法</th><th>能否取回骨灰</th><th>適合情況</th></tr></thead><tbody><tr><th>個別火化</th><td data-label="做法">單獨進爐</td><td data-label="能否取回骨灰">可以</td><td data-label="適合情況">想保留骨灰或做紀念品</td></tr><tr><th>集體火化</th><td data-label="做法">多隻一起</td><td data-label="能否取回骨灰">不可</td><td data-label="適合情況">不特別要求骨灰</td></tr><tr><th>樹葬／灑葬</th><td data-label="做法">骨灰回歸自然</td><td data-label="能否取回骨灰">不可</td><td data-label="適合情況">希望有儀式感的告別</td></tr><tr><th>紀念品製作</th><td data-label="做法">毛髮、骨灰加工</td><td data-label="能否取回骨灰">—</td><td data-label="適合情況">需要實體紀念物</td></tr></tbody></table><p class="cmp-note">務必確認<strong>「個別」是指全程單獨，還是只是分爐</strong>。這兩種費用差很多，說明方式也常模糊。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四種常見寵物後事方案<span>先選處理方式，再談紀念品</span></caption><thead><tr><th>方案</th><th>重點</th></tr></thead><tbody><tr><th>個別火化</th><td><div class="kv"><span class="k">做法</span><span class="v">單獨進爐</span></div><div class="kv"><span class="k">能否取回骨灰</span><span class="v">可以</span></div><div class="kv"><span class="k">適合情況</span><span class="v">想保留骨灰或做紀念品</span></div></td></tr><tr><th>集體火化</th><td><div class="kv"><span class="k">做法</span><span class="v">多隻一起</span></div><div class="kv"><span class="k">能否取回骨灰</span><span class="v">不可</span></div><div class="kv"><span class="k">適合情況</span><span class="v">不特別要求骨灰</span></div></td></tr><tr><th>樹葬／灑葬</th><td><div class="kv"><span class="k">做法</span><span class="v">骨灰回歸自然</span></div><div class="kv"><span class="k">能否取回骨灰</span><span class="v">不可</span></div><div class="kv"><span class="k">適合情況</span><span class="v">希望有儀式感的告別</span></div></td></tr><tr><th>紀念品製作</th><td><div class="kv"><span class="k">做法</span><span class="v">毛髮、骨灰加工</span></div><div class="kv"><span class="k">能否取回骨灰</span><span class="v">—</span></div><div class="kv"><span class="k">適合情況</span><span class="v">需要實體紀念物</span></div></td></tr></tbody></table><p class="cmp-note">務必確認<strong>「個別」是指全程單獨，還是只是分爐</strong>。這兩種費用差很多，說明方式也常模糊。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-funeral-memorial-guide-2.webp" alt="少子化、單身、高齡化讓寵物被定義為「家人」，飼主願意為後事投入情感與預算；每月超過1 萬隻毛孩往生，火化為唯一合法主流處理方式。｜萌寵日常" title="少子化、單身、高齡化讓寵物被定義為「家人」，飼主願意為後事投入情感與預算；每月超過1 萬隻毛孩往生，火化為唯一合法主流處理方式。" loading="lazy"><figcaption>少子化、單身、高齡化讓寵物被定義為「家人」，飼主願意為後事投入情感與預算；每月超過1 萬隻毛孩往生，火化為唯一合法主流處理方式。</figcaption></figure>
-<h2>二、費用結構：錢花在哪裡</h2><div class="cmp-wrap"><table class="cmp-table"><caption>寵物後事常見費用項目<span>依體重、地區與方案浮動</span></caption><thead><tr><th>項目</th><th>計價方式</th><th>備註</th><th>可否省</th></tr></thead><tbody><tr><th>遺體接運</th><td data-label="計價方式">依距離</td><td data-label="備註">夜間與假日另計</td><td data-label="可否省">自行送件可省</td></tr><tr><th>火化</th><td data-label="計價方式">依體重級距</td><td data-label="備註">個別高於集體</td><td data-label="可否省">方案選擇</td></tr><tr><th>骨灰罐</th><td data-label="計價方式">材質</td><td data-label="備註">可自備</td><td data-label="可否省">可省</td></tr><tr><th>紀念品</th><td data-label="計價方式">件數</td><td data-label="備註">毛髮、爪印、琉璃</td><td data-label="可否省">可省</td></tr><tr><th>告別儀式</th><td data-label="計價方式">場地與時長</td><td data-label="備註">可簡可繁</td><td data-label="可否省">可省</td></tr><tr><th>保存／安置</th><td data-label="計價方式">年費或一次性</td><td data-label="備註">塔位、居家安置</td><td data-label="可否省">依需求</td></tr></tbody></table><p class="cmp-note">報價時直接問：<strong>「這個價格包含到哪裡？」</strong>避免後續追加。</p></div>
+<h2>二、費用結構：錢花在哪裡</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>寵物後事常見費用項目<span>依體重、地區與方案浮動</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>遺體接運</th><td><div class="kv"><span class="k">計價方式</span><span class="v">依距離</span></div><div class="kv"><span class="k">備註</span><span class="v">夜間與假日另計</span></div><div class="kv"><span class="k">可否省</span><span class="v">自行送件可省</span></div></td></tr><tr><th>火化</th><td><div class="kv"><span class="k">計價方式</span><span class="v">依體重級距</span></div><div class="kv"><span class="k">備註</span><span class="v">個別高於集體</span></div><div class="kv"><span class="k">可否省</span><span class="v">方案選擇</span></div></td></tr><tr><th>骨灰罐</th><td><div class="kv"><span class="k">計價方式</span><span class="v">材質</span></div><div class="kv"><span class="k">備註</span><span class="v">可自備</span></div><div class="kv"><span class="k">可否省</span><span class="v">可省</span></div></td></tr><tr><th>紀念品</th><td><div class="kv"><span class="k">計價方式</span><span class="v">件數</span></div><div class="kv"><span class="k">備註</span><span class="v">毛髮、爪印、琉璃</span></div><div class="kv"><span class="k">可否省</span><span class="v">可省</span></div></td></tr><tr><th>告別儀式</th><td><div class="kv"><span class="k">計價方式</span><span class="v">場地與時長</span></div><div class="kv"><span class="k">備註</span><span class="v">可簡可繁</span></div><div class="kv"><span class="k">可否省</span><span class="v">可省</span></div></td></tr><tr><th>保存／安置</th><td><div class="kv"><span class="k">計價方式</span><span class="v">年費或一次性</span></div><div class="kv"><span class="k">備註</span><span class="v">塔位、居家安置</span></div><div class="kv"><span class="k">可否省</span><span class="v">依需求</span></div></td></tr></tbody></table><p class="cmp-note">報價時直接問：<strong>「這個價格包含到哪裡？」</strong>避免後續追加。</p></div>
 <h2>三、離世當下的處理順序</h2>
 <ol>
 <li><strong>確認狀態</strong>：若在家中且非預期，先聯繫獸醫協助確認與開立文件。</li>

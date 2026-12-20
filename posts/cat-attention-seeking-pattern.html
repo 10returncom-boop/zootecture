@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -461,7 +478,7 @@ main.container article{min-width:0;max-width:100%}
 <p>你開始懷疑：「這隻貓是不是故意的？」</p>
 <p>老實說，牠不是故意，但也不是巧合。牠只是比你更懂一件事：<strong>注意力是有價值的資源，而你的注意力在忙碌時最值錢</strong>。</p>
 <h2>一、反向關注不是壞習慣，是三件事疊起來</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>反向關注的三個機制<span>不是叛逆，是行為被強化了</span></caption><thead><tr><th>機制</th><th>貓的視角</th><th>你的反應</th><th>結果</th></tr></thead><tbody><tr><th>選擇性注意</th><td data-label="貓的視角">你專注時身體靜止、眼神固定</td><td data-label="你的反應">推牠、看牠、說話</td><td data-label="結果">牠得到高品質回應</td></tr><tr><th>間歇性增強</th><td data-label="貓的視角">有時成功、有時失敗</td><td data-label="你的反應">忙的時候才反應</td><td data-label="結果">行為被最強地鞏固</td></tr><tr><th>無聊缺口</th><td data-label="貓的視角">白天睡太久，晚上精力滿</td><td data-label="你的反應">只有晚上才互動</td><td data-label="結果">夜晚成為活動時段</td></tr></tbody></table><p class="cmp-note">最關鍵的是第二項：<strong>不固定的回應，比每次都有回應更難戒</strong>。這在行為學裡叫間歇性增強，也是貓最容易被養成「壓鍵盤」的原因。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>反向關注的三個機制<span>不是叛逆，是行為被強化了</span></caption><thead><tr><th>機制</th><th>重點</th></tr></thead><tbody><tr><th>選擇性注意</th><td><div class="kv"><span class="k">貓的視角</span><span class="v">你專注時身體靜止、眼神固定</span></div><div class="kv"><span class="k">你的反應</span><span class="v">推牠、看牠、說話</span></div><div class="kv"><span class="k">結果</span><span class="v">牠得到高品質回應</span></div></td></tr><tr><th>間歇性增強</th><td><div class="kv"><span class="k">貓的視角</span><span class="v">有時成功、有時失敗</span></div><div class="kv"><span class="k">你的反應</span><span class="v">忙的時候才反應</span></div><div class="kv"><span class="k">結果</span><span class="v">行為被最強地鞏固</span></div></td></tr><tr><th>無聊缺口</th><td><div class="kv"><span class="k">貓的視角</span><span class="v">白天睡太久，晚上精力滿</span></div><div class="kv"><span class="k">你的反應</span><span class="v">只有晚上才互動</span></div><div class="kv"><span class="k">結果</span><span class="v">夜晚成為活動時段</span></div></td></tr></tbody></table><p class="cmp-note">最關鍵的是第二項：<strong>不固定的回應，比每次都有回應更難戒</strong>。這在行為學裡叫間歇性增強，也是貓最容易被養成「壓鍵盤」的原因。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-attention-seeking-pattern-2.webp" alt="貓會挑你注意力最集中的時刻出現，因為那時的你有反應｜貓咪物語" title="貓會挑你注意力最集中的時刻出現，因為那時的你有反應" loading="lazy"><figcaption>貓會挑你注意力最集中的時刻出現，因為那時的你有反應</figcaption></figure>
 <h2>二、牠為什麼挑你忙的時候</h2>
 <p>三個原因，很實際：</p>
@@ -474,7 +491,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>三、牠的注意力是波浪，不是常數</h2>
 <p>很多人以為貓要嘛黏、要嘛不黏。其實貓的社交需求是間歇性的：早上巡一圈、下午睡、傍晚活動、半夜巡邏。</p>
 <p>如果你的作息剛好跟牠的高峰錯開，就會出現「你醒著牠睡、你睡著牠鬧」的錯位。這不是牠故意，是時鐘沒對上。</p>
-<h2>四、四種回應方式，不打斷工作也不傷感情</h2><div class="cmp-wrap"><table class="cmp-table"><caption>四種回應策略比較<span>先滿足需求，再要求安靜</span></caption><thead><tr><th>策略</th><th>怎麼做</th><th>效果</th><th>適合情境</th></tr></thead><tbody><tr><th>先給 3 分鐘</th><td data-label="怎麼做">放下工作，專心玩 3 分鐘，收尾讓牠抓到</td><td class="good" data-label="效果">最好，需求被滿足</td><td data-label="適合情境">晚間固定時段</td></tr><tr><th>提供替代品</th><td data-label="怎麼做">桌上放一個專屬紙盒或坐墊</td><td data-label="效果">中高，牠有位置就不壓鍵盤</td><td data-label="適合情境">長時間用電腦</td></tr><tr><th>環境先行</th><td data-label="怎麼做">睡前先玩一輪＋餵食</td><td data-label="效果">高，直接把高峰往前移</td><td data-label="適合情境">半夜暴走型</td></tr><tr><th>完全忽略</th><td data-label="怎麼做">不看不說不推，持續數週</td><td data-label="效果">慢，但有效</td><td data-label="適合情境">已養成習慣時</td></tr></tbody></table><p class="cmp-note">最差的做法是「有時理、有時罵」。那等於在告訴牠：<strong>這件事值得一直試</strong>。
+<h2>四、四種回應方式，不打斷工作也不傷感情</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四種回應策略比較<span>先滿足需求，再要求安靜</span></caption><thead><tr><th>策略</th><th>重點</th></tr></thead><tbody><tr><th>先給 3 分鐘</th><td><div class="kv"><span class="k">怎麼做</span><span class="v">放下工作，專心玩 3 分鐘，收尾讓牠抓到</span></div><div class="kv"><span class="k">效果</span><span class="v">最好，需求被滿足</span></div><div class="kv"><span class="k">適合情境</span><span class="v">晚間固定時段</span></div></td></tr><tr><th>提供替代品</th><td><div class="kv"><span class="k">怎麼做</span><span class="v">桌上放一個專屬紙盒或坐墊</span></div><div class="kv"><span class="k">效果</span><span class="v">中高，牠有位置就不壓鍵盤</span></div><div class="kv"><span class="k">適合情境</span><span class="v">長時間用電腦</span></div></td></tr><tr><th>環境先行</th><td><div class="kv"><span class="k">怎麼做</span><span class="v">睡前先玩一輪＋餵食</span></div><div class="kv"><span class="k">效果</span><span class="v">高，直接把高峰往前移</span></div><div class="kv"><span class="k">適合情境</span><span class="v">半夜暴走型</span></div></td></tr><tr><th>完全忽略</th><td><div class="kv"><span class="k">怎麼做</span><span class="v">不看不說不推，持續數週</span></div><div class="kv"><span class="k">效果</span><span class="v">慢，但有效</span></div><div class="kv"><span class="k">適合情境</span><span class="v">已養成習慣時</span></div></td></tr></tbody></table><p class="cmp-note">最差的做法是「有時理、有時罵」。那等於在告訴牠：<strong>這件事值得一直試</strong>。
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-attention-seeking-pattern-3.webp" alt="貓的注意力需求是波浪狀的，不是平均分配的｜貓咪物語" title="貓的注意力需求是波浪狀的，不是平均分配的" loading="lazy"><figcaption>貓的注意力需求是波浪狀的，不是平均分配的</figcaption></figure>
 </p></div>
 <h2>五、把時間往前挪：最省力的一招</h2>

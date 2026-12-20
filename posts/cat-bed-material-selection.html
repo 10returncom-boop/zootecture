@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,14 +476,14 @@ main.container article{min-width:0;max-width:100%}
 <p>多數人會說「貓就是難搞」。但更常見的真相是：<strong>那個窩對牠來說太熱、太軟、太露、或味道不對</strong>。</p>
 <p>貓選睡點有一套很務實的邏輯：安全、溫度、高度、乾淨、可抓。這篇用材質與位置兩個角度拆解，讓你不會再買第五個被冷落的窩。</p>
 <h2>一、六種常見材質，先看實際差異</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>六種貓窩材質對照<span>耐抓與清洗，比外型重要得多</span></caption><thead><tr><th>材質</th><th>保暖</th><th>透氣</th><th>耐抓</th><th>可水洗</th><th>最適合</th></tr></thead><tbody><tr><th>高密度毛氈</th><td data-label="保暖">中高</td><td data-label="透氣">中</td><td class="good" data-label="耐抓">強</td><td data-label="可水洗">可機洗</td><td data-label="最適合">四季通用、膽小貓</td></tr><tr><th>羊羔絨／短絨</th><td class="good" data-label="保暖">高</td><td class="warn" data-label="透氣">差</td><td class="warn" data-label="耐抓">弱</td><td data-label="可水洗">可，但易變形</td><td data-label="最適合">秋冬限定</td></tr><tr><th>藤編／草編</th><td class="warn" data-label="保暖">低</td><td class="good" data-label="透氣">強</td><td data-label="耐抓">中</td><td data-label="可水洗">不可，僅擦拭</td><td data-label="最適合">夏天、通風處</td></tr><tr><th>厚帆布</th><td data-label="保暖">中</td><td data-label="透氣">中高</td><td class="good" data-label="耐抓">強</td><td data-label="可水洗">可機洗</td><td data-label="最適合">破壞力強的貓</td></tr><tr><th>紙板／瓦楞</th><td data-label="保暖">低</td><td data-label="透氣">中</td><td class="warn" data-label="耐抓">弱（本身會被抓爛）</td><td data-label="可水洗">不可</td><td data-label="最適合">磨爪替代、短期</td></tr><tr><th>記憶棉＋布套</th><td data-label="保暖">中高</td><td data-label="透氣">中</td><td data-label="耐抓">中</td><td data-label="可水洗">布套可洗</td><td data-label="最適合">老貓、關節需要支撐</td></tr></tbody></table><p class="cmp-note">如果你只想買一個，選<strong>可機洗、支撐性好、有包覆感</strong>的毛氈或厚帆布款，最不容易踩雷。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>六種貓窩材質對照<span>耐抓與清洗，比外型重要得多</span></caption><thead><tr><th>材質</th><th>重點</th></tr></thead><tbody><tr><th>高密度毛氈</th><td><div class="kv"><span class="k">保暖</span><span class="v">中高</span></div><div class="kv"><span class="k">透氣</span><span class="v">中</span></div><div class="kv"><span class="k">耐抓</span><span class="v">強</span></div><div class="kv"><span class="k">可水洗</span><span class="v">可機洗</span></div><div class="kv"><span class="k">最適合</span><span class="v">四季通用、膽小貓</span></div></td></tr><tr><th>羊羔絨／短絨</th><td><div class="kv"><span class="k">保暖</span><span class="v">高</span></div><div class="kv"><span class="k">透氣</span><span class="v">差</span></div><div class="kv"><span class="k">耐抓</span><span class="v">弱</span></div><div class="kv"><span class="k">可水洗</span><span class="v">可，但易變形</span></div><div class="kv"><span class="k">最適合</span><span class="v">秋冬限定</span></div></td></tr><tr><th>藤編／草編</th><td><div class="kv"><span class="k">保暖</span><span class="v">低</span></div><div class="kv"><span class="k">透氣</span><span class="v">強</span></div><div class="kv"><span class="k">耐抓</span><span class="v">中</span></div><div class="kv"><span class="k">可水洗</span><span class="v">不可，僅擦拭</span></div><div class="kv"><span class="k">最適合</span><span class="v">夏天、通風處</span></div></td></tr><tr><th>厚帆布</th><td><div class="kv"><span class="k">保暖</span><span class="v">中</span></div><div class="kv"><span class="k">透氣</span><span class="v">中高</span></div><div class="kv"><span class="k">耐抓</span><span class="v">強</span></div><div class="kv"><span class="k">可水洗</span><span class="v">可機洗</span></div><div class="kv"><span class="k">最適合</span><span class="v">破壞力強的貓</span></div></td></tr><tr><th>紙板／瓦楞</th><td><div class="kv"><span class="k">保暖</span><span class="v">低</span></div><div class="kv"><span class="k">透氣</span><span class="v">中</span></div><div class="kv"><span class="k">耐抓</span><span class="v">弱（本身會被抓爛）</span></div><div class="kv"><span class="k">可水洗</span><span class="v">不可</span></div><div class="kv"><span class="k">最適合</span><span class="v">磨爪替代、短期</span></div></td></tr><tr><th>記憶棉＋布套</th><td><div class="kv"><span class="k">保暖</span><span class="v">中高</span></div><div class="kv"><span class="k">透氣</span><span class="v">中</span></div><div class="kv"><span class="k">耐抓</span><span class="v">中</span></div><div class="kv"><span class="k">可水洗</span><span class="v">布套可洗</span></div><div class="kv"><span class="k">最適合</span><span class="v">老貓、關節需要支撐</span></div></td></tr></tbody></table><p class="cmp-note">如果你只想買一個，選<strong>可機洗、支撐性好、有包覆感</strong>的毛氈或厚帆布款，最不容易踩雷。</p></div>
 <p>幾個實務細節：</p>
 <ul>
 <li><strong>太軟不是好事</strong>：塌陷的窩讓老貓起身困難，也讓貓沒有「踩實」的安全感。</li>
 <li><strong>深色容易藏毛</strong>：淺灰、米色比較看得出髒，也比較好清理。</li>
 <li><strong>可拆洗＞整窩洗</strong>：能拆布套的款式，清洗頻率會高很多。</li>
 </ul>
-<h2>二、四季怎麼配：不是買四個，是換配件</h2><div class="cmp-wrap"><table class="cmp-table"><caption>四季貓窩配置表<span>一個本體＋兩種配件，就能跑一年</span></caption><thead><tr><th>季節</th><th>本體</th><th>加什麼</th><th>放哪裡</th></tr></thead><tbody><tr><th>春</th><td data-label="本體">毛氈窩</td><td data-label="加什麼">薄墊</td><td data-label="放哪裡">窗邊但避免直曬</td></tr><tr><th>夏</th><td data-label="本體">藤編或帆布</td><td data-label="加什麼">涼感墊、鋁板</td><td data-label="放哪裡">通風處、磁磚地</td></tr><tr><th>秋</th><td data-label="本體">毛氈窩</td><td data-label="加什麼">絨墊</td><td data-label="放哪裡">固定角落</td></tr><tr><th>冬</th><td data-label="本體">毛氈窩</td><td data-label="加什麼">保暖墊、加蓋毯</td><td data-label="放哪裡">避風、遠離地面冷氣流</td></tr></tbody></table><p class="cmp-note">台灣的夏天比冬天更需要講究。悶熱的窩，貓寧可睡地板。</p></div>
+<h2>二、四季怎麼配：不是買四個，是換配件</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四季貓窩配置表<span>一個本體＋兩種配件，就能跑一年</span></caption><thead><tr><th>季節</th><th>重點</th></tr></thead><tbody><tr><th>春</th><td><div class="kv"><span class="k">本體</span><span class="v">毛氈窩</span></div><div class="kv"><span class="k">加什麼</span><span class="v">薄墊</span></div><div class="kv"><span class="k">放哪裡</span><span class="v">窗邊但避免直曬</span></div></td></tr><tr><th>夏</th><td><div class="kv"><span class="k">本體</span><span class="v">藤編或帆布</span></div><div class="kv"><span class="k">加什麼</span><span class="v">涼感墊、鋁板</span></div><div class="kv"><span class="k">放哪裡</span><span class="v">通風處、磁磚地</span></div></td></tr><tr><th>秋</th><td><div class="kv"><span class="k">本體</span><span class="v">毛氈窩</span></div><div class="kv"><span class="k">加什麼</span><span class="v">絨墊</span></div><div class="kv"><span class="k">放哪裡</span><span class="v">固定角落</span></div></td></tr><tr><th>冬</th><td><div class="kv"><span class="k">本體</span><span class="v">毛氈窩</span></div><div class="kv"><span class="k">加什麼</span><span class="v">保暖墊、加蓋毯</span></div><div class="kv"><span class="k">放哪裡</span><span class="v">避風、遠離地面冷氣流</span></div></td></tr></tbody></table><p class="cmp-note">台灣的夏天比冬天更需要講究。悶熱的窩，貓寧可睡地板。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-bed-material-selection-2.webp" alt="高密度毛氈貓窩支撐性好、可水洗，是最接近四季通用的選擇｜寵物空間規劃" title="高密度毛氈貓窩支撐性好、可水洗，是最接近四季通用的選擇" loading="lazy"><figcaption>高密度毛氈貓窩支撐性好、可水洗，是最接近四季通用的選擇</figcaption></figure>
 <h2>三、位置比材質更關鍵</h2>
 <p>再好的窩，放錯位置一樣沒人睡。三個地雷：</p>

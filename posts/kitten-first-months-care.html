@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,7 +476,7 @@ main.container article{min-width:0;max-width:100%}
 <p>看起來很安靜，但接下來兩週，你可能會經歷：半夜叫、不吃飯、軟便、體重沒上升。這些都不一定是病，但都需要你立刻判斷。</p>
 <p>一到三個月是幼貓最脆弱的階段：免疫力還沒建立、體溫調節差、腸胃極敏感。這段時間的照護品質，會影響牠後面十幾年的體質。</p>
 <h2>一、先看關鍵數字</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>1–3 個月幼貓照護基準<span>數字比感覺可靠</span></caption><thead><tr><th>項目</th><th>基準</th><th>觀察重點</th><th>異常訊號</th></tr></thead><tbody><tr><th>體溫</th><td data-label="基準">約 38–39 度</td><td data-label="觀察重點">耳朵、肉墊溫度</td><td class="warn" data-label="異常訊號">四肢冰冷、發抖</td></tr><tr><th>餵食</th><td data-label="基準">一天 4–5 餐</td><td data-label="觀察重點">每餐吃得完</td><td data-label="異常訊號">連續兩餐不吃</td></tr><tr><th>體重</th><td data-label="基準">每天微幅上升</td><td data-label="觀察重點">固定時間量</td><td data-label="異常訊號">兩天沒增加</td></tr><tr><th>排泄</th><td data-label="基準">每天 1–3 次成形便</td><td data-label="觀察重點">顏色與形狀</td><td class="warn" data-label="異常訊號">水便、帶血</td></tr><tr><th>睡眠</th><td data-label="基準">一天 16–20 小時</td><td data-label="觀察重點">醒來有精神</td><td data-label="異常訊號">一直昏睡叫不醒</td></tr></tbody></table><p class="cmp-note">最實用的工具是<strong>每日體重計</strong>。幼貓的問題通常先反映在體重，再反映在行為。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>1–3 個月幼貓照護基準<span>數字比感覺可靠</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>體溫</th><td><div class="kv"><span class="k">基準</span><span class="v">約 38–39 度</span></div><div class="kv"><span class="k">觀察重點</span><span class="v">耳朵、肉墊溫度</span></div><div class="kv"><span class="k">異常訊號</span><span class="v">四肢冰冷、發抖</span></div></td></tr><tr><th>餵食</th><td><div class="kv"><span class="k">基準</span><span class="v">一天 4–5 餐</span></div><div class="kv"><span class="k">觀察重點</span><span class="v">每餐吃得完</span></div><div class="kv"><span class="k">異常訊號</span><span class="v">連續兩餐不吃</span></div></td></tr><tr><th>體重</th><td><div class="kv"><span class="k">基準</span><span class="v">每天微幅上升</span></div><div class="kv"><span class="k">觀察重點</span><span class="v">固定時間量</span></div><div class="kv"><span class="k">異常訊號</span><span class="v">兩天沒增加</span></div></td></tr><tr><th>排泄</th><td><div class="kv"><span class="k">基準</span><span class="v">每天 1–3 次成形便</span></div><div class="kv"><span class="k">觀察重點</span><span class="v">顏色與形狀</span></div><div class="kv"><span class="k">異常訊號</span><span class="v">水便、帶血</span></div></td></tr><tr><th>睡眠</th><td><div class="kv"><span class="k">基準</span><span class="v">一天 16–20 小時</span></div><div class="kv"><span class="k">觀察重點</span><span class="v">醒來有精神</span></div><div class="kv"><span class="k">異常訊號</span><span class="v">一直昏睡叫不醒</span></div></td></tr></tbody></table><p class="cmp-note">最實用的工具是<strong>每日體重計</strong>。幼貓的問題通常先反映在體重，再反映在行為。</p></div>
 <h2>二、餵食：少量多餐，不要自由取食</h2>
 <p>幼貓的胃很小，一次吃不多。建議一天四到五餐，固定時間。</p>
 <ul>
@@ -478,7 +495,7 @@ main.container article{min-width:0;max-width:100%}
 <li>觀察肉墊與耳朵，冰冷就要處理。</li>
 </ol>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/kitten-first-months-care-2.webp" alt="1–3個月是幼貓存活最危險、發育最關鍵的黃金脆弱期。這個階段的小貓免疫力尚未建立、體溫調節差、腸胃極度敏感、極易應激生病，也是細小、冠狀、感冒、脫水、腹瀉高發期。｜寵物教育" title="1–3個月是幼貓存活最危險、發育最關鍵的黃金脆弱期。這個階段的小貓免疫力尚未建立、體溫調節差、腸胃極度敏感、極易應激生病，也是細小、冠狀、感冒、脫水、腹瀉高發期。" loading="lazy"><figcaption>1–3個月是幼貓存活最危險、發育最關鍵的黃金脆弱期。這個階段的小貓免疫力尚未建立、體溫調節差、腸胃極度敏感、極易應激生病，也是細小、冠狀、感冒、脫水、腹瀉高發期。</figcaption></figure>
-<h2>四、中段：五個不能做的事</h2><div class="cmp-wrap"><table class="cmp-table"><caption>幼貓五個禁止動作與替代方案<span>急著做，通常會出事</span></caption><thead><tr><th>禁止</th><th>風險</th><th>替代做法</th></tr></thead><tbody><tr><th>立刻洗澡</th><td class="warn" data-label="風險">失溫、應激</td><td data-label="替代做法">溫濕毛巾局部擦拭</td></tr><tr><th>餵人用牛奶</th><td data-label="風險">乳糖不耐、腹瀉</td><td data-label="替代做法">幼貓專用奶粉</td></tr><tr><th>一次見很多人</th><td data-label="風險">過度刺激</td><td data-label="替代做法">一次一人、安靜接近</td></tr><tr><th>馬上換飼料</th><td data-label="風險">軟便、拒食</td><td data-label="替代做法">沿用原食物，七天漸進</td></tr><tr><th>亂用除蟲用品</th><td class="warn" data-label="風險">使用量風險</td><td data-label="替代做法">依獸醫指示與體重使用</td></tr></tbody></table><p class="cmp-note">第二項最常見。<strong>人用牛奶會讓幼貓拉肚子，而拉肚子對幼貓很危險</strong>。</p></div>
+<h2>四、中段：五個不能做的事</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>幼貓五個禁止動作與替代方案<span>急著做，通常會出事</span></caption><thead><tr><th>禁止</th><th>重點</th></tr></thead><tbody><tr><th>立刻洗澡</th><td><div class="kv"><span class="k">風險</span><span class="v">失溫、應激</span></div><div class="kv"><span class="k">替代做法</span><span class="v">溫濕毛巾局部擦拭</span></div></td></tr><tr><th>餵人用牛奶</th><td><div class="kv"><span class="k">風險</span><span class="v">乳糖不耐、腹瀉</span></div><div class="kv"><span class="k">替代做法</span><span class="v">幼貓專用奶粉</span></div></td></tr><tr><th>一次見很多人</th><td><div class="kv"><span class="k">風險</span><span class="v">過度刺激</span></div><div class="kv"><span class="k">替代做法</span><span class="v">一次一人、安靜接近</span></div></td></tr><tr><th>馬上換飼料</th><td><div class="kv"><span class="k">風險</span><span class="v">軟便、拒食</span></div><div class="kv"><span class="k">替代做法</span><span class="v">沿用原食物，七天漸進</span></div></td></tr><tr><th>亂用除蟲用品</th><td><div class="kv"><span class="k">風險</span><span class="v">使用量風險</span></div><div class="kv"><span class="k">替代做法</span><span class="v">依獸醫指示與體重使用</span></div></td></tr></tbody></table><p class="cmp-note">第二項最常見。<strong>人用牛奶會讓幼貓拉肚子，而拉肚子對幼貓很危險</strong>。</p></div>
 <h2>五、排泄觀察：每天的功課</h2>
 <p>幼貓的便便是最即時的健康指標：</p>
 <ul>

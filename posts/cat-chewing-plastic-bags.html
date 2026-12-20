@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -471,7 +488,7 @@ main.container article{min-width:0;max-width:100%}
 <h3>三、異食：缺東西，或太無聊</h3>
 <p>如果貓不只是咬，而是<strong>刻意吞下去</strong>，就要往另一個方向想。可能是飲食內容不完整、可能是長期無聊、也可能是慢性壓力——牠靠咀嚼奇怪的東西來安撫自己。</p>
 <p>這種情況通常會合併其他線索：啃地毯、啃橡皮筋、啃紙箱邊緣、啃電線。單一項可能是好奇，多項同時出現就值得安排檢查。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>常見誤食物風險比較表<span>同樣是「咬」，危險程度差很多</span></caption><thead><tr><th>物品</th><th>風險型態</th><th>危險程度</th><th>最常見情境</th><th>處理原則</th></tr></thead><tbody><tr><th>塑膠袋</th><td data-label="風險型態">碎片阻塞、窒息</td><td class="warn" data-label="危險程度">高</td><td data-label="最常見情境">裝過食物的袋子隨手放地上</td><td data-label="處理原則">立刻收起、綁好丟有蓋垃圾桶</td></tr><tr><th>橡皮筋</th><td data-label="風險型態">細條狀物纏繞腸道</td><td class="warn" data-label="危險程度">極高</td><td data-label="最常見情境">便當盒、報紙、蔬菜束帶</td><td data-label="處理原則">一律當危險物品收納</td></tr><tr><th>保鮮膜</th><td data-label="風險型態">貼附腸壁、整片卡住</td><td class="warn" data-label="危險程度">極高</td><td data-label="最常見情境">包剩菜的盤子放桌上</td><td data-label="處理原則">用完馬上丟，不留在檯面</td></tr><tr><th>毛線、緞帶</th><td data-label="風險型態">線性異物，腸道皺褶夾住</td><td class="warn" data-label="危險程度">極高</td><td data-label="最常見情境">玩毛線、包裝繩</td><td data-label="處理原則">玩完立刻收，不落地</td></tr><tr><th>巧拼、泡棉</th><td data-label="風險型態">大塊卡胃、卡腸</td><td data-label="危險程度">中高</td><td data-label="最常見情境">幼貓啃咬、地板拼墊</td><td data-label="處理原則">檢查邊角是否被咬缺</td></tr><tr><th>髮圈、吸管套</th><td data-label="風險型態">小型異物，易被忽略</td><td data-label="危險程度">中高</td><td data-label="最常見情境">桌面、床頭、包包</td><td data-label="處理原則">抽屜收納，不放在開放處</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>越細、越長、越軟的東西越危險</strong>。它們不會一次卡死，而是慢慢把腸道纏住或刮傷，症狀常常延後出現。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>常見誤食物風險比較表<span>同樣是「咬」，危險程度差很多</span></caption><thead><tr><th>物品</th><th>重點</th></tr></thead><tbody><tr><th>塑膠袋</th><td><div class="kv"><span class="k">風險型態</span><span class="v">碎片阻塞、窒息</span></div><div class="kv"><span class="k">危險程度</span><span class="v">高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">裝過食物的袋子隨手放地上</span></div><div class="kv"><span class="k">處理原則</span><span class="v">立刻收起、綁好丟有蓋垃圾桶</span></div></td></tr><tr><th>橡皮筋</th><td><div class="kv"><span class="k">風險型態</span><span class="v">細條狀物纏繞腸道</span></div><div class="kv"><span class="k">危險程度</span><span class="v">極高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">便當盒、報紙、蔬菜束帶</span></div><div class="kv"><span class="k">處理原則</span><span class="v">一律當危險物品收納</span></div></td></tr><tr><th>保鮮膜</th><td><div class="kv"><span class="k">風險型態</span><span class="v">貼附腸壁、整片卡住</span></div><div class="kv"><span class="k">危險程度</span><span class="v">極高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">包剩菜的盤子放桌上</span></div><div class="kv"><span class="k">處理原則</span><span class="v">用完馬上丟，不留在檯面</span></div></td></tr><tr><th>毛線、緞帶</th><td><div class="kv"><span class="k">風險型態</span><span class="v">線性異物，腸道皺褶夾住</span></div><div class="kv"><span class="k">危險程度</span><span class="v">極高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">玩毛線、包裝繩</span></div><div class="kv"><span class="k">處理原則</span><span class="v">玩完立刻收，不落地</span></div></td></tr><tr><th>巧拼、泡棉</th><td><div class="kv"><span class="k">風險型態</span><span class="v">大塊卡胃、卡腸</span></div><div class="kv"><span class="k">危險程度</span><span class="v">中高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">幼貓啃咬、地板拼墊</span></div><div class="kv"><span class="k">處理原則</span><span class="v">檢查邊角是否被咬缺</span></div></td></tr><tr><th>髮圈、吸管套</th><td><div class="kv"><span class="k">風險型態</span><span class="v">小型異物，易被忽略</span></div><div class="kv"><span class="k">危險程度</span><span class="v">中高</span></div><div class="kv"><span class="k">最常見情境</span><span class="v">桌面、床頭、包包</span></div><div class="kv"><span class="k">處理原則</span><span class="v">抽屜收納，不放在開放處</span></div></td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>越細、越長、越軟的東西越危險</strong>。它們不會一次卡死，而是慢慢把腸道纏住或刮傷，症狀常常延後出現。</p></div>
 <h2>吞下去會怎樣？從「沒事」到「要開刀」</h2>
 <p>塑膠沒有辦法被消化。結果大致分三種：</p>
 <ul>
@@ -500,7 +517,7 @@ main.container article{min-width:0;max-width:100%}
 <p>如果牠開始<strong>到處找</strong>塑膠、地毯、橡皮筋、紙張來啃，而且有吞的動作，建議安排一次完整檢查。</p>
 <p>要排除的方向包括飲食內容是否完整、腸胃是否不舒服、以及慢性壓力。這些不是靠換玩具能解決的，需要專業判斷。</p>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>啃咬原因與對應解法對照表<span>先判斷是哪一種，再選方法，不要全都做一遍</span></caption><thead><tr><th>原因</th><th>判斷線索</th><th>對應做法</th><th>大約多久見效</th><th>容易失敗的原因</th></tr></thead><tbody><tr><th>食物氣味吸引</th><td data-label="判斷線索">只咬裝過食物的袋子，聞很久才咬</td><td data-label="對應做法">收納 + 換成有味道的貓草包</td><td class="good" data-label="大約多久見效">1–3 天</td><td data-label="容易失敗的原因">只收一半，桌上仍有袋子</td></tr><tr><th>聲音觸感吸引</th><td data-label="判斷線索">任何塑膠袋都咬，聽到聲音就過來</td><td data-label="對應做法">提供沙沙玩具、紙袋替代</td><td class="good" data-label="大約多久見效">3–7 天</td><td data-label="容易失敗的原因">替代品質感差太多，牠不買單</td></tr><tr><th>無聊缺乏刺激</th><td data-label="判斷線索">固定時段發作、常在你在忙時出現</td><td data-label="對應做法">每日兩次互動遊戲 + 益智餵食</td><td data-label="大約多久見效">1–2 週</td><td data-label="容易失敗的原因">只買玩具，不陪玩</td></tr><tr><th>壓力或異食</th><td data-label="判斷線索">多種異物都啃、還會吞、伴隨過度舔毛</td><td data-label="對應做法">環境調整 + 安排檢查</td><td class="warn" data-label="大約多久見效">2–4 週以上</td><td data-label="容易失敗的原因">只當壞習慣罵，沒處理源頭</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>前三項可以同時做，第四項要就醫</strong>。如果你已經收得很乾淨、也天天陪玩，牠還是拼命找東西啃，那就不是行為問題，是身體或情緒需要幫忙。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>啃咬原因與對應解法對照表<span>先判斷是哪一種，再選方法，不要全都做一遍</span></caption><thead><tr><th>原因</th><th>重點</th></tr></thead><tbody><tr><th>食物氣味吸引</th><td><div class="kv"><span class="k">判斷線索</span><span class="v">只咬裝過食物的袋子，聞很久才咬</span></div><div class="kv"><span class="k">對應做法</span><span class="v">收納 + 換成有味道的貓草包</span></div><div class="kv"><span class="k">大約多久見效</span><span class="v">1–3 天</span></div><div class="kv"><span class="k">容易失敗的原因</span><span class="v">只收一半，桌上仍有袋子</span></div></td></tr><tr><th>聲音觸感吸引</th><td><div class="kv"><span class="k">判斷線索</span><span class="v">任何塑膠袋都咬，聽到聲音就過來</span></div><div class="kv"><span class="k">對應做法</span><span class="v">提供沙沙玩具、紙袋替代</span></div><div class="kv"><span class="k">大約多久見效</span><span class="v">3–7 天</span></div><div class="kv"><span class="k">容易失敗的原因</span><span class="v">替代品質感差太多，牠不買單</span></div></td></tr><tr><th>無聊缺乏刺激</th><td><div class="kv"><span class="k">判斷線索</span><span class="v">固定時段發作、常在你在忙時出現</span></div><div class="kv"><span class="k">對應做法</span><span class="v">每日兩次互動遊戲 + 益智餵食</span></div><div class="kv"><span class="k">大約多久見效</span><span class="v">1–2 週</span></div><div class="kv"><span class="k">容易失敗的原因</span><span class="v">只買玩具，不陪玩</span></div></td></tr><tr><th>壓力或異食</th><td><div class="kv"><span class="k">判斷線索</span><span class="v">多種異物都啃、還會吞、伴隨過度舔毛</span></div><div class="kv"><span class="k">對應做法</span><span class="v">環境調整 + 安排檢查</span></div><div class="kv"><span class="k">大約多久見效</span><span class="v">2–4 週以上</span></div><div class="kv"><span class="k">容易失敗的原因</span><span class="v">只當壞習慣罵，沒處理源頭</span></div></td></tr></tbody></table><p class="cmp-note">實務建議：<strong>前三項可以同時做，第四項要就醫</strong>。如果你已經收得很乾淨、也天天陪玩，牠還是拼命找東西啃，那就不是行為問題，是身體或情緒需要幫忙。</p></div>
 <h2>萬一已經吞下去了，怎麼辦？</h2>
 <p>第一件事：<strong>不要自己催吐</strong>。催吐的操作時機與方式都需要專業判斷，做錯可能讓異物卡在食道、或嗆進氣管，反而更危險。</p>
 <p>要做的是觀察與記錄：</p>

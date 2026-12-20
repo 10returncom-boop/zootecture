@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,7 +476,7 @@ main.container article{min-width:0;max-width:100%}
 <p>新家裝潢完，客廳擺了一張米白色布沙發，配兩顆絨毛抱枕，茶几上放著一組小陶偶，落地窗前還有一盆漂亮的百合。三個月後：沙發扶手像被刨過，抱枕破了兩顆，陶偶剩一隻，百合被啃掉半片葉子。你一邊收拾一邊想：<strong>到底是我買錯，還是我不該養貓？</strong></p>
 <p>都不是。你只是少了一套「養寵家庭的選物邏輯」。</p>
 <p>這套邏輯只有四個字可以記：<strong>材質、結構、風險、行為</strong>。抓緊這四個，風格跟安全可以同時存在，不需要把家變成寵物旅館。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種布料與材質的抗抓比較<span>買傢俱前先看這張表，比看花色重要</span></caption><thead><tr><th>材質</th><th>抗抓</th><th>卡毛</th><th>清潔難度</th><th>建議</th></tr></thead><tbody><tr><th>貓抓布（高密度平織）</th><td data-label="抗抓">★★★★★</td><td data-label="卡毛">低</td><td data-label="清潔難度">可拆洗</td><td class="good" data-label="建議">養貓家庭首選</td></tr><tr><th>耐磨機能布</th><td data-label="抗抓">★★★★</td><td data-label="卡毛">低</td><td data-label="清潔難度">可拆洗</td><td class="good" data-label="建議">養狗家庭首選</td></tr><tr><th>真皮</th><td data-label="抗抓">★★★（怕尖爪）</td><td class="good" data-label="卡毛">不卡毛</td><td data-label="清潔難度">擦拭即可</td><td data-label="建議">適合狗、不適合愛抓的貓</td></tr><tr><th>棉麻</th><td data-label="抗抓">★★</td><td data-label="卡毛">中</td><td data-label="清潔難度">需拆洗</td><td data-label="建議">好看但耗損快</td></tr><tr><th>絨布、絲質</th><td data-label="抗抓">★</td><td class="warn" data-label="卡毛">高</td><td class="warn" data-label="清潔難度">難</td><td class="warn" data-label="建議">不建議</td></tr></tbody></table><p class="cmp-note">小提醒：<strong>「貓抓布」不是抓不壞，是「不容易被勾出紗」</strong>。它會起毛、會磨損，但不會整片報廢，這是它真正的價值。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>五種布料與材質的抗抓比較<span>買傢俱前先看這張表，比看花色重要</span></caption><thead><tr><th>材質</th><th>重點</th></tr></thead><tbody><tr><th>貓抓布（高密度平織）</th><td><div class="kv"><span class="k">抗抓</span><span class="v">★★★★★</span></div><div class="kv"><span class="k">卡毛</span><span class="v">低</span></div><div class="kv"><span class="k">清潔難度</span><span class="v">可拆洗</span></div><div class="kv"><span class="k">建議</span><span class="v">養貓家庭首選</span></div></td></tr><tr><th>耐磨機能布</th><td><div class="kv"><span class="k">抗抓</span><span class="v">★★★★</span></div><div class="kv"><span class="k">卡毛</span><span class="v">低</span></div><div class="kv"><span class="k">清潔難度</span><span class="v">可拆洗</span></div><div class="kv"><span class="k">建議</span><span class="v">養狗家庭首選</span></div></td></tr><tr><th>真皮</th><td><div class="kv"><span class="k">抗抓</span><span class="v">★★★（怕尖爪）</span></div><div class="kv"><span class="k">卡毛</span><span class="v">不卡毛</span></div><div class="kv"><span class="k">清潔難度</span><span class="v">擦拭即可</span></div><div class="kv"><span class="k">建議</span><span class="v">適合狗、不適合愛抓的貓</span></div></td></tr><tr><th>棉麻</th><td><div class="kv"><span class="k">抗抓</span><span class="v">★★</span></div><div class="kv"><span class="k">卡毛</span><span class="v">中</span></div><div class="kv"><span class="k">清潔難度</span><span class="v">需拆洗</span></div><div class="kv"><span class="k">建議</span><span class="v">好看但耗損快</span></div></td></tr><tr><th>絨布、絲質</th><td><div class="kv"><span class="k">抗抓</span><span class="v">★</span></div><div class="kv"><span class="k">卡毛</span><span class="v">高</span></div><div class="kv"><span class="k">清潔難度</span><span class="v">難</span></div><div class="kv"><span class="k">建議</span><span class="v">不建議</span></div></td></tr></tbody></table><p class="cmp-note">小提醒：<strong>「貓抓布」不是抓不壞，是「不容易被勾出紗」</strong>。它會起毛、會磨損，但不會整片報廢，這是它真正的價值。</p></div>
 <h2>一、材質：先看破壞等級，再看顏色</h2>
 <h3>沙發、餐椅（最容易被犧牲的一級戰區）</h3>
 <p>可以放心選的：</p>
@@ -521,7 +538,7 @@ main.container article{min-width:0;max-width:100%}
 <p>很多人選傢俱的順序剛好相反：先看照片很美、再看價格可以，最後才想到家裡有兩隻貓。把順序調過來，你會少掉很多收拾殘局的週末。</p>
 <p>適合寵物的傢俱與飾品，核心不是「讓毛孩什麼都不能碰」，而是把高風險的誘因降到最低，再搭配正向引導與環境管理。人跟毛孩，本來就可以在同一個空間裡各自舒服。</p>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種傢俱的寵物友善選購重點<span>同一筆預算，花在對的地方</span></caption><thead><tr><th>傢俱</th><th>挑選重點</th><th>常見地雷</th><th>替代方案</th></tr></thead><tbody><tr><th>沙發</th><td data-label="挑選重點">可拆洗布套、底座縫隙小、腳座穩</td><td data-label="常見地雷">線圈鬆散的針織布</td><td data-label="替代方案">加一面劍麻板轉移抓咬</td></tr><tr><th>茶几</th><td data-label="挑選重點">圓角、離地高度足夠</td><td data-label="常見地雷">玻璃桌面、尖角</td><td data-label="替代方案">換成軟包邊的矮凳</td></tr><tr><th>地毯</th><td data-label="挑選重點">短毛、可機洗、有止滑底</td><td data-label="常見地雷">長毛滿鋪、淺色</td><td data-label="替代方案">局部鋪，人在才鋪</td></tr><tr><th>櫃體</th><td data-label="挑選重點">有門、有通風孔、可上鎖</td><td data-label="常見地雷">全開放層架</td><td data-label="替代方案">加裝櫃門或收納籃</td></tr><tr><th>床架</th><td data-label="挑選重點">床下淨空高度足夠（或完全貼地）</td><td data-label="常見地雷">半高不低的縫隙</td><td data-label="替代方案">加擋板封住</td></tr></tbody></table><p class="cmp-note">採購順序建議：<strong>沙發 → 地毯 → 櫃體</strong>。這三項的影響最大，其他可以慢慢補。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>五種傢俱的寵物友善選購重點<span>同一筆預算，花在對的地方</span></caption><thead><tr><th>傢俱</th><th>重點</th></tr></thead><tbody><tr><th>沙發</th><td><div class="kv"><span class="k">挑選重點</span><span class="v">可拆洗布套、底座縫隙小、腳座穩</span></div><div class="kv"><span class="k">常見地雷</span><span class="v">線圈鬆散的針織布</span></div><div class="kv"><span class="k">替代方案</span><span class="v">加一面劍麻板轉移抓咬</span></div></td></tr><tr><th>茶几</th><td><div class="kv"><span class="k">挑選重點</span><span class="v">圓角、離地高度足夠</span></div><div class="kv"><span class="k">常見地雷</span><span class="v">玻璃桌面、尖角</span></div><div class="kv"><span class="k">替代方案</span><span class="v">換成軟包邊的矮凳</span></div></td></tr><tr><th>地毯</th><td><div class="kv"><span class="k">挑選重點</span><span class="v">短毛、可機洗、有止滑底</span></div><div class="kv"><span class="k">常見地雷</span><span class="v">長毛滿鋪、淺色</span></div><div class="kv"><span class="k">替代方案</span><span class="v">局部鋪，人在才鋪</span></div></td></tr><tr><th>櫃體</th><td><div class="kv"><span class="k">挑選重點</span><span class="v">有門、有通風孔、可上鎖</span></div><div class="kv"><span class="k">常見地雷</span><span class="v">全開放層架</span></div><div class="kv"><span class="k">替代方案</span><span class="v">加裝櫃門或收納籃</span></div></td></tr><tr><th>床架</th><td><div class="kv"><span class="k">挑選重點</span><span class="v">床下淨空高度足夠（或完全貼地）</span></div><div class="kv"><span class="k">常見地雷</span><span class="v">半高不低的縫隙</span></div><div class="kv"><span class="k">替代方案</span><span class="v">加擋板封住</span></div></td></tr></tbody></table><p class="cmp-note">採購順序建議：<strong>沙發 → 地毯 → 櫃體</strong>。這三項的影響最大，其他可以慢慢補。</p></div>
 <h2>買了新傢俱，先做這三步</h2>
 <ol>
 <li><strong>氣味先散</strong>：新布料的染劑與防潑水處理都有味道，通風三到五天再讓牠靠近。</li>

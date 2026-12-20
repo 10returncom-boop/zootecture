@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -458,10 +475,10 @@ main.container article{min-width:0;max-width:100%}
 <p>多數人是被柯基的屁股吸引的。</p>
 <p>但柯基是牧牛犬：低底盤、耐力好、會用咬腳跟的方式驅趕牛隻。牠的個性與體力，跟「短腿可愛」是兩件事。</p>
 <h2>一、體力：不是小型犬</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>柯基的實際需求<span>體型小，需求不小</span></caption><thead><tr><th>項目</th><th>實際狀況</th><th>常見誤解</th><th>建議</th></tr></thead><tbody><tr><th>每日運動</th><td data-label="實際狀況">60–90 分鐘</td><td data-label="常見誤解">「小型犬走走就好」</td><td data-label="建議">分兩次</td></tr><tr><th>耐力</th><td class="good" data-label="實際狀況">高</td><td data-label="常見誤解">「短腿跑不快」</td><td data-label="建議">可長距離</td></tr><tr><th>追逐傾向</th><td data-label="實際狀況">中高</td><td data-label="常見誤解">「只是玩」</td><td data-label="建議">教「離開」指令</td></tr><tr><th>吠叫</th><td data-label="實際狀況">中</td><td data-label="常見誤解">「不會叫」</td><td data-label="建議">公寓需訓練</td></tr><tr><th>掉毛</th><td class="warn" data-label="實際狀況">高</td><td data-label="常見誤解">「短毛好整理」</td><td data-label="建議">每天梳</td></tr><tr><th>體重</th><td data-label="實際狀況">易胖</td><td data-label="常見誤解">「圓才可愛」</td><td data-label="建議">嚴格控制</td></tr></tbody></table><p class="cmp-note">柯基的掉毛量常讓新手崩潰。<strong>雙層毛，換毛季非常明顯</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>柯基的實際需求<span>體型小，需求不小</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>每日運動</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">60–90 分鐘</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「小型犬走走就好」</span></div><div class="kv"><span class="k">建議</span><span class="v">分兩次</span></div></td></tr><tr><th>耐力</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">高</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「短腿跑不快」</span></div><div class="kv"><span class="k">建議</span><span class="v">可長距離</span></div></td></tr><tr><th>追逐傾向</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">中高</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「只是玩」</span></div><div class="kv"><span class="k">建議</span><span class="v">教「離開」指令</span></div></td></tr><tr><th>吠叫</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">中</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「不會叫」</span></div><div class="kv"><span class="k">建議</span><span class="v">公寓需訓練</span></div></td></tr><tr><th>掉毛</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">高</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「短毛好整理」</span></div><div class="kv"><span class="k">建議</span><span class="v">每天梳</span></div></td></tr><tr><th>體重</th><td><div class="kv"><span class="k">實際狀況</span><span class="v">易胖</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">「圓才可愛」</span></div><div class="kv"><span class="k">建議</span><span class="v">嚴格控制</span></div></td></tr></tbody></table><p class="cmp-note">柯基的掉毛量常讓新手崩潰。<strong>雙層毛，換毛季非常明顯</strong>。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/corgi-care-guide-2.webp" alt="柯基原本是工作犬，精力很旺盛，如果每天沒有足夠的散步和玩耍，牠們可能會亂咬東西、亂叫，或是變得焦慮。建議每天至少帶牠外出散步 1-2 次｜狗狗日記" title="柯基原本是工作犬，精力很旺盛，如果每天沒有足夠的散步和玩耍，牠們可能會亂咬東西、亂叫，或是變得焦慮。建議每天至少帶牠外出散步 1-2 次" loading="lazy"><figcaption>柯基原本是工作犬，精力很旺盛，如果每天沒有足夠的散步和玩耍，牠們可能會亂咬東西、亂叫，或是變得焦慮。建議每天至少帶牠外出散步 1-2 次</figcaption></figure>
 <h2>二、脊椎與體重：短腿長背的組合</h2>
-<p>柯基的體型與臘腸類似：長背、短腿。這讓脊椎與關節負擔較高，體重控制變得關鍵。</p><div class="cmp-wrap"><table class="cmp-table"><caption>柯基的日常保護措施<span>降低衝擊為原則</span></caption><thead><tr><th>情境</th><th>做法</th><th>原因</th><th>優先</th></tr></thead><tbody><tr><th>沙發上下</th><td data-label="做法">坡道或踏板</td><td data-label="原因">減少跳躍衝擊</td><td class="warn" data-label="優先">高</td></tr><tr><th>樓梯</th><td data-label="做法">幼犬期抱起</td><td data-label="原因">發育中關節</td><td data-label="優先">高</td></tr><tr><th>地板</th><td data-label="做法">止滑墊</td><td data-label="原因">防止滑倒</td><td data-label="優先">高</td></tr><tr><th>體重</th><td data-label="做法">摸肋骨判斷</td><td data-label="原因">減輕負擔</td><td class="warn" data-label="優先">最高</td></tr><tr><th>抱姿</th><td data-label="做法">托胸托臀</td><td data-label="原因">保護背部</td><td data-label="優先">中</td></tr></tbody></table><p class="cmp-note">「圓滾滾才可愛」是最大的陷阱。<strong>柯基胖，代價在脊椎</strong>。</p></div>
+<p>柯基的體型與臘腸類似：長背、短腿。這讓脊椎與關節負擔較高，體重控制變得關鍵。</p><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>柯基的日常保護措施<span>降低衝擊為原則</span></caption><thead><tr><th>情境</th><th>重點</th></tr></thead><tbody><tr><th>沙發上下</th><td><div class="kv"><span class="k">做法</span><span class="v">坡道或踏板</span></div><div class="kv"><span class="k">原因</span><span class="v">減少跳躍衝擊</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>樓梯</th><td><div class="kv"><span class="k">做法</span><span class="v">幼犬期抱起</span></div><div class="kv"><span class="k">原因</span><span class="v">發育中關節</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>地板</th><td><div class="kv"><span class="k">做法</span><span class="v">止滑墊</span></div><div class="kv"><span class="k">原因</span><span class="v">防止滑倒</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>體重</th><td><div class="kv"><span class="k">做法</span><span class="v">摸肋骨判斷</span></div><div class="kv"><span class="k">原因</span><span class="v">減輕負擔</span></div><div class="kv"><span class="k">優先</span><span class="v">最高</span></div></td></tr><tr><th>抱姿</th><td><div class="kv"><span class="k">做法</span><span class="v">托胸托臀</span></div><div class="kv"><span class="k">原因</span><span class="v">保護背部</span></div><div class="kv"><span class="k">優先</span><span class="v">中</span></div></td></tr></tbody></table><p class="cmp-note">「圓滾滾才可愛」是最大的陷阱。<strong>柯基胖，代價在脊椎</strong>。</p></div>
 <h2>三、訓練：牠會咬腳跟</h2>
 <p>牧牛犬的本能是控制移動中的目標，所以會追小孩、追單車、咬腳跟。這不是壞，是本能。</p>
 <p>做法是<strong>提供替代行為</strong>：教「坐下」、「看我」、「離開」，並在追逐發生前中斷。</p>

@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,13 +477,13 @@ main.container article{min-width:0;max-width:100%}
 <p>實際上，布偶貓是長毛＋大型＋晚熟三個條件疊在一起。牠的好養，是建立在你有沒有準備好這三件事。</p>
 <h2>一、先看懂花色：不是只有「白臉藍眼」</h2>
 <p>布偶的辨識點是重點色（臉、耳、四肢、尾巴顏色較深）加上藍眼。但花紋組合比多數人想得多。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>布偶貓常見花紋組合<span>同一品種，四種長相</span></caption><thead><tr><th>花紋</th><th>外觀</th><th>辨識難度</th><th>備註</th></tr></thead><tbody><tr><th>重點色</th><td data-label="外觀">臉部與四肢深色、身體淺</td><td data-label="辨識難度">高（幼貓幾乎全白）</td><td data-label="備註">顏色隨月齡加深</td></tr><tr><th>手套</th><td data-label="外觀">前腳白襪、後腳白靴</td><td data-label="辨識難度">中</td><td data-label="備註">白區界線要對稱</td></tr><tr><th>雙色</th><td data-label="外觀">臉上有倒 V 白區</td><td data-label="辨識難度">中</td><td data-label="備註">倒 V 越正越受歡迎</td></tr><tr><th>高白</th><td data-label="外觀">白區超過一半</td><td data-label="辨識難度">低</td><td class="warn" data-label="備註">常被誤認成其他品種</td></tr></tbody></table><p class="cmp-note">幼貓的顏色還沒定型，<strong>三個月前看起來很淡是正常的</strong>。想確認最終長相，要看父母的成年照。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>布偶貓常見花紋組合<span>同一品種，四種長相</span></caption><thead><tr><th>花紋</th><th>重點</th></tr></thead><tbody><tr><th>重點色</th><td><div class="kv"><span class="k">外觀</span><span class="v">臉部與四肢深色、身體淺</span></div><div class="kv"><span class="k">辨識難度</span><span class="v">高（幼貓幾乎全白）</span></div><div class="kv"><span class="k">備註</span><span class="v">顏色隨月齡加深</span></div></td></tr><tr><th>手套</th><td><div class="kv"><span class="k">外觀</span><span class="v">前腳白襪、後腳白靴</span></div><div class="kv"><span class="k">辨識難度</span><span class="v">中</span></div><div class="kv"><span class="k">備註</span><span class="v">白區界線要對稱</span></div></td></tr><tr><th>雙色</th><td><div class="kv"><span class="k">外觀</span><span class="v">臉上有倒 V 白區</span></div><div class="kv"><span class="k">辨識難度</span><span class="v">中</span></div><div class="kv"><span class="k">備註</span><span class="v">倒 V 越正越受歡迎</span></div></td></tr><tr><th>高白</th><td><div class="kv"><span class="k">外觀</span><span class="v">白區超過一半</span></div><div class="kv"><span class="k">辨識難度</span><span class="v">低</span></div><div class="kv"><span class="k">備註</span><span class="v">常被誤認成其他品種</span></div></td></tr></tbody></table><p class="cmp-note">幼貓的顏色還沒定型，<strong>三個月前看起來很淡是正常的</strong>。想確認最終長相，要看父母的成年照。</p></div>
 <h2>二、體型與成熟：牠是三歲才長完的貓</h2>
 <p>布偶是晚熟品種，骨架與體重可以長到兩三歲。公貓常見 6–9 公斤，母貓 4–6 公斤。</p>
 <p>這件事的實際意義是：<strong>一歲以前的食量與營養配置不能照成貓標準</strong>，而且不要急著節食。很多飼主在牠一歲多時覺得「怎麼這麼大隻」就開始減量，結果毛況與精神一起掉。</p>
 <p>正確做法是看體態評分（摸得到肋骨但看不到），而不是看體重數字。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/ragdoll-cat-care-guide-2.webp" alt="布偶是大型貓，成年公貓體重可達7～9公斤，母貓約4～6公斤。成長期幼貓需要充足優質蛋白質，幫助骨骼與毛髮發育。｜貓咪物語" title="布偶是大型貓，成年公貓體重可達7～9公斤，母貓約4～6公斤。成長期幼貓需要充足優質蛋白質，幫助骨骼與毛髮發育。" loading="lazy"><figcaption>布偶是大型貓，成年公貓體重可達7～9公斤，母貓約4～6公斤。成長期幼貓需要充足優質蛋白質，幫助骨骼與毛髮發育。</figcaption></figure>
-<h2>三、照護負擔：跟一般長毛貓差在哪</h2><div class="cmp-wrap"><table class="cmp-table"><caption>布偶貓與一般長毛貓的照護負擔比較<span>差別在毛量與體型</span></caption><thead><tr><th>項目</th><th>一般長毛貓</th><th>布偶貓</th><th>實務差異</th></tr></thead><tbody><tr><th>梳毛頻率</th><td data-label="一般長毛貓">每週 2–3 次</td><td data-label="布偶貓">幾乎每天</td><td data-label="實務差異">底絨厚，打結快</td></tr><tr><th>毛球</th><td data-label="一般長毛貓">偶爾</td><td data-label="布偶貓">常見</td><td data-label="實務差異">需固定排毛與化毛膏</td></tr><tr><th>砂盆尺寸</th><td data-label="一般長毛貓">中型</td><td data-label="布偶貓">大型（60 公分以上）</td><td data-label="實務差異">體長決定，不是挑剔</td></tr><tr><th>跳台承重</th><td data-label="一般長毛貓">一般</td><td data-label="布偶貓">需加固</td><td class="warn" data-label="實務差異">便宜跳台會晃</td></tr><tr><th>掉毛量</th><td data-label="一般長毛貓">中</td><td data-label="布偶貓">高</td><td data-label="實務差異">換毛季像下雪</td></tr><tr><th>洗澡需求</th><td data-label="一般長毛貓">低</td><td data-label="布偶貓">低但要吹乾</td><td data-label="實務差異">底毛沒吹乾易悶</td></tr></tbody></table><p class="cmp-note">台灣潮濕，<strong>吹乾比洗澡更重要</strong>。洗完沒吹到根部，皮膚問題會在兩三天後出現。</p></div>
+<h2>三、照護負擔：跟一般長毛貓差在哪</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>布偶貓與一般長毛貓的照護負擔比較<span>差別在毛量與體型</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>梳毛頻率</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">每週 2–3 次</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">幾乎每天</span></div><div class="kv"><span class="k">實務差異</span><span class="v">底絨厚，打結快</span></div></td></tr><tr><th>毛球</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">偶爾</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">常見</span></div><div class="kv"><span class="k">實務差異</span><span class="v">需固定排毛與化毛膏</span></div></td></tr><tr><th>砂盆尺寸</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">中型</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">大型（60 公分以上）</span></div><div class="kv"><span class="k">實務差異</span><span class="v">體長決定，不是挑剔</span></div></td></tr><tr><th>跳台承重</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">一般</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">需加固</span></div><div class="kv"><span class="k">實務差異</span><span class="v">便宜跳台會晃</span></div></td></tr><tr><th>掉毛量</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">中</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">高</span></div><div class="kv"><span class="k">實務差異</span><span class="v">換毛季像下雪</span></div></td></tr><tr><th>洗澡需求</th><td><div class="kv"><span class="k">一般長毛貓</span><span class="v">低</span></div><div class="kv"><span class="k">布偶貓</span><span class="v">低但要吹乾</span></div><div class="kv"><span class="k">實務差異</span><span class="v">底毛沒吹乾易悶</span></div></td></tr></tbody></table><p class="cmp-note">台灣潮濕，<strong>吹乾比洗澡更重要</strong>。洗完沒吹到根部，皮膚問題會在兩三天後出現。</p></div>
 <h2>四、遺傳篩檢：該問的三件事</h2>
 <p>布偶有幾個在品種層級被討論的遺傳議題，包括心臟（心肌相關）與髖關節。這些不是每隻都會遇到，但來源透明的貓，資訊會比較完整。</p>
 <p>你可以直接問繁殖者三個問題：</p>

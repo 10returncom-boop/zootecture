@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,9 +477,9 @@ main.container article{min-width:0;max-width:100%}
 <p>我用一個簡單的概念來檢查：垂直自信指數。</p>
 <h2>一、什麼是垂直自信指數</h2>
 <p>指的是「貓對自家垂直空間的掌控程度」。分數越高，牠越敢上去、越常停留、越放鬆。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>垂直空間五項評分<span>每項 0–2 分，滿分 10</span></caption><thead><tr><th>項目</th><th>0 分</th><th>1 分</th><th>2 分</th></tr></thead><tbody><tr><th>高度</th><td data-label="0 分">低於 1 公尺</td><td data-label="1 分">1–1.5 公尺</td><td data-label="2 分">1.5 公尺以上</td></tr><tr><th>連續性</th><td data-label="0 分">孤立一點</td><td data-label="1 分">兩點相連</td><td data-label="2 分">可連續移動</td></tr><tr><th>寬度</th><td data-label="0 分">小於 20 公分</td><td data-label="1 分">20–25 公分</td><td data-label="2 分">25 公分以上</td></tr><tr><th>穩定度</th><td data-label="0 分">會晃</td><td data-label="1 分">輕微晃</td><td data-label="2 分">完全不晃</td></tr><tr><th>退路</th><td data-label="0 分">單一出口且死路</td><td data-label="1 分">單一出口</td><td data-label="2 分">兩處以上出口</td></tr></tbody></table><p class="cmp-note"><strong>8 分以上算良好</strong>，5–7 分需改善，4 分以下牠大概不會用。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>垂直空間五項評分<span>每項 0–2 分，滿分 10</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>高度</th><td><div class="kv"><span class="k">0 分</span><span class="v">低於 1 公尺</span></div><div class="kv"><span class="k">1 分</span><span class="v">1–1.5 公尺</span></div><div class="kv"><span class="k">2 分</span><span class="v">1.5 公尺以上</span></div></td></tr><tr><th>連續性</th><td><div class="kv"><span class="k">0 分</span><span class="v">孤立一點</span></div><div class="kv"><span class="k">1 分</span><span class="v">兩點相連</span></div><div class="kv"><span class="k">2 分</span><span class="v">可連續移動</span></div></td></tr><tr><th>寬度</th><td><div class="kv"><span class="k">0 分</span><span class="v">小於 20 公分</span></div><div class="kv"><span class="k">1 分</span><span class="v">20–25 公分</span></div><div class="kv"><span class="k">2 分</span><span class="v">25 公分以上</span></div></td></tr><tr><th>穩定度</th><td><div class="kv"><span class="k">0 分</span><span class="v">會晃</span></div><div class="kv"><span class="k">1 分</span><span class="v">輕微晃</span></div><div class="kv"><span class="k">2 分</span><span class="v">完全不晃</span></div></td></tr><tr><th>退路</th><td><div class="kv"><span class="k">0 分</span><span class="v">單一出口且死路</span></div><div class="kv"><span class="k">1 分</span><span class="v">單一出口</span></div><div class="kv"><span class="k">2 分</span><span class="v">兩處以上出口</span></div></td></tr></tbody></table><p class="cmp-note"><strong>8 分以上算良好</strong>，5–7 分需改善，4 分以下牠大概不會用。</p></div>
 <h2>二、跳台被冷落的五個原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>跳台被冷落的原因與修正<span>對照家裡的狀況</span></caption><thead><tr><th>原因</th><th>現象</th><th>修正</th><th>成本</th></tr></thead><tbody><tr><th>位置錯</th><td data-label="現象">放角落、無人活動區</td><td data-label="修正">移到客廳動線旁</td><td data-label="成本">零</td></tr><tr><th>會搖</th><td data-label="現象">跳上去就下來</td><td data-label="修正">加固、靠牆</td><td data-label="成本">低</td></tr><tr><th>層板太窄</th><td data-label="現象">只能站不能趴</td><td data-label="修正">加寬或加軟墊</td><td data-label="成本">低</td></tr><tr><th>路線中斷</th><td data-label="現象">只有一層在用</td><td data-label="修正">加踏板連接</td><td data-label="成本">中</td></tr><tr><th>沒有終點</th><td data-label="現象">最高處空著</td><td data-label="修正">放軟墊或紙箱</td><td data-label="成本">低</td></tr></tbody></table><p class="cmp-note">最常見的是<strong>位置錯</strong>與<strong>會搖</strong>。這兩個改好，使用率通常立刻上升。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>跳台被冷落的原因與修正<span>對照家裡的狀況</span></caption><thead><tr><th>原因</th><th>重點</th></tr></thead><tbody><tr><th>位置錯</th><td><div class="kv"><span class="k">現象</span><span class="v">放角落、無人活動區</span></div><div class="kv"><span class="k">修正</span><span class="v">移到客廳動線旁</span></div><div class="kv"><span class="k">成本</span><span class="v">零</span></div></td></tr><tr><th>會搖</th><td><div class="kv"><span class="k">現象</span><span class="v">跳上去就下來</span></div><div class="kv"><span class="k">修正</span><span class="v">加固、靠牆</span></div><div class="kv"><span class="k">成本</span><span class="v">低</span></div></td></tr><tr><th>層板太窄</th><td><div class="kv"><span class="k">現象</span><span class="v">只能站不能趴</span></div><div class="kv"><span class="k">修正</span><span class="v">加寬或加軟墊</span></div><div class="kv"><span class="k">成本</span><span class="v">低</span></div></td></tr><tr><th>路線中斷</th><td><div class="kv"><span class="k">現象</span><span class="v">只有一層在用</span></div><div class="kv"><span class="k">修正</span><span class="v">加踏板連接</span></div><div class="kv"><span class="k">成本</span><span class="v">中</span></div></td></tr><tr><th>沒有終點</th><td><div class="kv"><span class="k">現象</span><span class="v">最高處空著</span></div><div class="kv"><span class="k">修正</span><span class="v">放軟墊或紙箱</span></div><div class="kv"><span class="k">成本</span><span class="v">低</span></div></td></tr></tbody></table><p class="cmp-note">最常見的是<strong>位置錯</strong>與<strong>會搖</strong>。這兩個改好，使用率通常立刻上升。</p></div>
 <h2>三、五個立刻可做的調整</h2>
 <ol>
 <li><strong>靠牆</strong>：跳台至少一面貼牆，減少搖晃感。</li>

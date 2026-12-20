@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,9 +476,9 @@ main.container article{min-width:0;max-width:100%}
 <p>這句話很常見。但推車的用途，多半不是「讓牠少走」，而是「讓牠能參與」。</p>
 <p>老犬走不遠、短吻犬怕熱、怕生的貓不適合落地，推車就是解法。</p>
 <h2>一、什麼情況適合用推車</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>推車適用情境<span>不是每隻都需要</span></caption><thead><tr><th>情境</th><th>為什麼適合</th><th>替代方案</th><th>優先</th></tr></thead><tbody><tr><th>高齡犬</th><td data-label="為什麼適合">走不遠但想出門</td><td data-label="替代方案">短程散步</td><td class="warn" data-label="優先">高</td></tr><tr><th>短吻犬</th><td data-label="為什麼適合">怕熱、易喘</td><td data-label="替代方案">避開高溫時段</td><td data-label="優先">高</td></tr><tr><th>術後恢復</th><td data-label="為什麼適合">不能劇烈活動</td><td data-label="替代方案">留在家</td><td data-label="優先">高</td></tr><tr><th>怕生貓</th><td data-label="為什麼適合">外出就醫、搬家</td><td data-label="替代方案">硬殼提籠</td><td data-label="優先">中</td></tr><tr><th>人多場合</th><td data-label="為什麼適合">避免踩踏、衝突</td><td data-label="替代方案">抱起</td><td data-label="優先">中</td></tr><tr><th>長途旅行</th><td data-label="為什麼適合">休息與移動</td><td data-label="替代方案">提籠</td><td data-label="優先">中</td></tr></tbody></table><p class="cmp-note">推車不是取代散步。<strong>能走的還是要走</strong>，推車是補充。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>推車適用情境<span>不是每隻都需要</span></caption><thead><tr><th>情境</th><th>重點</th></tr></thead><tbody><tr><th>高齡犬</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">走不遠但想出門</span></div><div class="kv"><span class="k">替代方案</span><span class="v">短程散步</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>短吻犬</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">怕熱、易喘</span></div><div class="kv"><span class="k">替代方案</span><span class="v">避開高溫時段</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>術後恢復</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">不能劇烈活動</span></div><div class="kv"><span class="k">替代方案</span><span class="v">留在家</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>怕生貓</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">外出就醫、搬家</span></div><div class="kv"><span class="k">替代方案</span><span class="v">硬殼提籠</span></div><div class="kv"><span class="k">優先</span><span class="v">中</span></div></td></tr><tr><th>人多場合</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">避免踩踏、衝突</span></div><div class="kv"><span class="k">替代方案</span><span class="v">抱起</span></div><div class="kv"><span class="k">優先</span><span class="v">中</span></div></td></tr><tr><th>長途旅行</th><td><div class="kv"><span class="k">為什麼適合</span><span class="v">休息與移動</span></div><div class="kv"><span class="k">替代方案</span><span class="v">提籠</span></div><div class="kv"><span class="k">優先</span><span class="v">中</span></div></td></tr></tbody></table><p class="cmp-note">推車不是取代散步。<strong>能走的還是要走</strong>，推車是補充。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-stroller-guide-2.webp" alt="兩隻狗狗排排坐，一起好奇地盯著外面的世界，有時候還會偷偷蹭蹭彼此的臉，不用主人牽線，牠們自己就能找到玩伴，畫面軟萌到不行。｜戶外探險" title="兩隻狗狗排排坐，一起好奇地盯著外面的世界，有時候還會偷偷蹭蹭彼此的臉，不用主人牽線，牠們自己就能找到玩伴，畫面軟萌到不行。" loading="lazy"><figcaption>兩隻狗狗排排坐，一起好奇地盯著外面的世界，有時候還會偷偷蹭蹭彼此的臉，不用主人牽線，牠們自己就能找到玩伴，畫面軟萌到不行。</figcaption></figure>
-<h2>二、選購規格：五個必看</h2><div class="cmp-wrap"><table class="cmp-table"><caption>寵物推車選購重點<span>依體型與用途</span></caption><thead><tr><th>項目</th><th>建議</th><th>原因</th><th>常見問題</th></tr></thead><tbody><tr><th>承重</th><td data-label="建議">體重＋5 公斤</td><td data-label="原因">安全餘裕</td><td data-label="常見問題">標示不實</td></tr><tr><th>通風</th><td data-label="建議">三面以上網布</td><td data-label="原因">散熱</td><td data-label="常見問題">只有前方開口</td></tr><tr><th>底盤</th><td data-label="建議">硬底＋軟墊</td><td data-label="原因">支撐脊椎</td><td data-label="常見問題">全軟底</td></tr><tr><th>剎車</th><td data-label="建議">雙輪剎車</td><td data-label="原因">停放安全</td><td data-label="常見問題">只有單邊</td></tr><tr><th>收折</th><td data-label="建議">單手可收</td><td data-label="原因">搭乘交通</td><td data-label="常見問題">太重</td></tr><tr><th>開口</th><td data-label="建議">上開＋前開</td><td data-label="原因">方便抱出</td><td data-label="常見問題">只有前開</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是<strong>底盤支撐</strong>。軟底讓牠站不穩，久坐會不舒服。</p></div>
+<h2>二、選購規格：五個必看</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>寵物推車選購重點<span>依體型與用途</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>承重</th><td><div class="kv"><span class="k">建議</span><span class="v">體重＋5 公斤</span></div><div class="kv"><span class="k">原因</span><span class="v">安全餘裕</span></div><div class="kv"><span class="k">常見問題</span><span class="v">標示不實</span></div></td></tr><tr><th>通風</th><td><div class="kv"><span class="k">建議</span><span class="v">三面以上網布</span></div><div class="kv"><span class="k">原因</span><span class="v">散熱</span></div><div class="kv"><span class="k">常見問題</span><span class="v">只有前方開口</span></div></td></tr><tr><th>底盤</th><td><div class="kv"><span class="k">建議</span><span class="v">硬底＋軟墊</span></div><div class="kv"><span class="k">原因</span><span class="v">支撐脊椎</span></div><div class="kv"><span class="k">常見問題</span><span class="v">全軟底</span></div></td></tr><tr><th>剎車</th><td><div class="kv"><span class="k">建議</span><span class="v">雙輪剎車</span></div><div class="kv"><span class="k">原因</span><span class="v">停放安全</span></div><div class="kv"><span class="k">常見問題</span><span class="v">只有單邊</span></div></td></tr><tr><th>收折</th><td><div class="kv"><span class="k">建議</span><span class="v">單手可收</span></div><div class="kv"><span class="k">原因</span><span class="v">搭乘交通</span></div><div class="kv"><span class="k">常見問題</span><span class="v">太重</span></div></td></tr><tr><th>開口</th><td><div class="kv"><span class="k">建議</span><span class="v">上開＋前開</span></div><div class="kv"><span class="k">原因</span><span class="v">方便抱出</span></div><div class="kv"><span class="k">常見問題</span><span class="v">只有前開</span></div></td></tr></tbody></table><p class="cmp-note">最容易被忽略的是<strong>底盤支撐</strong>。軟底讓牠站不穩，久坐會不舒服。</p></div>
 <h2>三、使用禮儀與安全</h2>
 <ol>
 <li><strong>先在家適應</strong>：停放、開門、放零食，三天後再出門。</li>

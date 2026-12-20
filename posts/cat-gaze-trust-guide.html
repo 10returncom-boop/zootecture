@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,9 +476,9 @@ main.container article{min-width:0;max-width:100%}
 <p>不是害羞，是<strong>壓力</strong>。</p>
 <p>在貓的語言裡，長時間直視是緊張的訊號；緩慢閉眼才是放鬆。</p>
 <h2>一、四種眼神訊號</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種眼神的含義<span>看持續時間</span></caption><thead><tr><th>眼神</th><th>樣子</th><th>含義</th><th>回應</th></tr></thead><tbody><tr><th>長時間直視</th><td data-label="樣子">瞪著不動</td><td class="warn" data-label="含義">壓力或對峙</td><td data-label="回應">移開視線</td></tr><tr><th>緩慢眨眼</th><td data-label="樣子">慢慢閉上再睜開</td><td data-label="含義">信任、放鬆</td><td data-label="回應">回眨一次</td></tr><tr><th>半瞇眼</th><td data-label="樣子">眼睛微閉</td><td data-label="含義">舒服、想睡</td><td data-label="回應">維持安靜</td></tr><tr><th>瞳孔放大</th><td data-label="樣子">黑色區域擴大</td><td data-label="含義">興奮或恐懼</td><td data-label="回應">看身體姿態</td></tr><tr><th>快速掃視</th><td data-label="樣子">眼神游移</td><td data-label="含義">警覺、找退路</td><td data-label="回應">給空間</td></tr></tbody></table><p class="cmp-note">最實用的是<strong>慢眨眼</strong>，成本最低的友好訊號。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>四種眼神的含義<span>看持續時間</span></caption><thead><tr><th>眼神</th><th>重點</th></tr></thead><tbody><tr><th>長時間直視</th><td><div class="kv"><span class="k">樣子</span><span class="v">瞪著不動</span></div><div class="kv"><span class="k">含義</span><span class="v">壓力或對峙</span></div><div class="kv"><span class="k">回應</span><span class="v">移開視線</span></div></td></tr><tr><th>緩慢眨眼</th><td><div class="kv"><span class="k">樣子</span><span class="v">慢慢閉上再睜開</span></div><div class="kv"><span class="k">含義</span><span class="v">信任、放鬆</span></div><div class="kv"><span class="k">回應</span><span class="v">回眨一次</span></div></td></tr><tr><th>半瞇眼</th><td><div class="kv"><span class="k">樣子</span><span class="v">眼睛微閉</span></div><div class="kv"><span class="k">含義</span><span class="v">舒服、想睡</span></div><div class="kv"><span class="k">回應</span><span class="v">維持安靜</span></div></td></tr><tr><th>瞳孔放大</th><td><div class="kv"><span class="k">樣子</span><span class="v">黑色區域擴大</span></div><div class="kv"><span class="k">含義</span><span class="v">興奮或恐懼</span></div><div class="kv"><span class="k">回應</span><span class="v">看身體姿態</span></div></td></tr><tr><th>快速掃視</th><td><div class="kv"><span class="k">樣子</span><span class="v">眼神游移</span></div><div class="kv"><span class="k">含義</span><span class="v">警覺、找退路</span></div><div class="kv"><span class="k">回應</span><span class="v">給空間</span></div></td></tr></tbody></table><p class="cmp-note">最實用的是<strong>慢眨眼</strong>，成本最低的友好訊號。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-gaze-trust-guide-2.webp" alt="在貓咪的社交禮儀裡，你的「深情凝視」其實是一種「沒禮貌的挑釁」；而牠剛剛那個看似敷衍的轉頭與瞇眼，其實才是最高級別的「告白」。｜貓咪教育" title="在貓咪的社交禮儀裡，你的「深情凝視」其實是一種「沒禮貌的挑釁」；而牠剛剛那個看似敷衍的轉頭與瞇眼，其實才是最高級別的「告白」。" loading="lazy"><figcaption>在貓咪的社交禮儀裡，你的「深情凝視」其實是一種「沒禮貌的挑釁」；而牠剛剛那個看似敷衍的轉頭與瞇眼，其實才是最高級別的「告白」。</figcaption></figure>
-<h2>二、慢眨眼練習三步</h2><div class="cmp-wrap"><table class="cmp-table"><caption>慢眨眼怎麼做<span>三次就夠</span></caption><thead><tr><th>步驟</th><th>做法</th><th>時間</th><th>注意</th></tr></thead><tbody><tr><th>1</th><td data-label="做法">與牠保持一點距離</td><td data-label="時間">—</td><td data-label="注意">不要逼近</td></tr><tr><th>2</th><td data-label="做法">緩慢閉眼一秒再睜開</td><td data-label="時間">1 秒</td><td data-label="注意">不要盯太用力</td></tr><tr><th>3</th><td data-label="做法">看牠是否回眨</td><td data-label="時間">3 秒</td><td data-label="注意">沒回應也沒關係</td></tr><tr><th>重複</th><td data-label="做法">最多三次</td><td data-label="時間">—</td><td data-label="注意">過多會變成壓力</td></tr></tbody></table><p class="cmp-note">貓回眨，代表牠把你當成安全的存在。</p></div>
+<h2>二、慢眨眼練習三步</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>慢眨眼怎麼做<span>三次就夠</span></caption><thead><tr><th>步驟</th><th>重點</th></tr></thead><tbody><tr><th>1</th><td><div class="kv"><span class="k">做法</span><span class="v">與牠保持一點距離</span></div><div class="kv"><span class="k">時間</span><span class="v">—</span></div><div class="kv"><span class="k">注意</span><span class="v">不要逼近</span></div></td></tr><tr><th>2</th><td><div class="kv"><span class="k">做法</span><span class="v">緩慢閉眼一秒再睜開</span></div><div class="kv"><span class="k">時間</span><span class="v">1 秒</span></div><div class="kv"><span class="k">注意</span><span class="v">不要盯太用力</span></div></td></tr><tr><th>3</th><td><div class="kv"><span class="k">做法</span><span class="v">看牠是否回眨</span></div><div class="kv"><span class="k">時間</span><span class="v">3 秒</span></div><div class="kv"><span class="k">注意</span><span class="v">沒回應也沒關係</span></div></td></tr><tr><th>重複</th><td><div class="kv"><span class="k">做法</span><span class="v">最多三次</span></div><div class="kv"><span class="k">時間</span><span class="v">—</span></div><div class="kv"><span class="k">注意</span><span class="v">過多會變成壓力</span></div></td></tr></tbody></table><p class="cmp-note">貓回眨，代表牠把你當成安全的存在。</p></div>
 <h2>三、三個常見誤解</h2>
 <p><strong>「牠不看我代表不愛我」</strong>：迴避直視是禮貌。</p>
 <p><strong>「慢眨眼每次都有效」</strong>：緊張的貓不會回應，先降低距離。</p>

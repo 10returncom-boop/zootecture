@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,9 +477,9 @@ main.container article{min-width:0;max-width:100%}
 <p>這篇把影響壽命的變數列出來，並給你今年就能做的事。</p>
 <h2>一、平均壽命與階段換算</h2>
 <p>室內貓平均落在 14–18 歲，室外貓明顯較短。原因是感染、車輛與意外。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓齡與人齡對照<span>用來理解照護需求，不是精算</span></caption><thead><tr><th>貓齡</th><th>約等於人齡</th><th>照護重點</th><th>檢查頻率</th></tr></thead><tbody><tr><th>1 歲</th><td data-label="約等於人齡">15 歲</td><td data-label="照護重點">疫苗、結紮、社會化</td><td data-label="檢查頻率">每年</td></tr><tr><th>3 歲</th><td data-label="約等於人齡">28 歲</td><td data-label="照護重點">體重、口腔</td><td data-label="檢查頻率">每年</td></tr><tr><th>7 歲</th><td data-label="約等於人齡">44 歲</td><td data-label="照護重點">代謝下降、開始追蹤</td><td data-label="檢查頻率">每年</td></tr><tr><th>11 歲</th><td data-label="約等於人齡">60 歲</td><td data-label="照護重點">腎、甲狀腺、關節</td><td data-label="檢查頻率">每半年</td></tr><tr><th>15 歲</th><td data-label="約等於人齡">76 歲</td><td data-label="照護重點">肌力、認知、飲水</td><td data-label="檢查頻率">每半年</td></tr><tr><th>18 歲以上</th><td data-label="約等於人齡">88 歲以上</td><td data-label="照護重點">生活品質優先</td><td data-label="檢查頻率">依需要</td></tr></tbody></table><p class="cmp-note">七歲是關鍵分水嶺。<strong>從七歲開始把檢查改成每半年</strong>，能更早發現變化。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>貓齡與人齡對照<span>用來理解照護需求，不是精算</span></caption><thead><tr><th>貓齡</th><th>重點</th></tr></thead><tbody><tr><th>1 歲</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">15 歲</span></div><div class="kv"><span class="k">照護重點</span><span class="v">疫苗、結紮、社會化</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">每年</span></div></td></tr><tr><th>3 歲</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">28 歲</span></div><div class="kv"><span class="k">照護重點</span><span class="v">體重、口腔</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">每年</span></div></td></tr><tr><th>7 歲</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">44 歲</span></div><div class="kv"><span class="k">照護重點</span><span class="v">代謝下降、開始追蹤</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">每年</span></div></td></tr><tr><th>11 歲</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">60 歲</span></div><div class="kv"><span class="k">照護重點</span><span class="v">腎、甲狀腺、關節</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">每半年</span></div></td></tr><tr><th>15 歲</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">76 歲</span></div><div class="kv"><span class="k">照護重點</span><span class="v">肌力、認知、飲水</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">每半年</span></div></td></tr><tr><th>18 歲以上</th><td><div class="kv"><span class="k">約等於人齡</span><span class="v">88 歲以上</span></div><div class="kv"><span class="k">照護重點</span><span class="v">生活品質優先</span></div><div class="kv"><span class="k">檢查頻率</span><span class="v">依需要</span></div></td></tr></tbody></table><p class="cmp-note">七歲是關鍵分水嶺。<strong>從七歲開始把檢查改成每半年</strong>，能更早發現變化。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-lifespan-factors-2.webp" alt="流浪貓沒有穩定食物和安全環境，易因飢餓、疾病、意外（車禍、打架）提前死亡，平均壽命僅3-5歲｜寵物健康" title="流浪貓沒有穩定食物和安全環境，易因飢餓、疾病、意外（車禍、打架）提前死亡，平均壽命僅3-5歲" loading="lazy"><figcaption>流浪貓沒有穩定食物和安全環境，易因飢餓、疾病、意外（車禍、打架）提前死亡，平均壽命僅3-5歲</figcaption></figure>
-<h2>二、六個影響壽命的變數</h2><div class="cmp-wrap"><table class="cmp-table"><caption>影響貓咪壽命的六個變數<span>可調整的比遺傳更多</span></caption><thead><tr><th>變數</th><th>影響</th><th>可調整度</th><th>具體做法</th></tr></thead><tbody><tr><th>體重</th><td class="warn" data-label="影響">高</td><td class="good" data-label="可調整度">高</td><td data-label="具體做法">摸肋骨、每月量體重</td></tr><tr><th>口腔</th><td class="warn" data-label="影響">高</td><td class="good" data-label="可調整度">高</td><td data-label="具體做法">每日刷牙、定期檢查</td></tr><tr><th>飲水量</th><td data-label="影響">高</td><td data-label="可調整度">高</td><td data-label="具體做法">濕食、流動水、多點設置</td></tr><tr><th>室內飼養</th><td class="warn" data-label="影響">高</td><td data-label="可調整度">高</td><td data-label="具體做法">防墜紗窗、不出門</td></tr><tr><th>環境豐富度</th><td data-label="影響">中</td><td data-label="可調整度">高</td><td data-label="具體做法">垂直空間、每日遊戲</td></tr><tr><th>遺傳</th><td data-label="影響">中</td><td data-label="可調整度">低</td><td data-label="具體做法">了解來源、定期追蹤</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是<strong>飲水量</strong>。貓天生口渴感低，長期不足是常見的隱形負擔。</p></div>
+<h2>二、六個影響壽命的變數</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>影響貓咪壽命的六個變數<span>可調整的比遺傳更多</span></caption><thead><tr><th>變數</th><th>重點</th></tr></thead><tbody><tr><th>體重</th><td><div class="kv"><span class="k">影響</span><span class="v">高</span></div><div class="kv"><span class="k">可調整度</span><span class="v">高</span></div><div class="kv"><span class="k">具體做法</span><span class="v">摸肋骨、每月量體重</span></div></td></tr><tr><th>口腔</th><td><div class="kv"><span class="k">影響</span><span class="v">高</span></div><div class="kv"><span class="k">可調整度</span><span class="v">高</span></div><div class="kv"><span class="k">具體做法</span><span class="v">每日刷牙、定期檢查</span></div></td></tr><tr><th>飲水量</th><td><div class="kv"><span class="k">影響</span><span class="v">高</span></div><div class="kv"><span class="k">可調整度</span><span class="v">高</span></div><div class="kv"><span class="k">具體做法</span><span class="v">濕食、流動水、多點設置</span></div></td></tr><tr><th>室內飼養</th><td><div class="kv"><span class="k">影響</span><span class="v">高</span></div><div class="kv"><span class="k">可調整度</span><span class="v">高</span></div><div class="kv"><span class="k">具體做法</span><span class="v">防墜紗窗、不出門</span></div></td></tr><tr><th>環境豐富度</th><td><div class="kv"><span class="k">影響</span><span class="v">中</span></div><div class="kv"><span class="k">可調整度</span><span class="v">高</span></div><div class="kv"><span class="k">具體做法</span><span class="v">垂直空間、每日遊戲</span></div></td></tr><tr><th>遺傳</th><td><div class="kv"><span class="k">影響</span><span class="v">中</span></div><div class="kv"><span class="k">可調整度</span><span class="v">低</span></div><div class="kv"><span class="k">具體做法</span><span class="v">了解來源、定期追蹤</span></div></td></tr></tbody></table><p class="cmp-note">最容易被忽略的是<strong>飲水量</strong>。貓天生口渴感低，長期不足是常見的隱形負擔。</p></div>
 <h2>三、今年就能做的五件事</h2>
 <ol>
 <li><strong>量體重並記錄</strong>：每月一次，掉 5% 就是訊號。</li>

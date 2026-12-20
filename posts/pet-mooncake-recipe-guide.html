@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,11 +477,11 @@ main.container article{min-width:0;max-width:100%}
 <p>好消息是，毛孩月餅比人類月餅簡單得多。它其實就是「壓成月餅形狀的鮮食點心」。</p>
 <h2>一、先決定餡料：五種安全組合</h2>
 <p>原則是三件事：<strong>單一蛋白質、低脂、無調味</strong>。以下組合都以「蒸熟後壓泥」為基礎做法。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種毛孩月餅餡料組合<span>依體質與喜好挑一種就好</span></caption><thead><tr><th>組合</th><th>主材料</th><th>適用對象</th><th>注意事項</th></tr></thead><tbody><tr><th>雞肉地瓜</th><td data-label="主材料">雞胸＋地瓜</td><td data-label="適用對象">多數犬貓</td><td data-label="注意事項">地瓜比例不超過三成</td></tr><tr><th>火雞南瓜</th><td data-label="主材料">火雞胸＋南瓜</td><td data-label="適用對象">腸胃敏感者</td><td data-label="注意事項">南瓜要蒸熟壓泥</td></tr><tr><th>魚肉山藥</th><td data-label="主材料">白魚＋山藥</td><td data-label="適用對象">挑嘴貓</td><td class="warn" data-label="注意事項">魚刺務必挑乾淨</td></tr><tr><th>牛肉花椰</th><td data-label="主材料">瘦牛＋花椰菜</td><td data-label="適用對象">活動量大的狗</td><td data-label="注意事項">花椰菜切碎避免嗆到</td></tr><tr><th>豆腐雞肉</th><td data-label="主材料">板豆腐＋雞胸</td><td data-label="適用對象">需控制熱量者</td><td data-label="注意事項">豆腐先壓乾水分</td></tr></tbody></table><p class="cmp-note">不要加：糖、鹽、奶油、蜂蜜、葡萄乾、堅果、洋蔥粉、蒜粉。<strong>「一點點應該沒關係」是最常見的失手原因</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>五種毛孩月餅餡料組合<span>依體質與喜好挑一種就好</span></caption><thead><tr><th>組合</th><th>重點</th></tr></thead><tbody><tr><th>雞肉地瓜</th><td><div class="kv"><span class="k">主材料</span><span class="v">雞胸＋地瓜</span></div><div class="kv"><span class="k">適用對象</span><span class="v">多數犬貓</span></div><div class="kv"><span class="k">注意事項</span><span class="v">地瓜比例不超過三成</span></div></td></tr><tr><th>火雞南瓜</th><td><div class="kv"><span class="k">主材料</span><span class="v">火雞胸＋南瓜</span></div><div class="kv"><span class="k">適用對象</span><span class="v">腸胃敏感者</span></div><div class="kv"><span class="k">注意事項</span><span class="v">南瓜要蒸熟壓泥</span></div></td></tr><tr><th>魚肉山藥</th><td><div class="kv"><span class="k">主材料</span><span class="v">白魚＋山藥</span></div><div class="kv"><span class="k">適用對象</span><span class="v">挑嘴貓</span></div><div class="kv"><span class="k">注意事項</span><span class="v">魚刺務必挑乾淨</span></div></td></tr><tr><th>牛肉花椰</th><td><div class="kv"><span class="k">主材料</span><span class="v">瘦牛＋花椰菜</span></div><div class="kv"><span class="k">適用對象</span><span class="v">活動量大的狗</span></div><div class="kv"><span class="k">注意事項</span><span class="v">花椰菜切碎避免嗆到</span></div></td></tr><tr><th>豆腐雞肉</th><td><div class="kv"><span class="k">主材料</span><span class="v">板豆腐＋雞胸</span></div><div class="kv"><span class="k">適用對象</span><span class="v">需控制熱量者</span></div><div class="kv"><span class="k">注意事項</span><span class="v">豆腐先壓乾水分</span></div></td></tr></tbody></table><p class="cmp-note">不要加：糖、鹽、奶油、蜂蜜、葡萄乾、堅果、洋蔥粉、蒜粉。<strong>「一點點應該沒關係」是最常見的失手原因</strong>。</p></div>
 <h2>二、份量怎麼算：用體重，不要用「一顆」</h2>
 <p>月餅是點心，不是正餐。點心熱量建議控制在每日總熱量的 10% 以內。下表是換算後「一天最多能吃多少」的實務參考。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-mooncake-recipe-guide-2.webp" alt="毛孩月餅自己做：不用糖不用油的五種餡料組合與份量算法｜節日寵物" title="毛孩月餅自己做：不用糖不用油的五種餡料組合與份量算法" loading="lazy"><figcaption></figcaption></figure>
-<div class="cmp-wrap"><table class="cmp-table"><caption>體重對應的月餅份量上限<span>以直徑 4 公分小月餅計</span></caption><thead><tr><th>體重</th><th>一天上限</th><th>餵食頻率</th><th>備註</th></tr></thead><tbody><tr><th>3 公斤以下（小型貓）</th><td data-label="一天上限">1/3 顆</td><td data-label="餵食頻率">分 2 次</td><td data-label="備註">先減正餐約 5%</td></tr><tr><th>3–5 公斤（貓）</th><td data-label="一天上限">1/2 顆</td><td data-label="餵食頻率">1 次</td><td data-label="備註">當天不再給其他零食</td></tr><tr><th>5–10 公斤（小型犬）</th><td data-label="一天上限">1 顆</td><td data-label="餵食頻率">1 次</td><td data-label="備註">避開正餐前後 1 小時</td></tr><tr><th>10–20 公斤（中型犬）</th><td data-label="一天上限">2 顆</td><td data-label="餵食頻率">1–2 次</td><td data-label="備註">當日主食減量</td></tr><tr><th>20 公斤以上（大型犬）</th><td data-label="一天上限">3 顆</td><td data-label="餵食頻率">2 次</td><td class="warn" data-label="備註">仍要看總熱量</td></tr></tbody></table><p class="cmp-note">第一次吃，<strong>只給四分之一顆並觀察 24 小時</strong>。排便與皮膚是最直接的指標。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>體重對應的月餅份量上限<span>以直徑 4 公分小月餅計</span></caption><thead><tr><th>體重</th><th>重點</th></tr></thead><tbody><tr><th>3 公斤以下（小型貓）</th><td><div class="kv"><span class="k">一天上限</span><span class="v">1/3 顆</span></div><div class="kv"><span class="k">餵食頻率</span><span class="v">分 2 次</span></div><div class="kv"><span class="k">備註</span><span class="v">先減正餐約 5%</span></div></td></tr><tr><th>3–5 公斤（貓）</th><td><div class="kv"><span class="k">一天上限</span><span class="v">1/2 顆</span></div><div class="kv"><span class="k">餵食頻率</span><span class="v">1 次</span></div><div class="kv"><span class="k">備註</span><span class="v">當天不再給其他零食</span></div></td></tr><tr><th>5–10 公斤（小型犬）</th><td><div class="kv"><span class="k">一天上限</span><span class="v">1 顆</span></div><div class="kv"><span class="k">餵食頻率</span><span class="v">1 次</span></div><div class="kv"><span class="k">備註</span><span class="v">避開正餐前後 1 小時</span></div></td></tr><tr><th>10–20 公斤（中型犬）</th><td><div class="kv"><span class="k">一天上限</span><span class="v">2 顆</span></div><div class="kv"><span class="k">餵食頻率</span><span class="v">1–2 次</span></div><div class="kv"><span class="k">備註</span><span class="v">當日主食減量</span></div></td></tr><tr><th>20 公斤以上（大型犬）</th><td><div class="kv"><span class="k">一天上限</span><span class="v">3 顆</span></div><div class="kv"><span class="k">餵食頻率</span><span class="v">2 次</span></div><div class="kv"><span class="k">備註</span><span class="v">仍要看總熱量</span></div></td></tr></tbody></table><p class="cmp-note">第一次吃，<strong>只給四分之一顆並觀察 24 小時</strong>。排便與皮膚是最直接的指標。</p></div>
 <h2>三、做法：四個步驟，一個關鍵</h2>
 <ol>
 <li><strong>蒸</strong>：主材料切塊蒸熟，不加水煮，避免營養流失。</li>

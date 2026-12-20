@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,7 +477,7 @@ main.container article{min-width:0;max-width:100%}
 <p>問題不在你運氣差，而在<strong>玩具其實有規格</strong>，就像鞋子有尺寸。你不會買三歲小孩的鞋給高中生穿，但我們卻常買同一款玩具給吉娃娃和黃金獵犬。</p>
 <p>這篇分成兩塊：狗按咬合力分級，貓按狩獵流程挑。中間夾一張貓狗挑選重點對照表，最後給你可直接照做的安全檢查與淘汰標準。</p>
 <h2>一、狗玩具：先量咬合力，再談可愛</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>狗玩具咬合力分級對照表<span>買錯級別，不是浪費錢就是有風險</span></caption><thead><tr><th>級別</th><th>對象</th><th>適合材質</th><th>要避開</th><th>淘汰訊號</th></tr></thead><tbody><tr><th>溫和型</th><td data-label="對象">小型犬、老年犬、換牙期</td><td data-label="適合材質">軟橡膠、薄帆布、短繩結</td><td data-label="要避開">硬尼龍骨</td><td data-label="淘汰訊號">布面起毛球、縫線鬆</td></tr><tr><th>中度型</th><td data-label="對象">中型犬、一般成犬</td><td data-label="適合材質">加厚 TPE、實心橡膠環、漏食球</td><td data-label="要避開">薄塑膠發聲玩具</td><td data-label="淘汰訊號">表面出現咬痕裂紋</td></tr><tr><th>重度型</th><td data-label="對象">大型犬、高精力犬</td><td data-label="適合材質">加厚耐咬橡膠、尼龍啃骨</td><td class="warn" data-label="要避開">薄帆布、普通棉繩</td><td data-label="淘汰訊號">邊角被啃出缺口</td></tr></tbody></table><p class="cmp-note">最常出事的組合是<strong>高破壞力犬＋繩結玩具</strong>。繩結被咬散後，棉線像義大利麵一樣被吞下，是腸道阻塞的常見原因。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>狗玩具咬合力分級對照表<span>買錯級別，不是浪費錢就是有風險</span></caption><thead><tr><th>級別</th><th>重點</th></tr></thead><tbody><tr><th>溫和型</th><td><div class="kv"><span class="k">對象</span><span class="v">小型犬、老年犬、換牙期</span></div><div class="kv"><span class="k">適合材質</span><span class="v">軟橡膠、薄帆布、短繩結</span></div><div class="kv"><span class="k">要避開</span><span class="v">硬尼龍骨</span></div><div class="kv"><span class="k">淘汰訊號</span><span class="v">布面起毛球、縫線鬆</span></div></td></tr><tr><th>中度型</th><td><div class="kv"><span class="k">對象</span><span class="v">中型犬、一般成犬</span></div><div class="kv"><span class="k">適合材質</span><span class="v">加厚 TPE、實心橡膠環、漏食球</span></div><div class="kv"><span class="k">要避開</span><span class="v">薄塑膠發聲玩具</span></div><div class="kv"><span class="k">淘汰訊號</span><span class="v">表面出現咬痕裂紋</span></div></td></tr><tr><th>重度型</th><td><div class="kv"><span class="k">對象</span><span class="v">大型犬、高精力犬</span></div><div class="kv"><span class="k">適合材質</span><span class="v">加厚耐咬橡膠、尼龍啃骨</span></div><div class="kv"><span class="k">要避開</span><span class="v">薄帆布、普通棉繩</span></div><div class="kv"><span class="k">淘汰訊號</span><span class="v">邊角被啃出缺口</span></div></td></tr></tbody></table><p class="cmp-note">最常出事的組合是<strong>高破壞力犬＋繩結玩具</strong>。繩結被咬散後，棉線像義大利麵一樣被吞下，是腸道阻塞的常見原因。</p></div>
 <p>怎麼判斷你家狗屬於哪一級？看牠過去咬壞玩具的速度。溫和型大概能撐幾週，中度型幾天到兩週，重度型常常一次就報廢。用歷史紀錄分級，比看體重準。</p>
 <p>還有一個常被忽略的變數：<strong>無聊程度</strong>。同一隻狗，在你出門十小時的日子，破壞力會升級。玩具的耐咬等級要抓最壞情況，不是最好情況。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/safe-pet-toy-selection-guide-2.webp" alt="帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走｜萌寵日常" title="帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走" loading="lazy"><figcaption>帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走</figcaption></figure>
@@ -473,7 +490,7 @@ main.container article{min-width:0;max-width:100%}
 <li><strong>貓薄荷、木天蓼玩偶</strong>：放鬆用。有些貓完全沒反應，這很正常，不是玩具壞了。</li>
 </ul>
 <p>有羽毛、小鈴鐺、亮片的玩具，建議有人陪玩。零件一鬆，立刻收走。貓對小東西的執念比你想得強。</p>
-<h2>三、中段比較：貓玩具與狗玩具，挑選邏輯根本不同</h2><div class="cmp-wrap"><table class="cmp-table"><caption>貓狗玩具挑選重點對照<span>同一個貨架，兩種完全不同的邏輯</span></caption><thead><tr><th>項目</th><th>貓玩具</th><th>狗玩具</th><th>實務提醒</th></tr></thead><tbody><tr><th>核心目的</th><td data-label="貓玩具">完成狩獵流程</td><td data-label="狗玩具">啃咬紓壓、消耗精力</td><td data-label="實務提醒">別用狗邏輯買貓玩具</td></tr><tr><th>尺寸基準</th><td data-label="貓玩具">大於頭部，避免吞入</td><td data-label="狗玩具">大於口腔，無法整口含入</td><td data-label="實務提醒">寧大勿小</td></tr><tr><th>材質重點</th><td data-label="貓玩具">輕、可飄動、無尖角</td><td data-label="狗玩具">耐咬、材質安全、不產生尖片</td><td data-label="實務提醒">貓重動態，狗重強度</td></tr><tr><th>互動方式</th><td data-label="貓玩具">人貓互動為主</td><td data-label="狗玩具">獨處啃咬＋人狗拉扯</td><td data-label="實務提醒">貓需要你，狗需要耐操</td></tr><tr><th>更換頻率</th><td data-label="貓玩具">高，靠輪換維持新鮮</td><td data-label="狗玩具">中，靠淘汰制把關</td><td data-label="實務提醒">兩種都要定期檢</td></tr><tr><th>最大風險</th><td data-label="貓玩具">線繩、羽毛誤食</td><td data-label="狗玩具">碎片吞入、牙齒磨損</td><td data-label="實務提醒">都與「吞下去」有關</td></tr></tbody></table><p class="cmp-note">買玩具前問自己一句：<strong>這東西被咬碎之後，碎片長什麼樣子？</strong>如果是尖片或長線，就不適合單獨留給牠。</p></div>
+<h2>三、中段比較：貓玩具與狗玩具，挑選邏輯根本不同</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>貓狗玩具挑選重點對照<span>同一個貨架，兩種完全不同的邏輯</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>核心目的</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">完成狩獵流程</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">啃咬紓壓、消耗精力</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">別用狗邏輯買貓玩具</span></div></td></tr><tr><th>尺寸基準</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">大於頭部，避免吞入</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">大於口腔，無法整口含入</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">寧大勿小</span></div></td></tr><tr><th>材質重點</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">輕、可飄動、無尖角</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">耐咬、材質安全、不產生尖片</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">貓重動態，狗重強度</span></div></td></tr><tr><th>互動方式</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">人貓互動為主</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">獨處啃咬＋人狗拉扯</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">貓需要你，狗需要耐操</span></div></td></tr><tr><th>更換頻率</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">高，靠輪換維持新鮮</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">中，靠淘汰制把關</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">兩種都要定期檢</span></div></td></tr><tr><th>最大風險</th><td><div class="kv"><span class="k">貓玩具</span><span class="v">線繩、羽毛誤食</span></div><div class="kv"><span class="k">狗玩具</span><span class="v">碎片吞入、牙齒磨損</span></div><div class="kv"><span class="k">實務提醒</span><span class="v">都與「吞下去」有關</span></div></td></tr></tbody></table><p class="cmp-note">買玩具前問自己一句：<strong>這東西被咬碎之後，碎片長什麼樣子？</strong>如果是尖片或長線，就不適合單獨留給牠。</p></div>
 <h2>四、買之前的四項安全檢查</h2>
 <ol>
 <li><strong>尺寸</strong>：能不能一口整個含進去？能，就太小。</li>

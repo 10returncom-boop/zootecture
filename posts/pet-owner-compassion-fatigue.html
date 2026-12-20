@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,8 +476,8 @@ main.container article{min-width:0;max-width:100%}
 <p>一週後你發現，自己開始易怒、麻木、什麼都不想管。</p>
 <p>這不是不愛牠，是<strong>同理心過載</strong>。</p>
 <h2>一、五個常見徵兆</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>飼主同理心過載的徵兆<span>出現三項以上要留意</span></caption><thead><tr><th>徵兆</th><th>表現</th><th>常被誤解為</th><th>調整方向</th></tr></thead><tbody><tr><th>情緒麻木</th><td data-label="表現">什麼都無感</td><td data-label="常被誤解為">不愛牠了</td><td data-label="調整方向">休息、支持</td></tr><tr><th>易怒</th><td data-label="表現">對家人小事發火</td><td data-label="常被誤解為">脾氣變差</td><td data-label="調整方向">睡眠優先</td></tr><tr><th>失眠</th><td data-label="表現">躺下就想著病情</td><td data-label="常被誤解為">想太多</td><td data-label="調整方向">分工、界線</td></tr><tr><th>罪惡感</th><td data-label="表現">覺得自己做得不夠</td><td data-label="常被誤解為">責任感</td><td data-label="調整方向">設定合理標準</td></tr><tr><th>身體化</th><td data-label="表現">頭痛、胃痛</td><td data-label="常被誤解為">體力差</td><td data-label="調整方向">就醫、休息</td></tr></tbody></table><p class="cmp-note">這些是<strong>長期照顧的正常反應</strong>，不代表你脆弱。</p></div>
-<h2>二、可執行的自我照顧安排</h2><div class="cmp-wrap"><table class="cmp-table"><caption>照顧者的實際安排<span>把照顧變成可持續的流程</span></caption><thead><tr><th>做法</th><th>具體內容</th><th>效果</th><th>難度</th></tr></thead><tbody><tr><th>輪班</th><td data-label="具體內容">與家人分配時段</td><td class="good" data-label="效果">睡眠回升</td><td data-label="難度">低</td></tr><tr><th>每日離場</th><td data-label="具體內容">30 分鐘離開照顧現場</td><td data-label="效果">情緒重置</td><td data-label="難度">低</td></tr><tr><th>記錄代替反覆查看</th><td data-label="具體內容">寫下照護項目與症狀，減少反覆確認</td><td data-label="效果">降低焦慮</td><td data-label="難度">低</td></tr><tr><th>外部支援</th><td data-label="具體內容">到府照護、朋友協助</td><td data-label="效果">喘口氣</td><td data-label="難度">中</td></tr><tr><th>專業諮詢</th><td data-label="具體內容">心理支持或支持團體</td><td data-label="效果">長期有效</td><td data-label="難度">中</td></tr><tr><th>降低標準</th><td data-label="具體內容">接受「夠好」不是「完美」</td><td data-label="效果">減少罪惡感</td><td data-label="難度">低</td></tr></tbody></table><p class="cmp-note">最有效的第一步是<strong>睡眠</strong>。睡不夠，情緒與判斷都會失真。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>飼主同理心過載的徵兆<span>出現三項以上要留意</span></caption><thead><tr><th>徵兆</th><th>重點</th></tr></thead><tbody><tr><th>情緒麻木</th><td><div class="kv"><span class="k">表現</span><span class="v">什麼都無感</span></div><div class="kv"><span class="k">常被誤解為</span><span class="v">不愛牠了</span></div><div class="kv"><span class="k">調整方向</span><span class="v">休息、支持</span></div></td></tr><tr><th>易怒</th><td><div class="kv"><span class="k">表現</span><span class="v">對家人小事發火</span></div><div class="kv"><span class="k">常被誤解為</span><span class="v">脾氣變差</span></div><div class="kv"><span class="k">調整方向</span><span class="v">睡眠優先</span></div></td></tr><tr><th>失眠</th><td><div class="kv"><span class="k">表現</span><span class="v">躺下就想著病情</span></div><div class="kv"><span class="k">常被誤解為</span><span class="v">想太多</span></div><div class="kv"><span class="k">調整方向</span><span class="v">分工、界線</span></div></td></tr><tr><th>罪惡感</th><td><div class="kv"><span class="k">表現</span><span class="v">覺得自己做得不夠</span></div><div class="kv"><span class="k">常被誤解為</span><span class="v">責任感</span></div><div class="kv"><span class="k">調整方向</span><span class="v">設定合理標準</span></div></td></tr><tr><th>身體化</th><td><div class="kv"><span class="k">表現</span><span class="v">頭痛、胃痛</span></div><div class="kv"><span class="k">常被誤解為</span><span class="v">體力差</span></div><div class="kv"><span class="k">調整方向</span><span class="v">就醫、休息</span></div></td></tr></tbody></table><p class="cmp-note">這些是<strong>長期照顧的正常反應</strong>，不代表你脆弱。</p></div>
+<h2>二、可執行的自我照顧安排</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>照顧者的實際安排<span>把照顧變成可持續的流程</span></caption><thead><tr><th>做法</th><th>重點</th></tr></thead><tbody><tr><th>輪班</th><td><div class="kv"><span class="k">具體內容</span><span class="v">與家人分配時段</span></div><div class="kv"><span class="k">效果</span><span class="v">睡眠回升</span></div><div class="kv"><span class="k">難度</span><span class="v">低</span></div></td></tr><tr><th>每日離場</th><td><div class="kv"><span class="k">具體內容</span><span class="v">30 分鐘離開照顧現場</span></div><div class="kv"><span class="k">效果</span><span class="v">情緒重置</span></div><div class="kv"><span class="k">難度</span><span class="v">低</span></div></td></tr><tr><th>記錄代替反覆查看</th><td><div class="kv"><span class="k">具體內容</span><span class="v">寫下照護項目與症狀，減少反覆確認</span></div><div class="kv"><span class="k">效果</span><span class="v">降低焦慮</span></div><div class="kv"><span class="k">難度</span><span class="v">低</span></div></td></tr><tr><th>外部支援</th><td><div class="kv"><span class="k">具體內容</span><span class="v">到府照護、朋友協助</span></div><div class="kv"><span class="k">效果</span><span class="v">喘口氣</span></div><div class="kv"><span class="k">難度</span><span class="v">中</span></div></td></tr><tr><th>專業諮詢</th><td><div class="kv"><span class="k">具體內容</span><span class="v">心理支持或支持團體</span></div><div class="kv"><span class="k">效果</span><span class="v">長期有效</span></div><div class="kv"><span class="k">難度</span><span class="v">中</span></div></td></tr><tr><th>降低標準</th><td><div class="kv"><span class="k">具體內容</span><span class="v">接受「夠好」不是「完美」</span></div><div class="kv"><span class="k">效果</span><span class="v">減少罪惡感</span></div><div class="kv"><span class="k">難度</span><span class="v">低</span></div></td></tr></tbody></table><p class="cmp-note">最有效的第一步是<strong>睡眠</strong>。睡不夠，情緒與判斷都會失真。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-owner-compassion-fatigue-2.webp" alt="你不是在「陪伴」牠受苦，你是「陪著」牠一起受苦 【毛毛邏輯 Pet Logic】｜萌寵日常" title="你不是在「陪伴」牠受苦，你是「陪著」牠一起受苦 【毛毛邏輯 Pet Logic】" loading="lazy"><figcaption>你不是在「陪伴」牠受苦，你是「陪著」牠一起受苦 【毛毛邏輯 Pet Logic】</figcaption></figure>
 <h2>三、罪惡感從哪裡來</h2>
 <p>三個來源：</p>

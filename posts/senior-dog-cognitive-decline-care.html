@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -461,7 +478,7 @@ main.container article{min-width:0;max-width:100%}
 <p>這句話很常見，也很危險。因為有一部分的「老了這樣」，其實是大腦在退化——<strong>犬認知功能障礙</strong>，俗稱狗狗失智。它跟單純的年紀大不一樣，而且越早發現、越早調整環境，牠的舒適度差非常多。</p>
 <p>先說清楚：這不是牠在鬧脾氣，也不是你照顧不好。是大腦的處理能力在下降，牠自己控制不住。</p>
 <h2>正常老化 vs 認知退化：差在哪</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>正常老化與認知退化對照表<span>出現右欄兩項以上，建議安排完整檢查</span></caption><thead><tr><th>觀察維度</th><th>正常老化</th><th>需要留意的退化</th></tr></thead><tbody><tr><th>認得家人嗎</th><td data-label="正常老化">認得，會主動靠近討摸</td><td class="warn" data-label="需要留意的退化">反應奇怪、像不認識</td></tr><tr><th>認得路嗎</th><td data-label="正常老化">熟悉家中動線，不會卡住</td><td class="warn" data-label="需要留意的退化">卡在牆角、家具縫，轉不出來</td></tr><tr><th>作息</th><td data-label="正常老化">睡得比較多，日夜大致正常</td><td class="warn" data-label="需要留意的退化">白天昏睡、晚上亢奮，日夜顛倒</td></tr><tr><th>如廁</th><td data-label="正常老化">偶爾來不及，但仍會走到定點</td><td class="warn" data-label="需要留意的退化">忘記位置，隨地就上</td></tr><tr><th>夜間行為</th><td data-label="正常老化">睡得安穩</td><td class="warn" data-label="需要留意的退化">繞圈、踱步、哀嚎、停不下來</td></tr><tr><th>互動意願</th><td data-label="正常老化">還是會找你、會期待散步</td><td class="warn" data-label="需要留意的退化">對呼喚反應變少、退縮</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「變慢」是正常，「變亂」要留意</strong>。速度下降是老化，方向感與辨識能力下降才是關鍵訊號。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>正常老化與認知退化對照表<span>出現右欄兩項以上，建議安排完整檢查</span></caption><thead><tr><th>觀察維度</th><th>重點</th></tr></thead><tbody><tr><th>認得家人嗎</th><td><div class="kv"><span class="k">正常老化</span><span class="v">認得，會主動靠近討摸</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">反應奇怪、像不認識</span></div></td></tr><tr><th>認得路嗎</th><td><div class="kv"><span class="k">正常老化</span><span class="v">熟悉家中動線，不會卡住</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">卡在牆角、家具縫，轉不出來</span></div></td></tr><tr><th>作息</th><td><div class="kv"><span class="k">正常老化</span><span class="v">睡得比較多，日夜大致正常</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">白天昏睡、晚上亢奮，日夜顛倒</span></div></td></tr><tr><th>如廁</th><td><div class="kv"><span class="k">正常老化</span><span class="v">偶爾來不及，但仍會走到定點</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">忘記位置，隨地就上</span></div></td></tr><tr><th>夜間行為</th><td><div class="kv"><span class="k">正常老化</span><span class="v">睡得安穩</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">繞圈、踱步、哀嚎、停不下來</span></div></td></tr><tr><th>互動意願</th><td><div class="kv"><span class="k">正常老化</span><span class="v">還是會找你、會期待散步</span></div><div class="kv"><span class="k">需要留意的退化</span><span class="v">對呼喚反應變少、退縮</span></div></td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「變慢」是正常，「變亂」要留意</strong>。速度下降是老化，方向感與辨識能力下降才是關鍵訊號。</p></div>
 <h2>四個居家調整，讓牠過得舒服一點</h2>
 <h3>一、環境固定：不要隨便改擺設</h3>
 <p>老狗靠記憶認路。家具位置、狗墊、水碗、飼料盆，盡量不要移動。不要在這時候重新裝潢、換地毯、換家具。</p>
@@ -476,7 +493,7 @@ main.container article{min-width:0;max-width:100%}
 <p>固定時間吃飯、固定時間出門上廁所、固定時間睡覺。對認知退化的狗來說，<strong>可預測的流程就是安全感</strong>。</p>
 <p>還有一個實用做法：在半夜增加一次短暫的如廁機會。很多「半夜亂叫」其實是憋尿不舒服，帶出去一下就解決了。</p>
 <h2>居家調整總表</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>失智老狗的居家調整清單<span>依「立即見效」排序，從上面開始做</span></caption><thead><tr><th>項目</th><th>具體做法</th><th>為什麼有效</th><th>成本</th></tr></thead><tbody><tr><th>夜燈</th><td data-label="具體做法">走道與休息區放低亮度暖光</td><td data-label="為什麼有效">降低夜間恐慌與碰撞</td><td class="good" data-label="成本">低</td></tr><tr><th>止滑</th><td data-label="具體做法">主要動線鋪止滑墊或地毯</td><td data-label="為什麼有效">老狗腿力差，滑倒會怕走路</td><td class="good" data-label="成本">低</td></tr><tr><th>床位降低</th><td data-label="具體做法">換低邊狗床，不用跳上跳下</td><td data-label="為什麼有效">減少關節負擔與失敗經驗</td><td data-label="成本">中</td></tr><tr><th>定點如廁</th><td data-label="具體做法">固定路線、固定時間、加中途一次</td><td data-label="為什麼有效">用習慣取代記憶</td><td class="good" data-label="成本">零</td></tr><tr><th>視線引導</th><td data-label="具體做法">常用路線保持淨空、不放雜物</td><td data-label="為什麼有效">減少卡住與繞不出去</td><td class="good" data-label="成本">零</td></tr><tr><th>音環境</th><td data-label="具體做法">降低突發噪音、避免大聲呼喚</td><td data-label="為什麼有效">減少驚嚇反應</td><td class="good" data-label="成本">零</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>先做「零成本」那幾項</strong>。很多家庭光是夜燈＋淨空動線，半夜的狀況就改善一半。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>失智老狗的居家調整清單<span>依「立即見效」排序，從上面開始做</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>夜燈</th><td><div class="kv"><span class="k">具體做法</span><span class="v">走道與休息區放低亮度暖光</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">降低夜間恐慌與碰撞</span></div><div class="kv"><span class="k">成本</span><span class="v">低</span></div></td></tr><tr><th>止滑</th><td><div class="kv"><span class="k">具體做法</span><span class="v">主要動線鋪止滑墊或地毯</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">老狗腿力差，滑倒會怕走路</span></div><div class="kv"><span class="k">成本</span><span class="v">低</span></div></td></tr><tr><th>床位降低</th><td><div class="kv"><span class="k">具體做法</span><span class="v">換低邊狗床，不用跳上跳下</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">減少關節負擔與失敗經驗</span></div><div class="kv"><span class="k">成本</span><span class="v">中</span></div></td></tr><tr><th>定點如廁</th><td><div class="kv"><span class="k">具體做法</span><span class="v">固定路線、固定時間、加中途一次</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">用習慣取代記憶</span></div><div class="kv"><span class="k">成本</span><span class="v">零</span></div></td></tr><tr><th>視線引導</th><td><div class="kv"><span class="k">具體做法</span><span class="v">常用路線保持淨空、不放雜物</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">減少卡住與繞不出去</span></div><div class="kv"><span class="k">成本</span><span class="v">零</span></div></td></tr><tr><th>音環境</th><td><div class="kv"><span class="k">具體做法</span><span class="v">降低突發噪音、避免大聲呼喚</span></div><div class="kv"><span class="k">為什麼有效</span><span class="v">減少驚嚇反應</span></div><div class="kv"><span class="k">成本</span><span class="v">零</span></div></td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>先做「零成本」那幾項</strong>。很多家庭光是夜燈＋淨空動線，半夜的狀況就改善一半。</p></div>
 <h2>一定要先做的事：安排檢查</h2>
 <p>出現上面那些異常，第一件事不是買保健食品，是<strong>帶去給獸醫做完整評估</strong>。</p>
 <p>因為有些狀況看起來像退化，其實是別的原因：腎臟負擔、身體疼痛、聽力視力大幅下降、內分泌問題。這些都會造成「像失智」的表現，但處理方式完全不同。</p>

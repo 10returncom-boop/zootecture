@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,13 +477,13 @@ main.container article{min-width:0;max-width:100%}
 <p>這種強烈的反差，是這個品種最常被誤解、也最容易被喜歡的地方。</p>
 <p>不過，喜歡之前要先看清楚：牠的照護成本不低，尤其在台灣。</p>
 <h2>一、外型與分級：不是一種尺寸</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>惡霸犬體型分級與照顧差異<span>同一品種，等級差很多</span></caption><thead><tr><th>級別</th><th>體型印象</th><th>活動需求</th><th>照護重點</th></tr></thead><tbody><tr><th>Pocket</th><td data-label="體型印象">較矮小、結實</td><td data-label="活動需求">中低</td><td data-label="照護重點">關節與體重控制</td></tr><tr><th>Standard</th><td data-label="體型印象">中等、比例均衡</td><td data-label="活動需求">中</td><td data-label="照護重點">日常運動與訓練</td></tr><tr><th>Classic</th><td data-label="體型印象">較高、骨架大</td><td data-label="活動需求">中高</td><td data-label="照護重點">空間與牽繩控制</td></tr><tr><th>XL</th><td data-label="體型印象">更大更重</td><td data-label="活動需求">中</td><td class="warn" data-label="照護重點">力量大，需專業訓練</td></tr></tbody></table><p class="cmp-note">台灣常見標示不一致。<strong>看實際體重、骨架與父母，比看級別名稱可靠</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>惡霸犬體型分級與照顧差異<span>同一品種，等級差很多</span></caption><thead><tr><th>級別</th><th>重點</th></tr></thead><tbody><tr><th>Pocket</th><td><div class="kv"><span class="k">體型印象</span><span class="v">較矮小、結實</span></div><div class="kv"><span class="k">活動需求</span><span class="v">中低</span></div><div class="kv"><span class="k">照護重點</span><span class="v">關節與體重控制</span></div></td></tr><tr><th>Standard</th><td><div class="kv"><span class="k">體型印象</span><span class="v">中等、比例均衡</span></div><div class="kv"><span class="k">活動需求</span><span class="v">中</span></div><div class="kv"><span class="k">照護重點</span><span class="v">日常運動與訓練</span></div></td></tr><tr><th>Classic</th><td><div class="kv"><span class="k">體型印象</span><span class="v">較高、骨架大</span></div><div class="kv"><span class="k">活動需求</span><span class="v">中高</span></div><div class="kv"><span class="k">照護重點</span><span class="v">空間與牽繩控制</span></div></td></tr><tr><th>XL</th><td><div class="kv"><span class="k">體型印象</span><span class="v">更大更重</span></div><div class="kv"><span class="k">活動需求</span><span class="v">中</span></div><div class="kv"><span class="k">照護重點</span><span class="v">力量大，需專業訓練</span></div></td></tr></tbody></table><p class="cmp-note">台灣常見標示不一致。<strong>看實際體重、骨架與父母，比看級別名稱可靠</strong>。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/american-bully-breed-guide-2.webp" alt="美國惡霸犬：臉上皺褶多，清潔不到位容易藏汙納垢｜狗狗日記" title="美國惡霸犬：臉上皺褶多，清潔不到位容易藏汙納垢" loading="lazy"><figcaption>美國惡霸犬：臉上皺褶多，清潔不到位容易藏汙納垢</figcaption></figure>
 <h2>二、性格：外表兇，內裡軟</h2>
 <p>這個品種多數個性穩定、對人友善、對小孩有耐心，忠誠度高，喜歡貼著主人。</p>
 <p>但「友善」不等於「不需要訓練」。牠們力量大、興奮時容易衝撞，如果沒有從幼犬期建立基本服從與牽繩禮儀，成年後會很難控制。</p>
 <p>另外，牠們對同伴動物的接受度差異大，早期社會化很重要。</p>
-<h2>三、中段：照護重點表</h2><div class="cmp-wrap"><table class="cmp-table"><caption>惡霸犬日常照護清單<span>皺褶與皮膚是關鍵</span></caption><thead><tr><th>項目</th><th>頻率</th><th>做法</th><th>沒做的風險</th></tr></thead><tbody><tr><th>臉部皺褶</th><td data-label="頻率">每天</td><td data-label="做法">乾棉片輕擦、保持乾燥</td><td class="warn" data-label="沒做的風險">潮濕悶住、異味</td></tr><tr><th>皮膚檢查</th><td data-label="頻率">每週</td><td data-label="做法">翻開腋下、腹部查看</td><td data-label="沒做的風險">泛紅、搔癢</td></tr><tr><th>耳朵</th><td data-label="頻率">每週</td><td data-label="做法">檢查耳垢與氣味</td><td data-label="沒做的風險">堆積、異味</td></tr><tr><th>指甲</th><td data-label="頻率">3–4 週</td><td data-label="做法">剪前端、避免過長</td><td data-label="沒做的風險">影響步態</td></tr><tr><th>體重</th><td data-label="頻率">每月</td><td data-label="做法">固定時間量測</td><td data-label="沒做的風險">關節負擔</td></tr></tbody></table><p class="cmp-note">台灣潮濕，<strong>皺褶最怕「濕了沒擦乾」</strong>。擦完一定要保持乾燥，不要只擦表面。
+<h2>三、中段：照護重點表</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>惡霸犬日常照護清單<span>皺褶與皮膚是關鍵</span></caption><thead><tr><th>項目</th><th>重點</th></tr></thead><tbody><tr><th>臉部皺褶</th><td><div class="kv"><span class="k">頻率</span><span class="v">每天</span></div><div class="kv"><span class="k">做法</span><span class="v">乾棉片輕擦、保持乾燥</span></div><div class="kv"><span class="k">沒做的風險</span><span class="v">潮濕悶住、異味</span></div></td></tr><tr><th>皮膚檢查</th><td><div class="kv"><span class="k">頻率</span><span class="v">每週</span></div><div class="kv"><span class="k">做法</span><span class="v">翻開腋下、腹部查看</span></div><div class="kv"><span class="k">沒做的風險</span><span class="v">泛紅、搔癢</span></div></td></tr><tr><th>耳朵</th><td><div class="kv"><span class="k">頻率</span><span class="v">每週</span></div><div class="kv"><span class="k">做法</span><span class="v">檢查耳垢與氣味</span></div><div class="kv"><span class="k">沒做的風險</span><span class="v">堆積、異味</span></div></td></tr><tr><th>指甲</th><td><div class="kv"><span class="k">頻率</span><span class="v">3–4 週</span></div><div class="kv"><span class="k">做法</span><span class="v">剪前端、避免過長</span></div><div class="kv"><span class="k">沒做的風險</span><span class="v">影響步態</span></div></td></tr><tr><th>體重</th><td><div class="kv"><span class="k">頻率</span><span class="v">每月</span></div><div class="kv"><span class="k">做法</span><span class="v">固定時間量測</span></div><div class="kv"><span class="k">沒做的風險</span><span class="v">關節負擔</span></div></td></tr></tbody></table><p class="cmp-note">台灣潮濕，<strong>皺褶最怕「濕了沒擦乾」</strong>。擦完一定要保持乾燥，不要只擦表面。
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/american-bully-breed-guide-3.webp" alt="美國惡霸犬：體型粗壯卻是「短腿萌系」，走起來搖搖晃晃｜狗狗日記" title="美國惡霸犬：體型粗壯卻是「短腿萌系」，走起來搖搖晃晃" loading="lazy"><figcaption>美國惡霸犬：體型粗壯卻是「短腿萌系」，走起來搖搖晃晃</figcaption></figure>
 </p></div>
 <h2>四、台灣氣候的三個難題</h2>

@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -460,12 +477,12 @@ main.container article{min-width:0;max-width:100%}
 <p>答案是：<strong>多數時候正常，但有一種狀況要快點就醫</strong>。</p>
 <p>差別不在「有沒有靠牆」，而在<strong>身體是軟的還是硬的</strong>。這篇用四個線索教你分。</p>
 <h2>一、先看四個線索，不要只看姿勢</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>放鬆靠牆與異常頂牆的辨別表<span>姿勢相似，身體語言完全相反</span></caption><thead><tr><th>線索</th><th>放鬆（正常）</th><th>異常（要留意）</th><th>怎麼看</th></tr></thead><tbody><tr><th>身體張力</th><td data-label="放鬆（正常）">柔軟、四肢舒展</td><td class="warn" data-label="異常（要留意）">緊繃、蜷縮</td><td data-label="怎麼看">輕碰是否會放軟</td></tr><tr><th>頭部位置</th><td data-label="放鬆（正常）">側貼、臉頰靠著</td><td class="warn" data-label="異常（要留意）">額頭持續頂住、不移動</td><td data-label="怎麼看">觀察是否固定在牆上</td></tr><tr><th>眼睛與耳朵</th><td data-label="放鬆（正常）">半閉、耳朵放鬆</td><td class="warn" data-label="異常（要留意）">眼神呆滯、耳朵不對稱</td><td data-label="怎麼看">叫名字有無反應</td></tr><tr><th>日常表現</th><td data-label="放鬆（正常）">吃、玩、排泄正常</td><td class="warn" data-label="異常（要留意）">食慾下降、走路不穩</td><td data-label="怎麼看">看兩三天的紀錄</td></tr></tbody></table><p class="cmp-note">關鍵是<strong>「會不會換姿勢」</strong>。放鬆的貓會翻身、換邊；一直頂著不動，才是異常。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>放鬆靠牆與異常頂牆的辨別表<span>姿勢相似，身體語言完全相反</span></caption><thead><tr><th>線索</th><th>重點</th></tr></thead><tbody><tr><th>身體張力</th><td><div class="kv"><span class="k">放鬆（正常）</span><span class="v">柔軟、四肢舒展</span></div><div class="kv"><span class="k">異常（要留意）</span><span class="v">緊繃、蜷縮</span></div><div class="kv"><span class="k">怎麼看</span><span class="v">輕碰是否會放軟</span></div></td></tr><tr><th>頭部位置</th><td><div class="kv"><span class="k">放鬆（正常）</span><span class="v">側貼、臉頰靠著</span></div><div class="kv"><span class="k">異常（要留意）</span><span class="v">額頭持續頂住、不移動</span></div><div class="kv"><span class="k">怎麼看</span><span class="v">觀察是否固定在牆上</span></div></td></tr><tr><th>眼睛與耳朵</th><td><div class="kv"><span class="k">放鬆（正常）</span><span class="v">半閉、耳朵放鬆</span></div><div class="kv"><span class="k">異常（要留意）</span><span class="v">眼神呆滯、耳朵不對稱</span></div><div class="kv"><span class="k">怎麼看</span><span class="v">叫名字有無反應</span></div></td></tr><tr><th>日常表現</th><td><div class="kv"><span class="k">放鬆（正常）</span><span class="v">吃、玩、排泄正常</span></div><div class="kv"><span class="k">異常（要留意）</span><span class="v">食慾下降、走路不穩</span></div><div class="kv"><span class="k">怎麼看</span><span class="v">看兩三天的紀錄</span></div></td></tr></tbody></table><p class="cmp-note">關鍵是<strong>「會不會換姿勢」</strong>。放鬆的貓會翻身、換邊；一直頂著不動，才是異常。</p></div>
 <h2>二、為什麼牆讓牠放鬆</h2>
 <p>貓的安全感來自「不需要警戒的方向」。靠牆休息時，背部有支撐，牠只需要注意前方一個方向，警戒成本瞬間下降。</p>
 <p>同樣的邏輯也解釋了為什麼貓愛紙箱、愛角落、愛沙發靠背。牠在找的從來不是柔軟，而是<strong>背後沒有人會來</strong>。</p>
 <p>所以貼牆躺其實是好事。代表牠在你家找到了一個「可以放鬆的位置」。</p>
-<h2>三、會出現貼牆行為的五種情境</h2><div class="cmp-wrap"><table class="cmp-table"><caption>五種貼牆情境與對應解讀<span>同一個動作，五種背景</span></caption><thead><tr><th>情境</th><th>常見時機</th><th>解讀</th><th>你要做的事</th></tr></thead><tbody><tr><th>磁磚降溫</th><td data-label="常見時機">夏天、午後</td><td data-label="解讀">散熱</td><td data-label="你要做的事">提供陰涼處與飲水</td></tr><tr><th>找支撐</th><td data-label="常見時機">想睡、深層休息</td><td data-label="解讀">安全感</td><td data-label="你要做的事">不要打擾</td></tr><tr><th>閃避衝突</th><td data-label="常見時機">多寵家庭</td><td data-label="解讀">降低暴露面</td><td data-label="你要做的事">檢查資源是否足夠</td></tr><tr><th>疼痛或不適</th><td data-label="常見時機">突然出現、持續</td><td class="warn" data-label="解讀">可能是身體訊號</td><td data-label="你要做的事">觀察＋就醫評估</td></tr><tr><th>環境壓力</th><td data-label="常見時機">搬家、新成員</td><td data-label="解讀">退縮行為</td><td data-label="你要做的事">給躲藏空間與固定作息</td></tr></tbody></table><p class="cmp-note">如果貼牆是「突然開始」且伴隨食慾下降，優先當身體問題處理，不要先當行為問題。</p></div>
+<h2>三、會出現貼牆行為的五種情境</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>五種貼牆情境與對應解讀<span>同一個動作，五種背景</span></caption><thead><tr><th>情境</th><th>重點</th></tr></thead><tbody><tr><th>磁磚降溫</th><td><div class="kv"><span class="k">常見時機</span><span class="v">夏天、午後</span></div><div class="kv"><span class="k">解讀</span><span class="v">散熱</span></div><div class="kv"><span class="k">你要做的事</span><span class="v">提供陰涼處與飲水</span></div></td></tr><tr><th>找支撐</th><td><div class="kv"><span class="k">常見時機</span><span class="v">想睡、深層休息</span></div><div class="kv"><span class="k">解讀</span><span class="v">安全感</span></div><div class="kv"><span class="k">你要做的事</span><span class="v">不要打擾</span></div></td></tr><tr><th>閃避衝突</th><td><div class="kv"><span class="k">常見時機</span><span class="v">多寵家庭</span></div><div class="kv"><span class="k">解讀</span><span class="v">降低暴露面</span></div><div class="kv"><span class="k">你要做的事</span><span class="v">檢查資源是否足夠</span></div></td></tr><tr><th>疼痛或不適</th><td><div class="kv"><span class="k">常見時機</span><span class="v">突然出現、持續</span></div><div class="kv"><span class="k">解讀</span><span class="v">可能是身體訊號</span></div><div class="kv"><span class="k">你要做的事</span><span class="v">觀察＋就醫評估</span></div></td></tr><tr><th>環境壓力</th><td><div class="kv"><span class="k">常見時機</span><span class="v">搬家、新成員</span></div><div class="kv"><span class="k">解讀</span><span class="v">退縮行為</span></div><div class="kv"><span class="k">你要做的事</span><span class="v">給躲藏空間與固定作息</span></div></td></tr></tbody></table><p class="cmp-note">如果貼牆是「突然開始」且伴隨食慾下降，優先當身體問題處理，不要先當行為問題。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-wall-leaning-behavior-2.webp" alt="牆壁能給予貓咪背部支撐，大幅降低警戒感，不用時時刻刻提防後方突發威脅｜貓咪物語" title="牆壁能給予貓咪背部支撐，大幅降低警戒感，不用時時刻刻提防後方突發威脅" loading="lazy"><figcaption>牆壁能給予貓咪背部支撐，大幅降低警戒感，不用時時刻刻提防後方突發威脅</figcaption></figure>
 <h2>四、什麼情況要立刻就醫</h2>
 <p>以下任一項出現，建議不要等：</p>

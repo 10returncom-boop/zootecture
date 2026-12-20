@@ -262,6 +262,13 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody tr:last-child th,.cmp-table tbody tr:last-child td{border-bottom:none}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
+.cmp2{min-width:0;table-layout:fixed}
+.cmp2 thead th:first-child,.cmp2 tbody th{width:26%}
+.cmp2 tbody th{white-space:normal;font-size:.95rem;line-height:1.5}
+.cmp2 tbody td{padding:11px 16px}
+.cmp2 .kv{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+.cmp2 .kv .k{flex:0 0 5.2em;white-space:nowrap;color:#928b7d;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.cmp2 .kv .v{flex:1 1 auto;min-width:0;color:#333}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
 .post-content .article-image{margin:38px auto;max-width:760px}
 .post-content .article-image img{width:100%;height:auto}
@@ -281,6 +288,16 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
 .cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
 .cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+.cmp-table.cmp2{display:table;width:100%;min-width:0}
+.cmp-table.cmp2 thead{display:table-header-group}
+.cmp-table.cmp2 tbody{display:table-row-group}
+.cmp-table.cmp2 tbody tr{display:table-row;background:transparent;border:none;border-radius:0;box-shadow:none;margin:0}
+.cmp-table.cmp2 tbody th,.cmp-table.cmp2 tbody td{display:table-cell;white-space:normal;border-bottom:1px solid #f0ebdf;padding:10px 12px}
+.cmp-table.cmp2 tbody td{background:transparent}
+.cmp-table.cmp2 tbody td::before{content:none}
+.cmp-table.cmp2 tbody th{width:28%;font-size:.9rem}
+.cmp-table.cmp2 caption{display:table-caption;width:auto;padding:14px 12px 8px}
+.cmp2 .kv .k{flex:0 0 3.6em}
 }
 </style>
 </head>
@@ -459,8 +476,8 @@ main.container article{min-width:0;max-width:100%}
 <p>多數人試過：買抓板、噴驅避劑、罵、抓現行。效果都不持久。</p>
 <p>真正有效的，往往不是更用力，是<strong>慢下來</strong>。</p>
 <h2>一、抓家具的四個真正原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓抓家具的四個原因<span>對應的解法完全不同</span></caption><thead><tr><th>原因</th><th>表現</th><th>解法</th><th>常見誤解</th></tr></thead><tbody><tr><th>磨爪需求</th><td data-label="表現">固定抓同一處</td><td data-label="解法">提供合適材質與高度</td><td data-label="常見誤解">以為是調皮</td></tr><tr><th>伸展標記</th><td data-label="表現">睡醒後抓、抓完走</td><td data-label="解法">放在動線與睡醒處</td><td data-label="常見誤解">以為是示威</td></tr><tr><th>情緒調節</th><td data-label="表現">緊張時抓、頻率增加</td><td data-label="解法">降低壓力源</td><td data-label="常見誤解">以為是習慣</td></tr><tr><th>吸引注意</th><td data-label="表現">你打電話時抓</td><td data-label="解法">改變回應方式</td><td data-label="常見誤解">以為是報復</td></tr></tbody></table><p class="cmp-note">最常被誤判的是<strong>情緒調節</strong>。壓力大的貓，抓的頻率與力度都會增加。</p></div>
-<h2>二、抓板為什麼常常沒用</h2><div class="cmp-wrap"><table class="cmp-table"><caption>抓板的五個關鍵參數<span>錯一項就不買單</span></caption><thead><tr><th>參數</th><th>建議</th><th>錯了會怎樣</th><th>優先</th></tr></thead><tbody><tr><th>高度</th><td data-label="建議">站立可伸長（40 公分以上）</td><td data-label="錯了會怎樣">只能抓地面</td><td class="warn" data-label="優先">高</td></tr><tr><th>穩定度</th><td data-label="建議">不會晃</td><td data-label="錯了會怎樣">貓不敢用力</td><td class="warn" data-label="優先">高</td></tr><tr><th>材質</th><td data-label="建議">劍麻、瓦楞紙</td><td data-label="錯了會怎樣">抓感不對</td><td data-label="優先">高</td></tr><tr><th>位置</th><td data-label="建議">睡醒處、動線旁</td><td data-label="錯了會怎樣">不會經過</td><td class="warn" data-label="優先">高</td></tr><tr><th>數量</th><td data-label="建議">每個活動區一個</td><td data-label="錯了會怎樣">只能將就</td><td data-label="優先">中</td></tr></tbody></table><p class="cmp-note">最常犯的錯是<strong>放在角落</strong>。貓會在「睡醒的地方」與「領地邊界」抓，不是隱密角落。</p></div>
+<div class="cmp-wrap"><table class="cmp-table cmp2"><caption>貓抓家具的四個原因<span>對應的解法完全不同</span></caption><thead><tr><th>原因</th><th>重點</th></tr></thead><tbody><tr><th>磨爪需求</th><td><div class="kv"><span class="k">表現</span><span class="v">固定抓同一處</span></div><div class="kv"><span class="k">解法</span><span class="v">提供合適材質與高度</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">以為是調皮</span></div></td></tr><tr><th>伸展標記</th><td><div class="kv"><span class="k">表現</span><span class="v">睡醒後抓、抓完走</span></div><div class="kv"><span class="k">解法</span><span class="v">放在動線與睡醒處</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">以為是示威</span></div></td></tr><tr><th>情緒調節</th><td><div class="kv"><span class="k">表現</span><span class="v">緊張時抓、頻率增加</span></div><div class="kv"><span class="k">解法</span><span class="v">降低壓力源</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">以為是習慣</span></div></td></tr><tr><th>吸引注意</th><td><div class="kv"><span class="k">表現</span><span class="v">你打電話時抓</span></div><div class="kv"><span class="k">解法</span><span class="v">改變回應方式</span></div><div class="kv"><span class="k">常見誤解</span><span class="v">以為是報復</span></div></td></tr></tbody></table><p class="cmp-note">最常被誤判的是<strong>情緒調節</strong>。壓力大的貓，抓的頻率與力度都會增加。</p></div>
+<h2>二、抓板為什麼常常沒用</h2><div class="cmp-wrap"><table class="cmp-table cmp2"><caption>抓板的五個關鍵參數<span>錯一項就不買單</span></caption><thead><tr><th>參數</th><th>重點</th></tr></thead><tbody><tr><th>高度</th><td><div class="kv"><span class="k">建議</span><span class="v">站立可伸長（40 公分以上）</span></div><div class="kv"><span class="k">錯了會怎樣</span><span class="v">只能抓地面</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>穩定度</th><td><div class="kv"><span class="k">建議</span><span class="v">不會晃</span></div><div class="kv"><span class="k">錯了會怎樣</span><span class="v">貓不敢用力</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>材質</th><td><div class="kv"><span class="k">建議</span><span class="v">劍麻、瓦楞紙</span></div><div class="kv"><span class="k">錯了會怎樣</span><span class="v">抓感不對</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>位置</th><td><div class="kv"><span class="k">建議</span><span class="v">睡醒處、動線旁</span></div><div class="kv"><span class="k">錯了會怎樣</span><span class="v">不會經過</span></div><div class="kv"><span class="k">優先</span><span class="v">高</span></div></td></tr><tr><th>數量</th><td><div class="kv"><span class="k">建議</span><span class="v">每個活動區一個</span></div><div class="kv"><span class="k">錯了會怎樣</span><span class="v">只能將就</span></div><div class="kv"><span class="k">優先</span><span class="v">中</span></div></td></tr></tbody></table><p class="cmp-note">最常犯的錯是<strong>放在角落</strong>。貓會在「睡醒的地方」與「領地邊界」抓，不是隱密角落。</p></div>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-scratch-sofa-slow-approach-2.webp" alt="解決貓咪的「嗅覺景觀剝奪」，不需要帶牠出門遛，而是要讓牠在室內「重新工作」。｜貓咪物語" title="解決貓咪的「嗅覺景觀剝奪」，不需要帶牠出門遛，而是要讓牠在室內「重新工作」。" loading="lazy"><figcaption>解決貓咪的「嗅覺景觀剝奪」，不需要帶牠出門遛，而是要讓牠在室內「重新工作」。</figcaption></figure>
 <h2>三、「慢下來」是什麼意思</h2>
 <p>不是動作慢，是<strong>把改變的節奏放慢，讓貓有時間重新學習</strong>。</p>
