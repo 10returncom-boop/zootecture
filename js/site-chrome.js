@@ -137,6 +137,11 @@
       '<a href="' + ROOT + 'pet-space.html">寵物空間規劃</a>' +
       '<a href="' + ROOT + 'cat-story.html">貓咪物語</a>' +
       "</div></section>" +
+      '<section><h3>聯絡我們</h3><div class="zt-footer-links">' +
+      '<a href="tel:+886968222201">電話 0968-222201</a>' +
+      '<a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">LINE：331.today</a>' +
+      '<a href="' + ROOT + 'shop.html">線上商店／訂單洽詢</a>' +
+      "</div></section>" +
       "</div><div class=\"zt-copy\">© 2026 ZooTecture 入梯空間｜毛孩百科 · 寵物知識部落格</div></footer>"
     );
   }

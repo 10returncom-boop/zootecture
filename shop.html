@@ -83,9 +83,10 @@ a{text-decoration:none;}
 .qty button{width:26px;height:26px;border-radius:6px;border:1px solid #ddd;background:#fff;cursor:pointer;font-size:1rem;line-height:1;}
 .qty span{min-width:24px;text-align:center;font-weight:600;}
 .del-btn{background:none;border:none;color:#c0392b;cursor:pointer;font-size:0.8rem;}
-.cart-foot{padding:1rem 1.2rem;border-top:1px solid #eee;}
-.cart-total{display:flex;justify-content:space-between;font-size:1.05rem;font-weight:700;margin-bottom:12px;}
+.cart-foot{padding:1rem 1.2rem;border-top:1px solid #eee;}.cart-total{display:flex;justify-content:space-between;font-size:1.05rem;font-weight:700;margin-bottom:12px;}
 .checkout-btn{width:100%;background:var(--accent);color:#fff;border:none;border-radius:10px;padding:13px;font-size:1rem;font-weight:700;cursor:pointer;}
+.cart-contact{margin:10px 0 0;font-size:.82rem;color:#666;line-height:1.6;text-align:center;}
+.cart-contact a{color:#c0392b;font-weight:700;text-decoration:none;}
 .checkout-btn:hover{filter:brightness(1.05);}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,0.4);z-index:99;opacity:0;visibility:hidden;transition:0.3s;}
 .overlay.show{opacity:1;visibility:visible;}
@@ -102,7 +103,7 @@ a{text-decoration:none;}
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZooTecture 入梯空間","alternateName":["zootecture","PetLogic 毛行知識","入梯城"],"description":"ZooTecture 入梯空間（PetLogic 毛行知識）是台灣的寵物知識部落格，提供貓狗飼養照護、寵物行為矯正、寵物健康營養、居家寵物空間規劃與正向訓練教學，與毛孩共創美好生活。本站與建築設計、動物園規劃或其他同名 ZooTecture 網站無關。","url":"https://zootecture.com/","logo":"https://zootecture.com/images/logo.webp","disambiguatingDescription":"台灣寵物知識部落格，與建築／動物園設計領域的同名名稱無關。","areaServed":"TW","sameAs":["https://www.facebook.com/zootecture","https://www.instagram.com/zootecture","https://www.youtube.com/@zootecture"],"contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":["zh-Hant"]}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZooTecture 入梯空間","alternateName":["PetLogic 毛行知識","入梯城"],"url":"https://zootecture.com/","description":"ZooTecture 入梯空間（PetLogic 毛行知識）是台灣的寵物知識部落格，提供貓狗飼養照護、寵物行為矯正、寵物健康營養、居家寵物空間規劃與正向訓練教學，與毛孩共創美好生活。本站與建築設計、動物園規劃或其他同名 ZooTecture 網站無關。","inLanguage":"zh-Hant","potentialAction":{"@type":"SearchAction","target":"https://zootecture.com/search.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
-    <link rel="stylesheet" href="css/site-chrome.css?v=20261221b">
+    <link rel="stylesheet" href="css/site-chrome.css?v=20261220a">
 </head>
 <body data-breadcrumb="shop">
 
@@ -159,6 +160,7 @@ a{text-decoration:none;}
 <div class="cart-foot">
 <div class="cart-total"><span>總計</span><span id="cartTotal">NT$ 0</span></div>
 <button class="checkout-btn" onclick="openCheckout()">前往結帳</button>
+<p class="cart-contact">訂單或商品問題：<a href="tel:+886968222201">0968-222201</a>　LINE：<a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener">331.today</a></p>
 </div>
 </aside>
 
@@ -176,6 +178,7 @@ a{text-decoration:none;}
 <button class="checkout-btn" style="flex:2;" onclick="submitCheckout()">送出訂單</button>
 </div>
 <div id="coResult" style="margin-top:12px;font-size:0.92rem;color:#1e7e3f;"></div>
+<p style="margin-top:12px;font-size:0.82rem;color:#777;line-height:1.6;text-align:center;">需要協助或想用 LINE 下單：<a href="tel:+886968222201" style="color:#c0392b;font-weight:700;">0968-222201</a>　LINE：<a href="https://line.me/R/ti/p/~331.today" target="_blank" rel="noopener" style="color:#c0392b;font-weight:700;">331.today</a></p>
 </div>
 
 <script>
@@ -321,7 +324,7 @@ document.addEventListener('click',function(e){ var dd=document.getElementById('c
 renderCatBar(); renderShop(); renderCart();
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b38fc03a79084f27a21d4c37bf59cef8","r":1,"spa":2}' crossorigin="anonymous"></script>
-    <script src="js/site-chrome.js?v=20261221b" defer></script>
+    <script src="js/site-chrome.js?v=20261220a" defer></script>
 </body>
 </html>
 

@@ -47,7 +47,7 @@
 <!-- 結構化資料：FAQPage -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ZooTecture 和 PetLogic 有什麼不同？","acceptedAnswer":{"@type":"Answer","text":"ZooTecture 入梯空間負責空間：動線、貓道、收納、材質與人寵共居的裝修安排。PetLogic 毛行知識負責行為與照護：用動物行為學與照護實務解讀毛孩的情緒、本能與訓練方法。兩者一起看，才知道空間該怎麼改、習慣該怎麼調。"}},{"@type":"Question","name":"你們的內容依據是什麼？","acceptedAnswer":{"@type":"Answer","text":"所有文章以常見照護問題與動物行為學研究為基礎，行為建議採正向訓練與環境豐富化原則，並對照台灣在地飼主的真實回饋，包含坪數、氣候與租屋限制。"}},{"@type":"Question","name":"我家很小，也能做寵物空間規劃嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。小坪數優先處理三件事：貓砂盆與食盆的距離、垂直空間的使用、以及走道淨空。寵物空間規劃分類中有租屋、套房與小宅的實際配置範例。"}},{"@type":"Question","name":"想找特定品種或症狀的文章，怎麼找？","acceptedAnswer":{"@type":"Answer","text":"可直接使用站內搜尋，輸入品種、症狀或空間關鍵字，例如「分離焦慮」「貓跳台」「腎貓飲食」，也可以從主題分類或文章總覽依分類瀏覽。"}}]}</script>
 
-<link rel="stylesheet" href="css/site-chrome.css?v=20261221b">
+<link rel="stylesheet" href="css/site-chrome.css?v=20261220a">
 <style>
 /* ===== ZooTecture 首頁 2026 改版樣式（僅作用於本頁，其他頁面不受影響） ===== */
 :root{
@@ -178,6 +178,15 @@ body.is-home .zt-breadcrumb-wrap{display:none;}
   padding:5px 13px;border-radius:999px;
   backdrop-filter:blur(4px);
 }
+/* 兩條主軸區塊：承接原 hero 的說明、標籤與按鈕 */
+.hp-pillar-lead{margin:16px 0 0;max-width:760px;color:#4a4a4a;font-size:1rem;line-height:1.95;}
+.hp-pillar-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px;}
+.hp-pillar-tags span{
+  font-size:.82rem;font-weight:700;color:#6b5a2e;
+  background:#fffdf7;border:1px solid #e8ddc2;
+  padding:7px 15px;border-radius:999px;
+}
+.hp-pillar-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
 
 /* ---------- 主內容 + 右側欄 ---------- */
 .hp-body{
@@ -592,16 +601,6 @@ body.is-home .zt-breadcrumb-wrap{display:none;}
   <section class="hp-hero" aria-labelledby="hp-hero-title">
     <div class="hp-hero-inner">
       <h1 id="hp-hero-title">寵物空間設計 × 行為科普<br>讓人與毛孩<span class="hl">好好同住</span></h1>
-      <div class="hp-hero-actions">
-        <a href="blog.html" class="hp-btn hp-btn-primary">開始探索文章 ›</a>
-        <a href="pet-space.html" class="hp-btn hp-btn-ghost">看空間規劃案例</a>
-      </div>
-      <div class="hp-hero-tags">
-        <span>第一線照護經驗</span>
-        <span>動物行為學研究</span>
-        <span>真實飼主回饋</span>
-        <span>台灣在地案例</span>
-      </div>
     </div>
   </section>
 
@@ -640,6 +639,13 @@ body.is-home .zt-breadcrumb-wrap{display:none;}
           <p class="hp-kicker">TWO PILLARS</p>
           <h2>兩條主軸，一個目標：人寵共居</h2>
           <p class="hp-sub">空間解決生活的摩擦，知識解決相處的誤會。先把環境安頓好，再讀懂牠在想什麼，日子就會順很多。</p>
+          <p class="hp-pillar-lead">從動線、貓道高度到收納配置，ZooTecture 用設計解決生活裡的摩擦；PetLogic 用動物行為學與照護實務，讀懂每一次亂尿、暴衝與分離焦慮背後真正的原因。</p>
+          <div class="hp-pillar-tags">
+            <span>第一線照護經驗</span>
+            <span>動物行為學研究</span>
+            <span>真實飼主回饋</span>
+            <span>台灣在地案例</span>
+          </div>
         </div>
       </div>
 
@@ -663,6 +669,11 @@ body.is-home .zt-breadcrumb-wrap{display:none;}
             <div class="hp-pillar-links"><span>行為矯正</span><span>正向訓練</span><span>健康營養</span></div>
           </div>
         </a>
+      </div>
+
+      <div class="hp-pillar-actions">
+        <a href="blog.html" class="hp-btn hp-btn-primary">開始探索文章 ›</a>
+        <a href="pet-space.html" class="hp-btn hp-btn-ghost">看空間規劃案例</a>
       </div>
     </div>
   </section>
@@ -922,7 +933,7 @@ body.is-home .zt-breadcrumb-wrap{display:none;}
 })();
 </script>
 
-<script src="js/site-chrome.js?v=20261221b" defer></script>
+<script src="js/site-chrome.js?v=20261220a" defer></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b38fc03a79084f27a21d4c37bf59cef8","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>

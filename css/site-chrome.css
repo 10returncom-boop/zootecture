@@ -276,7 +276,7 @@ body.is-home .zt-breadcrumb-wrap { display: none; }
   max-width: var(--zt-max);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1.05fr;
   gap: 26px;
 }
 .zt-footer h3 { margin: 0 0 12px; font-size: 1rem; color: var(--zt-accent); }
