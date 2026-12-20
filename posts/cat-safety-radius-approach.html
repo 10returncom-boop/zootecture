@@ -263,6 +263,10 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
+.post-content .article-image{margin:38px auto;max-width:760px}
+.post-content .article-image img{width:100%;height:auto}
+.post-content .article-image + .article-image{margin-top:0}
+@media (max-width:900px){.post-content .article-image{max-width:100%}}
 @media (max-width:600px){
 .cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
 .cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
@@ -457,7 +461,6 @@ main.container article{min-width:0;max-width:100%}
 <p>不是牠難搞，是牠有一個看不見的<strong>安全半徑</strong>。這篇要把那個半徑畫出來。</p>
 <h2>一、三個圈：貓怎麼決定距離</h2>
 <div class="cmp-wrap"><table class="cmp-table"><caption>貓的三層距離圈<span>站錯圈，再友善都被當威脅</span></caption><thead><tr><th>圈層</th><th>距離</th><th>貓的狀態</th><th>正確做法</th></tr></thead><tbody><tr><th>警戒圈</th><td data-label="距離">3–5 公尺以上</td><td data-label="貓的狀態">觀察、可逃</td><td data-label="正確做法">不動、不看、做自己的事</td></tr><tr><th>觀察圈</th><td data-label="距離">1.5–3 公尺</td><td data-label="貓的狀態">好奇、耳朵朝前</td><td data-label="正確做法">側身、坐下、慢眨眼</td></tr><tr><th>互動圈</th><td data-label="距離">1 公尺內</td><td data-label="貓的狀態">願意接觸</td><td data-label="正確做法">伸手指讓牠聞</td></tr><tr><th>核心圈</th><td data-label="距離">貼身</td><td data-label="貓的狀態">放鬆、踏踏</td><td data-label="正確做法">不抱、不動、讓牠主導</td></tr></tbody></table><p class="cmp-note">安全半徑不是固定值。害怕的貓可能是五公尺，熟悉的貓可能只剩三十公分。看牠的反應，不要看數字。</p></div>
-
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safety-radius-approach-2.webp" alt="不要再追了。你越追，牠越跑。你越伸手，牠越後退。你越蹲下來叫牠，牠越覺得你怪怪的。把「主動權」交給貓。你坐下來，做你自己的事，不要看牠。｜貓咪物語" title="不要再追了。你越追，牠越跑。你越伸手，牠越後退。你越蹲下來叫牠，牠越覺得你怪怪的。把「主動權」交給貓。你坐下來，做你自己的事，不要看牠。" loading="lazy"><figcaption>不要再追了。你越追，牠越跑。你越伸手，牠越後退。你越蹲下來叫牠，牠越覺得你怪怪的。把「主動權」交給貓。你坐下來，做你自己的事，不要看牠。</figcaption></figure>
 <h2>二、為什麼追會失敗</h2>
 <p>追逐在貓的認知裡有兩種意思：狩獵，或威脅。兩種都會讓牠跑。</p>
@@ -481,11 +484,11 @@ main.container article{min-width:0;max-width:100%}
 <li><strong>固定時段</strong>：每天同一時間玩與餵食，牠會開始預期。</li>
 <li><strong>你的味道</strong>：一件沒洗的 T 恤放在牠的休息點，熟悉感是最快的捷徑。</li>
 </ul>
-<p>貓的安全感來自「可以退」，不是「
-<figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safety-radius-approach-4.webp" alt="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。｜貓咪物語" title="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。" loading="lazy"><figcaption>每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。</figcaption></figure>
-被抱住」。這句話適用在所有貓身上。</p>
+<p>貓的安全感來自「可以退」，不是「被抱住」。這句話適用在所有貓身上。</p>
 <h2>六、從躲藏到靠近，通常要多久</h2>
-<p>沒有標準答案。新環境的貓可能三天，受過驚嚇的貓可能三個月。判斷進展的方式不是距離，而是<strong>牠願不願意在你面前做平常的事</strong>：理毛、吃飯、睡覺、伸懶腰。</p>
+<p>沒有標準答案。新環境的貓可能三天，受過驚嚇的貓可能三個月。判斷進展的方式不是距離，而是<strong>牠願不願意在你面前做平常的事</strong>：理毛、
+<figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safety-radius-approach-4.webp" alt="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。｜貓咪物語" title="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。" loading="lazy"><figcaption>每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。</figcaption></figure>
+吃飯、睡覺、伸懶腰。</p>
 <p>願意在你面前睡覺，通常是信任建立最明確的訊號。</p>
 <div class="highlight-box"><h4>記住這句</h4><p>你退一步，牠才進一步。貓的關係是牠走過來的，不是你追過去的。</p></div>
 <h2>七、常見問題</h2>

@@ -263,6 +263,10 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
+.post-content .article-image{margin:38px auto;max-width:760px}
+.post-content .article-image img{width:100%;height:auto}
+.post-content .article-image + .article-image{margin-top:0}
+@media (max-width:900px){.post-content .article-image{max-width:100%}}
 @media (max-width:600px){
 .cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
 .cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
@@ -457,14 +461,13 @@ main.container article{min-width:0;max-width:100%}
 <p>這篇不罵人，試著把帳算清楚。</p>
 <h2>一、數字先擺出來</h2>
 <div class="cmp-wrap"><table class="cmp-table"><caption>全台流浪犬數量變化<span>數量在降，但成本沒降</span></caption><thead><tr><th>年度</th><th>推估數量</th><th>變化</th><th>主要成因</th></tr></thead><tbody><tr><th>2022</th><td data-label="推估數量">約 15.9 萬隻</td><td data-label="變化">—</td><td data-label="主要成因">絕育與 TNVR 推動中</td></tr><tr><th>2024</th><td data-label="推估數量">約 14.1 萬隻</td><td data-label="變化">減少約 1.8 萬（−11%）</td><td data-label="主要成因">絕育、認養、絕育回置</td></tr><tr><th>外界推估</th><td data-label="推估數量">14–16 萬之間</td><td data-label="變化">統計誤差</td><td data-label="主要成因">山區與郊區難計</td></tr></tbody></table><p class="cmp-note">數字下降是好事，但下降的速度遠低於「新增流浪動物」的速度。<strong>只要棄養與未絕育還在發生，這條生產線就不會停</strong>。</p></div>
-
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-abandonment-responsibility-2.webp" alt="2024 全台流浪狗約 14.1 萬隻，比 2022 年少 1.8 萬；TNVR 是主力，但棄養與低絕育率仍讓問題很燒錢（年花 36.4 億）。｜寵物教育" title="2024 全台流浪狗約 14.1 萬隻，比 2022 年少 1.8 萬；TNVR 是主力，但棄養與低絕育率仍讓問題很燒錢（年花 36.4 億）。" loading="lazy"><figcaption>2024 全台流浪狗約 14.1 萬隻，比 2022 年少 1.8 萬；TNVR 是主力，但棄養與低絕育率仍讓問題很燒錢（年花 36.4 億）。</figcaption></figure>
-<h2>二、一隻動物進收容所，成本有哪些</h2><div class="cmp-wrap"><table class="cmp-table"><caption>棄養的連鎖成本<span>不是一個人丟掉，是大家一起付</span></caption><thead><tr><th>環節</th><th>內容</th><th>由誰承擔</th><th>時間尺度</th></tr></thead><tbody><tr><th>捕捉與運送</th><td data-label="內容">人力、車輛、誘捕</td><td data-label="由誰承擔">公部門</td><td data-label="時間尺度">即時</td></tr><tr><th>收容照護</th><td data-label="內容">飼料、醫療、空間</td><td data-label="由誰承擔">公部門與捐款</td><td data-label="時間尺度">數週到數月</td></tr><tr><th>絕育與疫苗</th><td data-label="內容">手術、藥品、術後</td><td data-label="由誰承擔">公部門與民間</td><td data-label="時間尺度">一次性</td></tr><tr><th>認養或回置</th><td data-label="內容">媒合、追蹤、社區溝通</td><td data-label="由誰承擔">中途與志工</td><td data-label="時間尺度">數月到數年</td></tr><tr><th>社區衝突</th><td data-label="內容">噪音、追車、環境</td><td data-label="由誰承擔">居民</td><td data-label="時間尺度">長期</td></tr></tbody></table><p class="cmp-note">最貴的其實是最後一項。社區衝突會回頭壓縮「絕育回置」的空間，讓整個系統更難運作。
-<figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-abandonment-responsibility-3.webp" alt="台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。｜寵物教育" title="台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。" loading="lazy"><figcaption>台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。</figcaption></figure>
-</p></div>
+<h2>二、一隻動物進收容所，成本有哪些</h2><div class="cmp-wrap"><table class="cmp-table"><caption>棄養的連鎖成本<span>不是一個人丟掉，是大家一起付</span></caption><thead><tr><th>環節</th><th>內容</th><th>由誰承擔</th><th>時間尺度</th></tr></thead><tbody><tr><th>捕捉與運送</th><td data-label="內容">人力、車輛、誘捕</td><td data-label="由誰承擔">公部門</td><td data-label="時間尺度">即時</td></tr><tr><th>收容照護</th><td data-label="內容">飼料、醫療、空間</td><td data-label="由誰承擔">公部門與捐款</td><td data-label="時間尺度">數週到數月</td></tr><tr><th>絕育與疫苗</th><td data-label="內容">手術、藥品、術後</td><td data-label="由誰承擔">公部門與民間</td><td data-label="時間尺度">一次性</td></tr><tr><th>認養或回置</th><td data-label="內容">媒合、追蹤、社區溝通</td><td data-label="由誰承擔">中途與志工</td><td data-label="時間尺度">數月到數年</td></tr><tr><th>社區衝突</th><td data-label="內容">噪音、追車、環境</td><td data-label="由誰承擔">居民</td><td data-label="時間尺度">長期</td></tr></tbody></table><p class="cmp-note">最貴的其實是最後一項。社區衝突會回頭壓縮「絕育回置」的空間，讓整個系統更難運作。</p></div>
 <h2>三、五個最常見的棄養理由，與替代做法</h2>
 <ol>
-<li><strong>搬家不能養</strong>：先找可養寵物的房源，或短期寄養＋中途媒合。真的不行，也要走正式送養流程，不要放生。</li>
+<li><strong>搬家不能養</strong>：先找可養寵物的房源
+<figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-abandonment-responsibility-3.webp" alt="台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。｜寵物教育" title="台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。" loading="lazy"><figcaption>台灣大力推廣此理念，收容所、中途之家有大量個性溫和、健康的狗狗等待領養。領養前請審慎思考，確認自己有能力長期陪伴、負擔飼養開銷，做到終生飼養，不隨意棄養。</figcaption></figure>
+，或短期寄養＋中途媒合。真的不行，也要走正式送養流程，不要放生。</li>
 <li><strong>經濟壓力</strong>：先尋求民間資源與分期醫療，很多縣市有絕育補助。不要用「丟掉」解決帳單。</li>
 <li><strong>行為問題</strong>：亂尿、拆家、叫聲，多數可以透過環境與訓練改善。先找行為諮詢，再談送養。</li>
 <li><strong>家人反對或過敏</strong>：先做環境調整（空氣清淨、分區），必要時尋求專業協助，而不是當天丟掉。</li>
@@ -478,14 +481,14 @@ main.container article{min-width:0;max-width:100%}
 <li>每天有沒有一段固定時間是牠的？</li>
 <li>如果牠生病、變老、行為變差，我還願意嗎？</li>
 </ul>
-<p>四題有一題答不出來，就先
-<figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-abandonment-responsibility-4.webp" alt="流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）｜寵物教育" title="流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）" loading="lazy"><figcaption>流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）</figcaption></figure>
-別急著帶回家。這不是拒絕，是負責。</p>
+<p>四題有一題答不出來，就先別急著帶回家。這不是拒絕，是負責。</p>
 <h2>五、如果你想幫忙，能做什麼</h2>
 <ol>
 <li><strong>認養代替購買</strong>，並確認來源透明。</li>
 <li><strong>支持絕育</strong>，這是最有效的源頭管理。</li>
-<li><strong>小額定期捐款</strong>，比一次性更有用。</li>
+<li><strong>小額定期捐款</strong
+<figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-abandonment-responsibility-4.webp" alt="流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）｜寵物教育" title="流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）" loading="lazy"><figcaption>流浪狗主因：棄養（約 60%）、走失（20%）、野外繁殖（20%）</figcaption></figure>
+>，比一次性更有用。</li>
 <li><strong>當中途</strong>，短期照顧能直接增加容量。</li>
 <li><strong>不餵食不絕育的街貓街狗</strong>，避免族群擴大。</li>
 </ol>
