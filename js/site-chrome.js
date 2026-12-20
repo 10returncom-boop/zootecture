@@ -234,8 +234,9 @@
   function loadLatestArticles(containerId, limit) {
     var box = document.getElementById(containerId);
     if (!box) return;
+    if (box.querySelector(".zt-post-card")) return; /* 已有靜態卡片（SEO 用），不覆蓋 */
     var api = location.hostname === "zootecture-site.pages.dev" ? "https://zootecture-api.10return-com.workers.dev" : "";
-    fetch(api + "/api/articles?limit=" + (limit || 6) + "&dir=asc")
+    fetch(api + "/api/articles?limit=" + (limit || 6) + "&dir=desc")
       .then(function (r) { return r.json(); })
       .then(function (d) {
         if (!d.ok || !d.data || !d.data.items || !d.data.items.length) {
