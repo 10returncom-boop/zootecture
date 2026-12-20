@@ -3100,8 +3100,11 @@ footer a, footer a:link, footer a:visited { color: #F5B841 !important; }
         }
         // 啟動：載入分類＋動態文章（失敗則保留靜態卡片）
         filterStatic();
-        loadCats();
-        load();
+        // 2026-12-20：停用 /api 動態覆寫。API 回傳的 images 命名（如 331_pets-skiresort…）
+        // 與站內實際檔案（ai_post-xxx_…）不一致，會造成卡片破圖；
+        // 靜態卡片（409 張，圖檔齊全）＋ js/paging.js 已可完成分類／搜尋／分頁。
+        // loadCats();
+        // load();
     </script>
 
     <!-- Internal Linking Footer -->
