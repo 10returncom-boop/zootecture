@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://zootecture.com/sitemap.xml
+
+# 本站商品在 https://shop.331.today（統一收單）

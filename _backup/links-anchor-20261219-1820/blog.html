@@ -1,0 +1,2536 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ZooTecture 入梯毛孩 全部文章總覽，專業寵物知識文章，涵蓋多元分類">
+    <meta name="keywords" content="寵物知識, 寵物部落格, ZooTecture, 入梯毛孩, 狗狗, 貓咪, 寵物健康">
+<link rel="canonical" href="https://zootecture.com/blog">
+    <meta property="og:title" content="全部文章總覽｜ZooTecture 入梯毛孩">
+    <meta property="og:description" content="專業寵物知識文章，涵蓋多元分類">
+    <meta property="og:type" content="website">
+    <title>全部文章總覽｜ZooTecture 入梯毛孩</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <style>
+html { font-size: 18px; }
+html, body { margin: 0; padding: 0; }
+body { font-size: 1.05rem; line-height: 1.8; background: #fff; margin: 0; padding: 0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+        .cat-nav { background: #1a1a2e; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .cat-nav a { color: #fff; text-decoration: none; font-weight: 600; }
+        .cat-nav a:hover { color: #F5B841; }
+        .cat-nav .logo { font-size: 1.2rem; }
+        .cat-nav .links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .cat-header { background: linear-gradient(135deg, #1a1a2e, #16213e); color: #fff; padding: 3rem 5%; text-align: center; }
+        .cat-header h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 0.5rem; }
+        .cat-header p { font-size: 1.1rem; opacity: 1; max-width: 600px; margin: 0 auto; }
+        .cat-header .tag { display: inline-block; background: rgba(243,156,18,0.2); color: #F5B841; padding: 0.4rem 1.2rem; border-radius: 20px; font-size: 0.9rem; margin-top: 1rem; font-weight: 500; }
+        .cat-container { max-width: 1200px; margin: 0 auto; padding: 2rem 5%; }
+        .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+        .cat-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.08); text-decoration: none; color: inherit; transition: transform 0.3s, box-shadow 0.3s; display: block; }
+        .cat-card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(0,0,0,0.12); border: 3px solid #D4941A;}
+        .cat-card-img { width: 100%; height: 180px; object-fit: cover; display: block; }
+        .cat-card-body { padding: 1.2rem; }
+        .cat-badge { display: inline-block; background: #FFF8E1; color: #D4941A; font-size: 0.75rem; padding: 2px 10px; border-radius: 12px; font-weight: 600; margin-bottom: 0.5rem; text-decoration: none; cursor: pointer;}
+        .cat-card h3 { font-size: 1.05rem; color: #222; margin-bottom: 0.5rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .cat-card p { font-size: 0.9rem; color: #666; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .cat-footer { background: #1a1a2e; color: #fff; text-align: center; padding: 2rem 5%; margin-top: 3rem; }
+        .cat-footer a { color: #F5B841; text-decoration: none; }
+        .back-btn { display: inline-block; margin-top: 1rem; padding: 0.6rem 1.5rem; background: #F5B841; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; }
+        .back-btn:hover { background: #D4941A; }
+        .filter-bar { max-width: 1200px; margin: 0 auto; padding: 1.5rem 5%; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+        .filter-btn { padding: 0.4rem 1rem; border: 2px solid #ddd; background: #fff; border-radius: 20px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: all 0.2s; }
+        .filter-btn:hover { border-color: #F5B841; color: #F5B841; }
+        .filter-btn.active { background: #F5B841; color: #fff; border-color: #F5B841; }
+        .cat-card.hidden { display: none; }
+
+/* === Unified Site Navigation === */
+.site-header { position: sticky; top: 0; z-index: 1000; background: linear-gradient(135deg, #F5B841, #E8A317); color: #fff; box-shadow: none; }
+.header-inner { max-width: 100%; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 60px; overflow: visible; }
+.site-logo { color: #000 !important; text-decoration: none; font-size: 1.3rem; font-weight: 700; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.site-logo .paw { font-size: 1.5rem; }
+.site-nav { display: flex; align-items: center; gap: 4px; overflow: visible; }
+.nav-link { color: #fff !important; text-decoration: none; padding: 8px 14px; border-radius: 8px; font-size: 0.95rem; font-weight: 500; transition: background 0.2s; white-space: nowrap; }
+.nav-link:hover { background: rgba(255,255,255,0.2); }
+.dropdown { position: relative; }
+.dropbtn { background: rgba(255,255,255,0.15); color: #fff; border: none; padding: 8px 16px; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px; transition: background 0.2s; white-space: nowrap; }
+.dropbtn:hover, .dropbtn.active { background: rgba(255,255,255,0.3); }
+.dropbtn .arrow { font-size: 0.7rem; transition: transform 0.3s; }
+.dropbtn.active .arrow { transform: rotate(180deg); }
+.dropdown-content { display: none; position: absolute; top: 100%; right: 0; margin-top: 8px; background: #fff; border-radius: 16px; box-shadow: 0 8px 40px rgba(0,0,0,0.2); width: 420px; max-height: 70vh; overflow-y: auto; z-index: 9999; animation: slideDown 0.2s ease; }
+.dropdown-content.show { display: block !important; }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+.dropdown-header { padding: 16px 20px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; background: #f8f9fa; border-radius: 16px 16px 0 0; position: sticky; top: 0; z-index: 1; }
+.dd-title { font-weight: 700; color: #333; font-size: 0.95rem; }
+.view-all { color: #F5B841; text-decoration: none; font-size: 0.85rem; font-weight: 600; }
+.view-all:hover { text-decoration: underline; }
+.dropdown-cats { padding: 8px; }
+.cat-accordion { border-bottom: 1px solid #f0f0f0; }
+.cat-accordion:last-child { border-bottom: none; }
+.cat-toggle { width: 100%; background: none; border: none; padding: 12px 14px; display: flex; align-items: center; gap: 12px; cursor: pointer; border-radius: 10px; transition: background 0.15s; text-align: left; }
+.cat-toggle:hover { background: #FFF8E1; }
+.cat-icon { font-size: 1.4rem; flex-shrink: 0; }
+.cat-info { flex: 1; display: flex; flex-direction: column; }
+.cat-name { font-weight: 600; color: #333; font-size: 0.95rem; }
+.cat-count { font-size: 0.75rem; color: #999; }
+.cat-arrow { color: #ccc; font-size: 0.7rem; transition: transform 0.2s; flex-shrink: 0; }
+.cat-accordion.open .cat-arrow { transform: rotate(90deg); color: #F5B841; }
+.cat-content { display: none; padding: 0 14px 14px 50px; }
+.cat-accordion.open .cat-content { display: block; animation: fadeIn 0.2s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.cat-desc { color: #666; font-size: 0.85rem; margin: 0 0 8px; line-height: 1.5; }
+.cat-view-all { color: #F5B841; text-decoration: none; font-size: 0.82rem; font-weight: 600; }
+.cat-view-all:hover { text-decoration: underline; }
+/* Mobile */
+@media (max-width: 768px) {
+  .site-nav { display: none; position: absolute; top: 60px; left: 0; right: 0; background: #fff; flex-direction: column; padding: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); gap: 4px; }
+  .site-nav.show { display: flex; }
+  .nav-link { color: #333; width: 100%; padding: 12px 16px; }
+  .nav-link:hover { background: #FFF8E1; }
+  .dropdown { width: 100%; }
+  .dropbtn { width: 100%; justify-content: space-between; color: #333; background: #f8f9fa; }
+  .dropbtn:hover { background: #FFF8E1; }
+  .dropdown-content { position: static; width: 100%; margin-top: 4px; box-shadow: none; border: 1px solid #eee; max-height: 60vh; }
+  .site-logo { font-size: 1.1rem; }
+}
+
+/* Dropdown link colors */
+.dropdown-content a { color: #333 !important; text-decoration: none; }
+.dropdown-content a:hover { color: #F5B841 !important; }
+.cat-view-all { color: #F5B841 !important; }
+.view-all { color: #F5B841 !important; }
+.cat-name { color: #333 !important; }
+.cat-count { color: #999 !important; }
+.cat-desc { color: #666 !important; }
+.dd-title { color: #333 !important; }
+
+.site-header .site-logo { color: #000 !important; }
+.site-header .site-logo:link, .site-header .site-logo:visited { color: #000 !important; }
+
+[style*="background:#1a1a2e"] a, [style*="background: #1a1a2e"] a { color: #F5B841 !important; }
+[style*="background:#1a1a2e"] a:link, [style*="background:#1a1a2e"] a:visited { color: #F5B841 !important; }
+footer a, footer a:link, footer a:visited { color: #F5B841 !important; }
+
+.hamburger { display: none; }
+@media (max-width: 768px) {
+  .hamburger { display: block !important; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); z-index: 1001; }
+  .site-nav { display: none; position: absolute; top: 60px; left: 0; right: 0; background: #fff; flex-direction: column; padding: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); gap: 4px; z-index: 999; }
+  .site-nav.show { display: flex !important; }
+  .site-nav .nav-link { color: #333 !important; padding: 10px 14px; border-radius: 8px; display: block; }
+  .site-nav .nav-link:hover { background: #FFF8E1; }
+  .site-nav .nav-sep { display: none; }
+  .site-nav .dropdown { width: 100%; }
+  .site-nav .dropbtn { width: 100%; text-align: left; color: #333 !important; padding: 10px 14px; }
+}
+</style>
+
+    <!-- Enhanced SEO Meta Tags -->
+    <meta name="author" content="ZooTecture 入梯毛孩">
+<meta name="theme-color" content="#1a1a2e">
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="全部文章總覽｜ZooTecture 入梯毛孩">
+    <meta name="twitter:description" content="專業寵物知識文章，涵蓋多元分類">
+    <meta name="twitter:image" content="https://zootecture.com/images/banner.webp">
+    <meta name="twitter:site" content="@zootecture">
+    <meta name="twitter:creator" content="@zootecture">
+    
+    <!-- Open Graph Enhanced -->
+    <meta property="og:site_name" content="ZooTecture 入梯毛孩">
+    <meta property="og:locale" content="zh_TW"><meta property="og:url" content="https://zootecture.com/blog.html">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="全部文章總覽｜ZooTecture 入梯毛孩">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://zootecture.com/blog.html">
+    
+    <!-- RSS Feed -->
+    <link rel="alternate" type="application/rss+xml" title="ZooTecture 入梯毛孩 RSS Feed" href="https://zootecture.com/rss.xml">
+    
+    <!-- Performance: Preconnect & DNS Prefetch -->
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google.com">
+    <link rel="dns-prefetch" href="https://www.gstatic.com">
+    
+    <!-- Structured Data: Organization -->
+    
+    
+    <!-- Structured Data: WebSite -->
+    
+    
+    <!-- Google Search Console Verification (replace with your code) -->
+    <meta name="google-site-verification" content="V4dFk9b29BF80j9hPoCJgN4gBwOcmTZ3sA2jB9o3IBo">
+    
+    <!-- Bing Webmaster Verification -->
+    <meta name="msvalidate.01" content="YOUR_BING_VERIFICATION_CODE">
+    
+    <!-- Google Analytics (GA4) - Replace G-XXXXXXXXXX with your Measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:image" content="https://zootecture.com/images/banner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZooTecture 入梯毛孩","alternateName":["zootecture","PetLogic 毛行知識","入梯城"],"description":"ZooTecture 入梯毛孩（PetLogic 毛行知識）是台灣的寵物知識部落格，提供貓狗飼養照護、寵物行為矯正、寵物健康營養、居家寵物空間規劃與正向訓練教學，與毛孩共創美好生活。本站與建築設計、動物園規劃或其他同名 ZooTecture 網站無關。","url":"https://zootecture.com/","logo":"https://zootecture.com/images/logo.webp","disambiguatingDescription":"台灣寵物知識部落格，與建築／動物園設計領域的同名名稱無關。","areaServed":"TW","sameAs":["https://www.facebook.com/zootecture","https://www.instagram.com/zootecture","https://www.youtube.com/@zootecture"],"contactPoint":{"@type":"ContactPoint","contactType":"customer service","availableLanguage":["zh-Hant"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ZooTecture 入梯毛孩","alternateName":["PetLogic 毛行知識","入梯城"],"url":"https://zootecture.com/","description":"ZooTecture 入梯毛孩（PetLogic 毛行知識）是台灣的寵物知識部落格，提供貓狗飼養照護、寵物行為矯正、寵物健康營養、居家寵物空間規劃與正向訓練教學，與毛孩共創美好生活。本站與建築設計、動物園規劃或其他同名 ZooTecture 網站無關。","inLanguage":"zh-Hant","potentialAction":{"@type":"SearchAction","target":"https://zootecture.com/search.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<link rel="stylesheet" href="css/sidebar-mega.css">
+<link rel="stylesheet" href="css/megamenu.css">
+</head>
+<body>
+    <header class="site-header"><div class="header-inner">
+<a href="./" class="site-logo"><img src="images/logo.webp" alt="ZooTecture 入梯毛孩" style="height:36px;width:36px;border-radius:50%;object-fit:cover;vertical-align:middle;">ZooTecture 入梯毛孩</a><button class="hamburger" onclick="toggleMobileNav()" aria-label="開啟選單" style="display:none; background:none; border:none; color:#fff; font-size:1.5rem; cursor:pointer; padding:8px; line-height:1;">☰</button>
+<nav class="site-nav">
+<a href="./" class="nav-link">🏠 首頁</a>
+<a href="blog.html" class="nav-link">📚 文章總覽</a>
+<div class="dropdown mm"><button class="dropbtn" onclick="toggleDropdown()" aria-haspopup="true">🧭 主題分類 <span class="arrow">▼</span></button><div class="dropdown-content" id="catDropdown"><div class="mm-grid mm-flat">
+<a class="mm-cat" href="pet-daily.html"><b>萌寵日常</b><small>療癒寫真與動物行為解讀</small></a>
+<a class="mm-cat" href="cat-story.html"><b>貓咪物語</b><small>貓咪行為、品種與多貓家庭</small></a>
+<a class="mm-cat" href="dog-diary.html"><b>狗狗日記</b><small>犬種圖鑑、生活與照護</small></a>
+<a class="mm-cat" href="pet-daily.html"><b>異寵世界</b><small>小型哺乳動物、鳥類與爬蟲</small></a>
+<a class="mm-cat" href="outdoor-adventure.html"><b>節日寵物</b><small>節慶佈置與毛孩安全</small></a>
+<a class="mm-cat" href="pet-health.html"><b>寵物健康</b><small>日常觀察、生活照護與營養</small></a>
+<a class="mm-cat" href="pet-education.html"><b>寵物教育</b><small>訓練、行為矯正與照護技能</small></a>
+<a class="mm-cat" href="pet-space.html"><b>寵物空間規劃</b><small>動線、貓牆、收納與商用空間</small></a>
+<a class="mm-cat" href="home-design.html"><b>居家設計</b><small>材質、風格與收納整合</small></a>
+<a class="mm-cat" href="outdoor-adventure.html"><b>戶外探險</b><small>露營、旅行與季節外出</small></a>
+<a class="mm-cat" href="pet-art.html"><b>寵物藝術</b><small>藝術風格與居家展示</small></a>
+</div>
+<div class="mm-foot"><a class="mm-all" href="blog.html">看全部文章 →</a></div></div></div>
+</nav>
+
+</div></header>
+    <header class="cat-header">
+        <h1><span class="h-ico" aria-hidden="true">🐾</span>全部文章總覽</h1>
+        
+        <span class="tag">寵物健康 · 行為訓練 · 空間規劃 · 品種介紹</span>
+    </header>
+    <div class="filter-bar"><button class="filter-btn active" data-cat="全部">全部</button>
+<button class="filter-btn" data-cat="寵物空間規劃">寵物空間規劃</button>
+<button class="filter-btn" data-cat="寵物健康">寵物健康</button>
+<button class="filter-btn" data-cat="狗狗日記">狗狗日記</button>
+<button class="filter-btn" data-cat="貓咪物語">貓咪物語</button>
+<button class="filter-btn" data-cat="寵物教育">寵物教育</button>
+<button class="filter-btn" data-cat="萌寵日常">萌寵日常</button>
+<button class="filter-btn" data-cat="戶外探險">戶外探險</button>
+<button class="filter-btn" data-cat="節日寵物">節日寵物</button>
+<button class="filter-btn" data-cat="居家設計">居家設計</button>
+<button class="filter-btn" data-cat="寵物藝術">寵物藝術</button>
+<button class="filter-btn" data-cat="異寵世界">異寵世界</button></div>
+        <div style="max-width:1200px;margin:0 auto;padding:0 5% 1rem;display:flex;justify-content:center;">
+            <input id="blogSearch" placeholder="搜尋文章…（動態資料庫）" style="width:min(100%,460px);padding:0.65rem 1.2rem;border:2px solid #ddd;border-radius:22px;font-size:0.95rem;" autocomplete="off">
+        </div>
+        <div id="pager" class="filter-bar" style="display:none;"></div>
+    <main class="cat-container">
+        <div class="cat-grid" id="articleGrid">
+<a href="posts/cat-wall-trend.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/159_pet-space-living-room-floor-ceiling-climbing-wall.webp" alt="寵物空間規劃 - 貓牆設計趨勢：從貓跳台到整面牆的動線革命" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>貓牆設計趨勢：從貓跳台到整面牆的動線革命</h3>
+                    <p>家貓數量首度超越家犬，貓牆從配件變成裝修主項。談今年的三段式動線、材質與預算配置。</p>
+                </div>
+            </a>
+<a href="posts/pet-room-design.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/165_pets-tiny-bedroom-overbed-cat-highway.webp" alt="寵物空間規劃 - 毛孩專屬房怎麼配：小宅裡挪出一間房的做法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>毛孩專屬房怎麼配：小宅裡挪出一間房的做法</h3>
+                    <p>與其把空間做滿，不如留一間「可關門」的房。從尺寸、地坪、通風到收納，談小宅養寵的房間配置。</p>
+                </div>
+            </a>
+<a href="posts/smart-pet-home.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/231_pets-smart-kitchen-feeder-water-fountain.webp" alt="寵物空間規劃 - 智慧家庭與毛孩：餵食器、攝影機、除濕機怎麼連" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>智慧家庭與毛孩：餵食器、攝影機、除濕機怎麼連</h3>
+                    <p>CES 2027 把 AI 照護機器人與智慧食碗推上檯面。從台灣家庭實際會用的四種裝置，談怎麼連、怎麼設、怎麼不後悔。</p>
+                </div>
+            </a>
+<a href="posts/rental-pet-living.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/ai_post-176_catio-balcony.webp" alt="寵物空間規劃 - 租屋養寵不釘牆：可回復的改造法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>租屋養寵不釘牆：可回復的改造法</h3>
+                    <p>房東說不能鑽孔，還是能把租屋改成寵物宅。從伸縮桿、免釘層板到可拆地墊，整理退租可復原的整套做法。</p>
+                </div>
+            </a>
+<a href="posts/senior-pet-floor.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/ai_post-104_seniordog-orthopedicbed.webp" alt="寵物空間規劃 - 高齡毛孩的地板改造：止滑、照明與夜間動線" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>高齡毛孩的地板改造：止滑、照明與夜間動線</h3>
+                    <p>老狗老貓最怕的不是走不動，而是滑倒。從止滑係數、地毯厚度到夜燈位置，談高齡寵物宅的地板規劃。</p>
+                </div>
+            </a>
+<a href="posts/warm-minimal-pet.html" class="cat-card" data-category="居家設計">
+                <img src="images/245_pets-eco-bedroom-natural-fiber-nontoxic.webp" alt="居家設計 - 暖簡約遇上毛孩：材質、顏色與清潔的三角難題" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>暖簡約遇上毛孩：材質、顏色與清潔的三角難題</h3>
+                    <p>想要暖白簡約，又養了兩隻會掉毛的貓？從布料、塗料到家具腳型，談能撐得住毛孩的簡約風。</p>
+                </div>
+            </a>
+<a href="posts/pet-storage-wall.html" class="cat-card" data-category="居家設計">
+                <img src="images/279_pets-cafe-cat-wall-walkway-shelves-vertical.webp" alt="居家設計 - 一面收納牆養一隻貓：垂直收納與貓道整合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>一面收納牆養一隻貓：垂直收納與貓道整合</h3>
+                    <p>把貓道藏進收納牆：層板深度、櫃體分區、貓砂盆隱藏櫃的通風做法，一次講清楚。</p>
+                </div>
+            </a>
+<a href="posts/pet-air-quality.html" class="cat-card" data-category="寵物健康">
+                <img src="images/ai_post-098_petsafe-livingroom.webp" alt="寵物健康 - 室內空氣與毛孩：換氣次數、PM2.5 與異味管理" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>室內空氣與毛孩：換氣次數、PM2.5 與異味管理</h3>
+                    <p>毛孩抓癢、打噴嚏，有時候不是體質，是空氣。從換氣次數、濾網到寵物專用清淨機的選購邏輯。</p>
+                </div>
+            </a>
+<a href="posts/summer-heat-plan.html" class="cat-card" data-category="寵物健康">
+                <img src="images/211_pets-outdoor-backyard-fencing-dog-run-shade.webp" alt="寵物健康 - 夏季高溫因應：室內降溫與外出時段表" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>夏季高溫因應：室內降溫與外出時段表</h3>
+                    <p>台灣夏天愈來愈長。從室內三種降溫法、地面溫度實測，到外出時段表，給毛孩一個不中暑的夏天。</p>
+                </div>
+            </a>
+<a href="posts/water-intake-plan.html" class="cat-card" data-category="寵物健康">
+                <img src="images/ai_post-143_cat-waterfountain3.webp" alt="寵物健康 - 飲水地圖：多點水盆與流動水的配置法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>飲水地圖：多點水盆與流動水的配置法</h3>
+                    <p>貓咪不喝水，多半是位置與容器問題。用「飲水地圖」把家裡改成走到哪都能喝一口。</p>
+                </div>
+            </a>
+<a href="posts/puppy-first-month.html" class="cat-card" data-category="寵物教育">
+                <img src="images/ai_post-121_puppy-cratetraining.webp" alt="寵物教育 - 幼犬到家的第一個月：四週作息表" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>幼犬到家的第一個月：四週作息表</h3>
+                    <p>從第一晚的哭叫、第三週的疫苗空窗，到第四週的第一次外出，把四週拆成可執行的每日清單。</p>
+                </div>
+            </a>
+<a href="posts/cat-scratch-solution.html" class="cat-card" data-category="寵物教育">
+                <img src="images/ai_post-122_cat-scratchingpost.webp" alt="寵物教育 - 貓抓板配置學：數量、位置、材質的標準" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓抓板配置學：數量、位置、材質的標準</h3>
+                    <p>貓抓沙發不是壞習慣，是配置錯誤。從數量公式、擺放位置到材質選擇，一次解決抓家具的問題。</p>
+                </div>
+            </a>
+<a href="posts/dog-city-walk.html" class="cat-card" data-category="寵物教育">
+                <img src="images/ai_post-127_dog-calmleashwalk.webp" alt="寵物教育 - 都市散步禮儀：牽繩、電梯、騎樓的公約" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>都市散步禮儀：牽繩、電梯、騎樓的公約</h3>
+                    <p>在城市養狗，散步是一場每天兩次的協商。從牽繩長度、電梯禮儀到騎樓會車，談怎麼走得安全又不惹人。</p>
+                </div>
+            </a>
+<a href="posts/multi-cat-zone.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/175_pets-multipet-bedroom-vertical-horizontal-spaces.webp" alt="貓咪物語 - 多貓家庭分區：五種資源不能共用的原則" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>多貓家庭分區：五種資源不能共用的原則</h3>
+                    <p>多貓家庭的衝突，多半來自資源重疊。從砂盆、水碗、睡窩、逃脫路線到視線遮蔽，談五個分區原則。</p>
+                </div>
+            </a>
+<a href="posts/cat-window-perch.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/ai_post-217_pet-windowperch.webp" alt="貓咪物語 - 窗邊觀景台：把窗戶變成貓的專屬電視" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>窗邊觀景台：把窗戶變成貓的專屬電視</h3>
+                    <p>貓咪每天需要「看點什麼」。從窗台高度、遮蔭、防墜到清潔，談 今年最值得做的一個小改造。</p>
+                </div>
+            </a>
+<a href="posts/dog-apartment-life.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/172_pets-multipet-resting-zones-living-room.webp" alt="狗狗日記 - 公寓養狗：隔音、如廁與運動量的三個平衡" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>公寓養狗：隔音、如廁與運動量的三個平衡</h3>
+                    <p>沒有院子也能養好狗。從地板隔音、室內如廁區到每日運動量換算，談公寓養狗的實際做法。</p>
+                </div>
+            </a>
+<a href="posts/dog-summer-paw.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/ai_post-197_dog-canoelifejacket.webp" alt="狗狗日記 - 夏日地面溫度與散步時間表：實測心得" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>夏日地面溫度與散步時間表：實測心得</h3>
+                    <p>柏油 60 度、水泥 55 度、草地 38 度。用實測數字排出夏天一天兩次的散步時間表與路線選擇。</p>
+                </div>
+            </a>
+<a href="posts/pet-daily-rhythm.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="萌寵日常 - 一天的節奏：餵食、遊戲、休息的時間表" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>一天的節奏：餵食、遊戲、休息的時間表</h3>
+                    <p>毛孩的情緒問題，常常是作息問題。從固定餵食、兩段遊戲、一段獨處，排出一天的時間表。</p>
+                </div>
+            </a>
+<a href="posts/pet-camping-guide.html" class="cat-card" data-category="戶外探險">
+                <img src="images/ai_post-192_petcamping-site.webp" alt="戶外探險 - 露營帶毛孩：營位選擇與裝備清單" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>露營帶毛孩：營位選擇與裝備清單</h3>
+                    <p>露營是毛孩最愛的活動之一，也是最容易出狀況的。從營位類型、裝備清單到夜間保暖，一次整理。</p>
+                </div>
+            </a>
+<a href="posts/pet-portrait-wall.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/131_pet-art-watercolor-golden-retriever.webp" alt="寵物藝術 - 毛孩肖像牆：輸出尺寸、材質與燈光的做法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>毛孩肖像牆：輸出尺寸、材質與燈光的做法</h3>
+                    <p>把毛孩照片做成牆面主視覺。從解析度、輸出材質到打光角度，談不會褪色也不會俗氣的做法。</p>
+                </div>
+            </a>
+<a href="posts/post-250.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/331_pets-skiresort-dog-sledding-snow-trails.webp" alt="寵物空間規劃 - 寵物滑雪渡假村空間設計：冬季的雪地樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物滑雪渡假村空間設計：冬季的雪地樂園</h3>
+                    <p>寵物滑雪渡假村是冬季獨特的寵物設施。本文介紹雪地活動區、室內暖身區、靴子更換站、清洗區、保暖設施，以及冬季寵物安全的空間設計。</p>
+                </div>
+            </a>
+<a href="posts/post-249.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/321_pets-waterpark-swimming-pool-splash-pads.webp" alt="寵物空間規劃 - 寵物水上樂園空間設計：夏天的終極放電場" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物水上樂園空間設計：夏天的終極放電場</h3>
+                    <p>寵物水上樂園是夏天最受歡迎的寵物設施。本文介紹泳池設計、潑水區、淺水區、安全設施、沖洗區、休息區，以及不同體型寵物的水域規劃。</p>
+                </div>
+            </a>
+<a href="posts/post-248.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/311_pets-restaurant-dogfriendly-seating-patio.webp" alt="寵物空間規劃 - 寵物餐廳空間設計：人寵共食的新趨勢" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物餐廳空間設計：人寵共食的新趨勢</h3>
+                    <p>寵物餐廳是新興的餐飲業態。本文介紹人寵共食區、寵物專屬菜單、清潔消毒、安全圍籬、座位設計、空氣品質，以及法規與衛生管理。</p>
+                </div>
+            </a>
+<a href="posts/post-247.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/775_pets-boarding-nametag-kennel-identification-macro.webp" alt="寵物空間規劃 - 衣櫃內的隱藏貓窩：收納與寵物空間的完美結合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>衣櫃內的隱藏貓窩：收納與寵物空間的完美結合</h3>
+                    <p>衣櫃也能變成貓咪的秘密基地。本文介紹衣櫃貓窩設計、通風處理、出入門、收納整合、清潔便利性，以及貓咪喜歡的隱蔽空間營造。</p>
+                </div>
+            </a>
+<a href="posts/post-246.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1147_pets-psychology-slowfeeder-plastic-ceramic-macro.webp" alt="寵物空間規劃 - 走廊空間的寵物功能化：把動線變成遊戲場" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>走廊空間的寵物功能化：把動線變成遊戲場</h3>
+                    <p>走廊不只是過道，也能成為寵物的遊戲與收納空間。本文介紹走廊貓走道、牆面收納、懸掛式貓窩、互動玩具，以及不影響動線的設計原則。</p>
+                </div>
+            </a>
+<a href="posts/post-245.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/151_pet-space-aerial-view-room-layout-zones.webp" alt="寵物空間規劃 - 夾層空間的寵物利用：開發被忽略的垂直寶地" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>夾層空間的寵物利用：開發被忽略的垂直寶地</h3>
+                    <p>夾層空間常常被浪費，其實是寵物的絕佳領域。本文介紹夾層貓走道、閣樓貓窩、樓梯收納、吊橋連接，以及結構安全與出入設計。</p>
+                </div>
+            </a>
+<a href="posts/post-244.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/341_pets-memorial-garden-stones-flowers.webp" alt="寵物空間規劃 - 寵物紀念空間設計：溫柔道別的神聖場域" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物紀念空間設計：溫柔道別的神聖場域</h3>
+                    <p>寵物紀念空間需要溫柔而莊重的設計。本文介紹紀念花園、壁龕區、燭光區、紀念牆、噴泉裝置、植樹區，以及幫助飼主療癒的空間氛圍營造。</p>
+                </div>
+            </a>
+<a href="posts/post-243.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/286_pets-photostudio-outdoor-garden-backdrop-props.webp" alt="寵物空間規劃 - 寵物攝影棚空間設計：捕捉毛孩子最美瞬間" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物攝影棚空間設計：捕捉毛孩子最美瞬間</h3>
+                    <p>寵物攝影棚需要特殊的空間設計。本文介紹背景系統、燈光配置、安全地墊、道具收納、等候與梳化區、空調與通風，以及讓寵物放鬆的環境營造。</p>
+                </div>
+            </a>
+<a href="posts/post-242.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/231_pets-smart-kitchen-feeder-water-fountain.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物友善活動中心：遊戲區與休息區的空間規劃</h3>
+                    <p>遊戲區與休息區比例約 7:3，中間設緩衝走道，休息區做吸音處理，並保留至少兩個出口。</p>
+                </div>
+            </a>
+<a href="posts/post-241.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/275_pets-cafe-retail-products-treats-toys.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物友善商業空間：分區動線與氣味管理</h3>
+                    <p>把空間分成接待、活動、休息三區，動線避免交叉，並用獨立排風與可水洗材質控制氣味。</p>
+                </div>
+            </a>
+<a href="posts/post-240.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/371_pets-trainingschool-classroom-obedience-equipment.webp" alt="寵物空間規劃 - 寵物訓練學校空間設計：紀律與快樂的學習場" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物訓練學校空間設計：紀律與快樂的學習場</h3>
+                    <p>寵物訓練學校需要開闊且安全的空間。本文介紹室內訓練場、戶外活動區、障礙設施、觀眾區、收納空間、安全圍籬，以及不同訓練課程的空間需求。</p>
+                </div>
+            </a>
+<a href="posts/post-239.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/261_pets-grooming-salon-multiple-stations-tables.webp" alt="寵物空間規劃 - 寵物美容沙龍空間規劃：專業與舒適兼具" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物美容沙龍空間規劃：專業與舒適兼具</h3>
+                    <p>寵物美容沙龍需要專業的空間規劃。本文介紹洗澡區、吹毛區、修剪區、等候區、收納系統、通風除毛、防滑防水，以及美容師的工作動線。</p>
+                </div>
+            </a>
+<a href="posts/post-238.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/254_pets-hotel-bathroom-pet-washing-station.webp" alt="寵物空間規劃 - 寵物旅館空間規劃：給毛孩子一個安心的暫住家" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物旅館空間規劃：給毛孩子一個安心的暫住家</h3>
+                    <p>寵物旅館需要兼顧舒適與安全。本文介紹房型設計、通風除臭系統、安全圍籬、活動區規劃、清潔消毒、監控系統，以及不同寵物的空間需求差異。</p>
+                </div>
+            </a>
+<a href="posts/post-237.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/271_pets-cafe-interior-cat-climbing-coffee-bar.webp" alt="寵物空間規劃 - 寵物咖啡廳空間設計：營造人寵共樂的場域" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物咖啡廳空間設計：營造人寵共樂的場域</h3>
+                    <p>寵物咖啡廳是近年熱門業態。本文介紹動線規劃、貓咪/狗狗區域設計、安全防護、清潔消毒系統、座位與互動區、空氣品質，以及法規與衛生要求。</p>
+                </div>
+            </a>
+<a href="posts/post-236.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1146_pets-psychology-puzzlefeeder-plastic-wood-macro.webp" alt="寵物空間規劃 - 寵物空間預算規劃與DIY：小資族也能打造夢幻空間" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物空間預算規劃與DIY：小資族也能打造夢幻空間</h3>
+                    <p>打造寵物空間不需要花大錢。本文介紹預算分配原則、必備與可選項目、DIY寵物傢俱教學、二手與回收利用、省錢技巧，以及預算與品質的平衡。</p>
+                </div>
+            </a>
+<a href="posts/post-235.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1145_pets-psychology-enrichmenttoys-rubber-fabric-macro.webp" alt="寵物空間規劃 - 寵物安全閘門與空間分隔：靈活劃分家中區域" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物安全閘門與空間分隔：靈活劃分家中區域</h3>
+                    <p>安全閘門是多寵物與有幼兒家庭的必備。本文介紹閘門類型、安裝位置、材質選擇、美觀設計、臨時與永久方案，以及空間分隔的靈活運用。</p>
+                </div>
+            </a>
+<a href="posts/post-234.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1144_pets-psychology-calmingcollar-fabric-plastic-macro.webp" alt="寵物空間規劃 - 中島廚房的寵物區：現代廚房的寵物整合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>中島廚房的寵物區：現代廚房的寵物整合</h3>
+                    <p>中島是現代廚房的核心，也能成為寵物的小天地。本文介紹中島下方寵物窩、抽屜式餵食站、收納整合、防潑濺設計，以及與廚房動線的配合。</p>
+                </div>
+            </a>
+<a href="posts/post-233.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/106_pet-guinea-pig-eating-carrot-cage.webp" alt="寵物空間規劃 - 電視牆整合寵物空間：娛樂與陪伴的結合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>電視牆整合寵物空間：娛樂與陪伴的結合</h3>
+                    <p>電視牆是客廳核心，也能整合寵物空間。本文介紹電視牆貓跳台、櫃體貓窩、隱藏式貓通道、電線管理、防抓保護，以及美觀與功能的平衡。</p>
+                </div>
+            </a>
+<a href="posts/post-232.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1142_pets-psychology-anxietyvest-fabric-plastic-macro.webp" alt="寵物空間規劃 - 窗邊寵物觀景台設計：給毛孩子一個風景窗" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>窗邊寵物觀景台設計：給毛孩子一個風景窗</h3>
+                    <p>寵物最愛坐在窗邊看風景。本文介紹窗邊貓窩、吸盤式吊床、窗台加寬、安全防護、貓咪電視（魚缸/鳥籠），以及窗邊空間的多功能利用。</p>
+                </div>
+            </a>
+<a href="posts/post-231.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/1141_pets-psychology-calmingdiffuser-plastic-electronic-macro.webp" alt="寵物空間規劃 - 挑高住宅寵物垂直空間：把高度變成優勢" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>挑高住宅寵物垂直空間：把高度變成優勢</h3>
+                    <p>挑高住宅是貓咪的天堂。本文介紹垂直空間的最大化利用、多層次貓走道、吊橋設計、樓中樓貓窩、高空觀景台，以及安全防護設計。</p>
+                </div>
+            </a>
+<a href="posts/post-230.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/238_pets-smart-livingroom-toy-ball-launcher.webp" alt="寵物空間規劃 - 租屋族寵物空間規劃：不釘牆也能打造舒適家園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>租屋族寵物空間規劃：不釘牆也能打造舒適家園</h3>
+                    <p>租屋不能釘牆？一樣可以打造寵物友善空間。本文介紹免釘貓跳台、移動式傢俱、吸盤式貓走道、無痕收納、臨時隔間，以及退租時的恢復原狀技巧。</p>
+                </div>
+            </a>
+<a href="posts/post-229.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/89_pet-space-living-room-cat-climbing-wall-hammock.webp" alt="寵物空間規劃 - 工業風寵物空間設計：粗獷與個性的寵物樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>工業風寵物空間設計：粗獷與個性的寵物樂園</h3>
+                    <p>工業風的粗獷美學與寵物空間意外合拍。本文介紹工業風的金屬與水泥元素、管線設計、開放式收納、復古燈具、耐磨地板，以及寵物設施的工業風改造。</p>
+                </div>
+            </a>
+<a href="posts/post-228.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/74_pet-interior-midcentury-feeding-station-kitchen.webp" alt="寵物空間規劃 - 北歐風寵物空間設計：簡約與溫馨的完美結合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>北歐風寵物空間設計：簡約與溫馨的完美結合</h3>
+                    <p>北歐風的簡約美學也能融入寵物空間。本文介紹北歐風的色彩搭配、木質傢俱、收納哲學、燈光設計、質感選擇，以及寵物設施的隱藏與整合。</p>
+                </div>
+            </a>
+<a href="posts/post-227.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/241_pets-eco-livingroom-reclaimed-wood-organic.webp" alt="寵物空間規劃 - 環保寵物友善空間設計：綠色生活從家開始" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>環保寵物友善空間設計：綠色生活從家開始</h3>
+                    <p>愛寵物也愛地球。本文介紹環保材質選擇、節水設計、廚餘堆肥、再生傢俱、無毒塗料、永續清潔產品，以及寵物廢棄物的環保處理。</p>
+                </div>
+            </a>
+<a href="posts/post-226.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/332_pets-skiresort-indoor-warmup-dogbeds-heating.webp" alt="寵物空間規劃 - 智慧寵物空間設計：科技改變寵物生活" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>智慧寵物空間設計：科技改變寵物生活</h3>
+                    <p>智慧科技讓寵物照護更輕鬆。本文介紹自動餵食器、智慧貓砂盆、寵物監視器、互動玩具、溫濕度控制、寵物門，以及智慧設備的整合與隱私考量。</p>
+                </div>
+            </a>
+<a href="posts/post-225.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/104_pet-rabbit-agility-course-jumping.webp" alt="寵物空間規劃 - 夏季寵物降溫空間設計：對抗酷暑的清涼綠洲" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>夏季寵物降溫空間設計：對抗酷暑的清涼綠洲</h3>
+                    <p>夏天高溫對寵物是嚴峻考驗。本文介紹室內降溫、涼感床墊、遮陽設計、噴霧降溫、飲水增加、地板材質選擇，以及避免熱傷害的空間策略。</p>
+                </div>
+            </a>
+<a href="posts/post-224.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/148_pet-outdoor-dog-kayaking-river-canyon.webp" alt="寵物空間規劃 - 冬季寵物保暖空間設計：對抗寒冬的溫暖堡壘" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>冬季寵物保暖空間設計：對抗寒冬的溫暖堡壘</h3>
+                    <p>冬天寵物需要特別的保暖空間。本文介紹加熱床墊、保暖窩、室內溫度控制、防風區、衣物收納、外出保暖裝備，以及短毛與高齡寵物的特別需求。</p>
+                </div>
+            </a>
+<a href="posts/post-223.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/167_pets-tiny-balcony-pet-oasis-garden.webp" alt="寵物空間規劃 - 寵物泳池與戲水區設計：夏天的清涼樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物泳池與戲水區設計：夏天的清涼樂園</h3>
+                    <p>夏天寵物也需要戲水降溫。本文介紹寵物泳池類型、安全圍籬、入水坡道、防滑設計、戲水玩具、日曬防護，以及清潔維護。</p>
+                </div>
+            </a>
+<a href="posts/post-222.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/161_pets-studio-apartment-multifunctional-furniture.webp" alt="寵物空間規劃 - 後院狗狗遊樂區設計：放電與娛樂的天堂" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>後院狗狗遊樂區設計：放電與娛樂的天堂</h3>
+                    <p>後院可以變成狗狗的終極遊樂場。本文介紹敏捷設施、挖掘坑、遮陽區、戲水池、嗅聞遊戲區、安全圍籬，以及不同品種的活動需求考量。</p>
+                </div>
+            </a>
+<a href="posts/post-221.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/127_pet-holiday-st-patrick-dog-green-hat-clover.webp" alt="寵物空間規劃 - 花園寵物友善戶外空間設計：安全的遊樂場" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>花園寵物友善戶外空間設計：安全的遊樂場</h3>
+                    <p>花園是寵物的天然遊樂場。本文介紹圍籬安全、無毒植物選擇、挖掘區設計、遮陽休息區、戲水設施、糞便處理站，以及防逃脫設計。</p>
+                </div>
+            </a>
+<a href="posts/post-220.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/274_pets-catcafe-multiple-houses-shelves-hiding.webp" alt="寵物空間規劃 - 寵物睡眠區域規劃：給毛孩子一個好夢" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物睡眠區域規劃：給毛孩子一個好夢</h3>
+                    <p>好的睡眠對寵物健康至關重要。本文介紹睡眠區位置選擇、寵物床類型、材質選擇、溫度控制、安全感營造，以及多寵物的睡眠區分配。</p>
+                </div>
+            </a>
+<a href="posts/post-219.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/323_pets-waterpark-shower-stations-drying-area.webp" alt="寵物空間規劃 - 寵物餐廚空間設計：餵食與收納的完美整合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物餐廚空間設計：餵食與收納的完美整合</h3>
+                    <p>寵物的餐廚空間需要美觀與實用兼具。本文介紹餵食站設計、食品儲存櫃、碗架選擇、防潑濺設計、智慧餵食器整合，以及多寵物的餵食區隔離。</p>
+                </div>
+            </a>
+<a href="posts/post-218.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/79_pet-interior-luxury-dog-washing-bathroom.webp" alt="寵物空間規劃 - 寵物友善浴室設計：洗澡與護理的專屬空間" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物友善浴室設計：洗澡與護理的專屬空間</h3>
+                    <p>寵物浴室是許多家庭的夢幻設施。本文介紹寵物浴缸尺寸、水溫控制、防滑設計、收納整合、吹毛區、除水漬設計，以及與人用浴室的整合方案。</p>
+                </div>
+            </a>
+<a href="posts/post-217.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/174_pets-multipet-entryway-organization-supplies.webp" alt="寵物空間規劃 - 寵物用品收納系統設計：告別雜亂" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物用品收納系統設計：告別雜亂</h3>
+                    <p>寵物用品越買越多，收納成為挑戰。 核心原則是垂直空間最大化、多功能傢俱整合、安全設計優先，以及依寵物習性規劃動線。</p>
+                </div>
+            </a>
+<a href="posts/post-216.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/176_pets-multipet-playroom-toy-organization.webp" alt="寵物空間規劃 - 寵物玩具收納與遊戲區設計：整潔又有趣" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>寵物玩具收納與遊戲區設計：整潔又有趣</h3>
+                    <p>寵物玩具散落一地？本文介紹玩具收納系統、遊戲區規劃、旋轉玩具機制、益智玩具安排、DIY玩具收納，以及讓寵物自己取玩具的設計。</p>
+                </div>
+            </a>
+<a href="posts/post-215.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/90_pet-space-mudroom-pet-cleaning-entryway.webp" alt="寵物空間規劃 - 幼犬幼貓安全空間規劃：寶寶級的防護設計" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>幼犬幼貓安全空間規劃：寶寶級的防護設計</h3>
+                    <p>幼犬幼貓像嬰兒一樣需要安全防護。本文介紹電線保護、有毒植物移除、小物品收納、安全閘門、化學品上鎖、窗戶防護，以及探索區的安全設計。</p>
+                </div>
+            </a>
+<a href="posts/post-214.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/121_pet-holiday-christmas-dog-sweater-tree.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>高齡寵物友善空間改造：讓老寵物行動自如</h3>
+                    <p>高齡寵物需要特別的空間改造。本文介紹防滑地板、樓梯坡道、低矮傢俱、加熱床墊、夜燈配置、容易進出的貓砂盆，以及關節友好的空間設計。</p>
+                </div>
+            </a>
+<a href="posts/post-213.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/82_pet-space-cat-dog-shared-multilevel-furniture.webp" alt="寵物空間規劃 - 貓狗共處空間設計：打造和諧的跨物種家庭" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>貓狗共處空間設計：打造和諧的跨物種家庭</h3>
+                    <p>貓狗共處需要空間上的巧妙安排。</p>
+                </div>
+            </a>
+<a href="posts/post-212.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/83_pet-space-home-office-under-desk-dog-bed.webp" alt="寵物空間規劃 - 多狗家庭空間規劃：和平共處的空間魔法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>多狗家庭空間規劃：和平共處的空間魔法</h3>
+                    <p>多狗家庭需要精心的空間規劃。本文介紹進食區隔離、睡眠區分配、玩具資源管理、戶外空間利用、品種差異考量，以及狗狗衝突的空間解決方案。</p>
+                </div>
+            </a>
+<a href="posts/post-211.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/172_pets-multipet-resting-zones-living-room.webp" alt="寵物空間規劃 - 多貓家庭空間規劃：讓每隻貓都有自己的領域" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>多貓家庭空間規劃：讓每隻貓都有自己的領域</h3>
+                    <p>多貓家庭的空間規劃是一門藝術。本文介紹資源分配原則、垂直領域劃分、貓砂盆數量與位置、進食區隔離、躲藏空間設計，以及貓咪衝突預防。</p>
+                </div>
+            </a>
+<a href="posts/post-210.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/126_pet-holiday-valentine-cat-heart-glasses-roses.webp" alt="寵物空間規劃 - 樓梯下的寵物空間利用：被忽略的黃金區域" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>樓梯下的寵物空間利用：被忽略的黃金區域</h3>
+                    <p>樓梯下的空間常常被拿來堆雜物，其實是絕佳的寵物空間。</p>
+                </div>
+            </a>
+<a href="posts/post-209.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/163_pets-small-bathroom-pet-washing-corner.webp" alt="寵物空間規劃 - 隱藏式貓砂盆設計：讓貓如廁區消失於無形" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>隱藏式貓砂盆設計：讓貓如廁區消失於無形</h3>
+                    <p>貓砂盆是貓咪家庭最頭痛的美觀問題。本文介紹隱藏式貓砂盆的各種方案：傢俱整合、櫃體隱藏、通風設計、除臭系統、清潔便利性，以及擺放位置選擇。</p>
+                </div>
+            </a>
+<a href="posts/post-208.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="寵物空間規劃 - 洗衣間寵物洗澡區規劃：一機多用的空間魔法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>洗衣間寵物洗澡區規劃：一機多用的空間魔法</h3>
+                    <p>洗衣間是最適合做寵物洗澡區的空間。本文介紹寵物浴缸選擇、水電配置、收納整合、吹毛區設計、防滑與排水，以及與洗衣機的空間安排。</p>
+                </div>
+            </a>
+<a href="posts/post-207.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/90_pet-space-mudroom-pet-cleaning-entryway.webp" alt="寵物空間規劃 - 玄關寵物清潔站設計：進門第一步的整潔把關" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>玄關寵物清潔站設計：進門第一步的整潔把關</h3>
+                    <p>遛狗回來滿腳泥？玄關寵物清潔站是必備設計。本文介紹洗腳區、擦腳墊、牽繩收納、外出用品整理、除塵除味，以及與玄關整體風格的整合。</p>
+                </div>
+            </a>
+<a href="posts/post-206.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/83_pet-space-home-office-under-desk-dog-bed.webp" alt="寵物空間規劃 - 居家辦公室寵物友善空間設計：工作與陪伴兼得" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>居家辦公室寵物友善空間設計：工作與陪伴兼得</h3>
+                    <p>在家工作又想陪伴毛孩子？本文介紹居家辦公室的寵物友善設計：桌下寵物窩、電線管理、防抓保護、噪音控制、互動玩具安排，以及工作與陪伴的平衡技巧。</p>
+                </div>
+            </a>
+<a href="posts/post-205.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/254_pets-hotel-bathroom-pet-washing-station.webp" alt="寵物空間規劃 - 陽台貓樂園Catio設計：安全的戶外貓咪空間" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>陽台貓樂園Catio設計：安全的戶外貓咪空間</h3>
+                    <p>想讓貓咪享受戶外新鮮空氣又怕危險？Catio（貓咪陽台）是最佳解。</p>
+                </div>
+            </a>
+<a href="posts/post-204.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/381_pets-retailstore-food-bags-shelf-macro.webp" alt="寵物空間規劃 - 客廳貓牆與攀爬系統設計：把整面牆變成貓咪樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>客廳貓牆與攀爬系統設計：把整面牆變成貓咪樂園</h3>
+                    <p>客廳貓牆是貓咪的終極遊樂場。本文介紹貓牆的規劃原則、組件選擇（層板、跳台、爬柱、吊床）、安全設計、與電視牆/書架整合，以及預算規劃。</p>
+                </div>
+            </a>
+<a href="posts/post-203.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/86_pet-space-bedroom-elevated-cat-walkway-walls.webp" alt="寵物空間規劃 - 臥室貓咪垂直走道設計：從地板到天花板的貓咪高速公路" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>臥室貓咪垂直走道設計：從地板到天花板的貓咪高速公路</h3>
+                    <p>貓咪喜歡居高臨下，臥室垂直走道是最佳解。本文介紹貓走道的材質選擇、安裝位置、安全間距、與臥室風格整合，以及DIY與訂製的比較。</p>
+                </div>
+            </a>
+<a href="posts/post-202.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/319_pets-restaurant-rooftop-dining-city-views.webp" alt="寵物空間規劃 - 開放式廚房寵物餵食區設計：美觀與實用兼具" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>開放式廚房寵物餵食區設計：美觀與實用兼具</h3>
+                    <p>開放式廚房的寵物餵食區怎麼設計才不突兀？本文介紹中島整合、抽屜式餵食站、收納櫃隱藏、防潑濺設計等創意方案。</p>
+                </div>
+            </a>
+<a href="posts/post-201.html" class="cat-card" data-category="寵物空間規劃">
+                <img src="images/182_pets-safety-staircase-gates-ramp-carpet.webp" alt="寵物空間規劃 - 小公寓寵物空間規劃完全指南：5坪也能擁有舒適生活" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-space'">寵物空間規劃</span>
+                    <h3>小公寓寵物空間規劃完全指南：5坪也能擁有舒適生活</h3>
+                    <p>小公寓也能養寵物？本文從垂直空間利用、多功能傢俱、收納整合到安全設計，完整教你在有限空間中為毛孩子打造舒適家園。</p>
+                </div>
+            </a>
+<a href="posts/post-200.html" class="cat-card" data-category="寵物健康">
+                <img src="images/331_pets-skiresort-dog-sledding-snow-trails.webp" alt="寵物健康 - 寵物遺囑與照護計畫：為毛孩子的未來著想" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物遺囑與照護計畫：為毛孩子的未來著想</h3>
+                    <p>你有想過如果自己發生意外，毛孩子誰來照顧？</p>
+                </div>
+            </a>
+<a href="posts/post-199.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>多貓家庭的和平共處完全指南</h3>
+                    <p>家裡養多隻貓咪，如何讓牠們和平相處？本文介紹多貓家庭的資源分配原則（貓砂盆、食物、水、窩、貓抓板）、新貓引進的漸進步驟、貓咪之間的關係類型、打架的識別與處理、貓咪壓力訊號、空間垂直利用，以及多貓家庭的清潔與健康管理。</p>
+                </div>
+            </a>
+<a href="posts/post-198.html" class="cat-card" data-category="寵物教育">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>領養寵物前的準備與評估完全指南</h3>
+                    <p>領養代替購買是溫暖的選擇，但需要充分準備。</p>
+                </div>
+            </a>
+<a href="posts/post-197.html" class="cat-card" data-category="戶外探險">
+                <img src="images/242_pets-eco-kitchen-compostable-bamboo-bowls.webp" alt="戶外探險 - 寵物旅行：帶貓狗出遠門的注意事項" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>寵物旅行：帶貓狗出遠門的注意事項</h3>
+                    <p>想帶毛孩子一起旅行？本文介紹寵物旅行的完整規劃：交通方式選擇（自駕、大眾運輸、航空）、住宿的寵物友善篩選、旅行必備物品清單、暈車與應激處理、目的地的寵物友善設施、旅行中的飲食與如廁安排，以及突發狀況的應變計畫。</p>
+                </div>
+            </a>
+<a href="posts/post-196.html" class="cat-card" data-category="寵物教育">
+                <img src="images/155_pet-space-home-office-under-desk-pet-corner.webp" alt="寵物教育 - 帶寵物搬家的完整準備與適應指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>帶寵物搬家的完整準備與適應指南</h3>
+                    <p>快速回答：搬家對寵物來說是巨大的壓力事件。</p>
+                </div>
+            </a>
+<a href="posts/post-195.html" class="cat-card" data-category="寵物健康">
+                <img src="images/115_pet-education-grooming-tools-technique.webp" alt="寵物健康 - 寵物過世後的悲傷處理與紀念方式" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物過世後的悲傷處理與紀念方式</h3>
+                    <p>失去毛孩子是難以承受的痛。</p>
+                </div>
+            </a>
+<a href="posts/post-194.html" class="cat-card" data-category="寵物健康">
+                <img src="images/45_american-shorthair-cat-butterfly-nose-garden.webp" alt="寵物健康 - 梅雨季居家除濕：寵物用品乾燥與空間通風" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>梅雨季居家除濕：寵物用品乾燥與空間通風</h3>
+                    <p>室內濕度維持 50～60%、每天開窗對流十五分鐘、睡墊準備兩套輪替，梅雨季也能保持乾爽。</p>
+                </div>
+            </a>
+<a href="posts/post-193.html" class="cat-card" data-category="節日寵物">
+                <img src="images/187_pets-safety-kitchen-petproof-trash-sealed-containers.webp" alt="節日寵物 - 過年期間寵物照護與安全須知" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>過年期間寵物照護與安全須知</h3>
+                    <p>快速回答：過年團圓時別忘了毛孩子的安全。</p>
+                </div>
+            </a>
+<a href="posts/post-192.html" class="cat-card" data-category="寵物健康">
+                <img src="images/85_pet-space-kitchen-feeding-station-dog-waiting.webp" alt="寵物健康 - 冬天寵物保暖與禦寒完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>冬天寵物保暖與禦寒完全指南</h3>
+                    <p>冬天低溫讓短毛與高齡寵物特別難受。</p>
+                </div>
+            </a>
+<a href="posts/post-191.html" class="cat-card" data-category="寵物健康">
+                <img src="images/154_pet-space-balcony-catio-multilevel-climbing.webp" alt="寵物健康 - 夏季居家降溫布置：涼感角落與通風動線" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>夏季居家降溫布置：涼感角落與通風動線</h3>
+                    <p>白天拉上西曬窗簾、早晚開窗對流、地板鋪涼感墊、並在動線上設置兩個飲水點，體感溫度會明顯下降。</p>
+                </div>
+            </a>
+<a href="posts/post-190.html" class="cat-card" data-category="寵物健康">
+                <img src="images/336_pets-skiresort-agility-course-snow-hurdles.webp" alt="寵物健康 - 寵物空氣清淨機選購指南：對抗毛髮與異味" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物空氣清淨機選購指南：對抗毛髮與異味</h3>
+                    <p>養寵物後室內空氣品質需要特別關注。</p>
+                </div>
+            </a>
+<a href="posts/post-189.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/151_pet-space-aerial-view-room-layout-zones.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓咪飲水器選擇與清潔完全指南</h3>
+                    <p>貓咪喜歡流動水，飲水器可以增加飲水量。</p>
+                </div>
+            </a>
+<a href="posts/post-188.html" class="cat-card" data-category="寵物教育">
+                <img src="images/188_pets-safety-livingroom-furniture-anchored-tv-strap.webp" alt="寵物教育 - 寵物運輸籃選購與使用完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物運輸籃選購與使用完全指南</h3>
+                    <p>帶寵物外出需要合適的運輸籃。</p>
+                </div>
+            </a>
+<a href="posts/post-187.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/120_pet-education-enrichment-toys-space.webp" alt="狗狗日記 - 狗狗玩具種類與安全選擇完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>狗狗玩具種類與安全選擇完全指南</h3>
+                    <p>玩具是狗狗的精神食糧，但不安全的玩具可能造成傷害。</p>
+                </div>
+            </a>
+<a href="posts/post-186.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓跳台選購與安裝完全指南</h3>
+                    <p>貓跳台是貓咪的遊樂園與觀景台。</p>
+                </div>
+            </a>
+<a href="posts/post-185.html" class="cat-card" data-category="寵物教育">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物自動餵食器推薦與使用完全指南</h3>
+                    <p>自動餵食器是忙碌飼主的好幫手。</p>
+                </div>
+            </a>
+<a href="posts/post-184.html" class="cat-card" data-category="寵物健康">
+                <img src="images/350_pets-memorial-walkway-stepping-stones.webp" alt="寵物健康 - 貓窩與狗窩選購原則與推薦" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓窩與狗窩選購原則與推薦</h3>
+                    <p>一個合適的窩讓寵物有安全感。</p>
+                </div>
+            </a>
+<a href="posts/post-183.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/72_pet-interior-luxury-dog-nook-under-staircase.webp" alt="狗狗日記 - 狗狗牽繩與胸背帶選擇完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>狗狗牽繩與胸背帶選擇完全指南</h3>
+                    <p>牽繩與胸背帶是遛狗必備，但款式百百種。</p>
+                </div>
+            </a>
+<a href="posts/post-182.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/1144_pets-psychology-calmingcollar-fabric-plastic-macro.webp" alt="貓咪物語 - 貓砂種類比較與選擇完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓砂種類比較與選擇完全指南</h3>
+                    <p>貓砂是貓咪家庭的必需品，種類繁多怎麼選？本文比較凝結砂、木屑砂、水晶砂、豆腐砂、紙砂的優缺點、粉塵、除臭力、腳感、價格、環保性，以及根據貓咪偏好與家庭需求的選擇建議。</p>
+                </div>
+            </a>
+<a href="posts/post-181.html" class="cat-card" data-category="寵物健康">
+                <img src="images/278_pets-cafe-puppy-playpen-soft-flooring.webp" alt="寵物健康 - 寵物保險值得買嗎？完整分析與選擇指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物保險值得買嗎？完整分析與選擇指南</h3>
+                    <p>本文分析寵物保險的優缺點、保障範圍、理賠流程、自付額與保費計算、不同方案比較、年齡與品種的影響，以及投保前的注意事項。</p>
+                </div>
+            </a>
+<a href="posts/post-180.html" class="cat-card" data-category="寵物健康">
+                <img src="images/316_pets-restaurant-kitchen-treat-baking-area.webp" alt="寵物健康 - 狗狗如廁後的清潔習慣與散步動線" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗如廁後的清潔習慣與散步動線</h3>
+                    <p>出門前先讓狗狗在固定區域如廁，回家前用濕紙巾擦拭肛周，並每週修剪該區域毛髮。</p>
+                </div>
+            </a>
+<a href="posts/post-179.html" class="cat-card" data-category="寵物健康">
+                <img src="images/81_pet-space-living-room-play-zone-child-puppy.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗刷牙練習：從抗拒到配合的步驟拆解</h3>
+                    <p>先讓狗狗習慣被觸碰嘴部，再導入指套，最後才用牙刷。每個階段都要配零食，一次只前進一小步。</p>
+                </div>
+            </a>
+<a href="posts/post-178.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/392_pets-gym-agility-hurdles-colorful-bars-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓咪眼睛護理與常見眼部問題</h3>
+                    <p>快速回答：貓咪眼睛是健康的窗口。</p>
+                </div>
+            </a>
+<a href="posts/post-177.html" class="cat-card" data-category="寵物教育">
+                <img src="images/pet_vet_exam_dog.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物耳朵清潔正確方法與常見問題</h3>
+                    <p>本文將深入探討寵物耳朵清潔正確方法與常見問題的相關知識，為飼主提供實用建議。</p>
+                </div>
+            </a>
+<a href="posts/post-176.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/144_pet-outdoor-dog-swimming-mountain-lake.webp" alt="狗狗日記 - 狗狗毛髮護理與美容完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>狗狗毛髮護理與美容完全指南</h3>
+                    <p>狗狗毛髮健康反映整體健康狀態。</p>
+                </div>
+            </a>
+<a href="posts/post-175.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓咪毛髮護理與梳毛技巧完全指南</h3>
+                    <p>定期梳毛不僅減少掉毛，還能促進皮毛健康。</p>
+                </div>
+            </a>
+<a href="posts/post-174.html" class="cat-card" data-category="寵物教育">
+                <img src="images/151_pet-space-aerial-view-room-layout-zones.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物指甲修剪完全指南：狗狗與貓咪</h3>
+                    <p>寵物指甲過長會影響行走甚至導致變形。</p>
+                </div>
+            </a>
+<a href="posts/post-173.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/177_pets-multipet-kitchen-food-storage-separate.webp" alt="狗狗日記 - 狗狗洗澡頻率與正確方法完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>狗狗洗澡頻率與正確方法完全指南</h3>
+                    <p>狗狗多久洗一次澡才合適？本文介紹不同品種與皮毛狀況的洗澡頻率、狗狗專用洗毛精選擇、正確洗澡步驟、耳朵與眼睛保護、吹乾與毛髮護理，以及皮毛敏感狗狗的特別注意事項。</p>
+                </div>
+            </a>
+<a href="posts/post-172.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>貓咪洗澡正確步驟與讓貓咪不掙扎的技巧</h3>
+                    <p>多數貓咪怕水，洗澡像打仗。</p>
+                </div>
+            </a>
+<a href="posts/post-171.html" class="cat-card" data-category="寵物健康">
+                <img src="images/212_pets-outdoor-garden-petfriendly-plants-digging-area.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡犬健康管理與照護完全指南</h3>
+                    <p>快速回答：狗狗變老後行動變慢、白髮增多。</p>
+                </div>
+            </a>
+<a href="posts/post-170.html" class="cat-card" data-category="寵物健康">
+                <img src="images/1150_pets-psychology-targetstick-plastic-metal-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡貓照護與生活品質提升完全指南</h3>
+                    <p>快速回答：貓咪進入高齡後需要更多關愛。</p>
+                </div>
+            </a>
+<a href="posts/post-169.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>幼貓餵養與照護完全指南：從斷奶到成年</h3>
+                    <p>幼貓的成長速度驚人，每個階段都有不同需求。</p>
+                </div>
+            </a>
+<a href="posts/post-168.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/271_pets-cafe-interior-cat-climbing-coffee-bar.webp" alt="狗狗日記 - 幼犬到家第一週的照護與訓練指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>幼犬到家第一週的照護與訓練指南</h3>
+                    <p>快速回答：幼犬剛到家的第一週是關鍵適應期。</p>
+                </div>
+            </a>
+<a href="posts/post-167.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/46_british-shorthair-cat-autumn-maple-leaves.webp" alt="狗狗日記 - 新手養狗入門指南：你需要知道的一切" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>新手養狗入門指南：你需要知道的一切</h3>
+                    <p>準備迎接狗狗回家？本文介紹養狗前的評估（時間、空間、經濟）、用品準備清單、幼犬與成犬的差異、第一天的安排、基本訓練啟動，以及新手常見錯誤避免。</p>
+                </div>
+            </a>
+<a href="posts/post-166.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/176_pets-multipet-playroom-toy-organization.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>新手養貓完全指南：從準備到適應的第一個月</h3>
+                    <p>快速回答：第一次養貓不知道從何開始？</p>
+                </div>
+            </a>
+<a href="posts/post-165.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>緬因貓個性與飼養完全指南</h3>
+                    <p>緬因貓是體型最大的家貓品種，被稱為「溫柔的巨人」。</p>
+                </div>
+            </a>
+<a href="posts/post-164.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/175_pets-multipet-bedroom-vertical-horizontal-spaces.webp" alt="狗狗日記 - 邊境牧羊犬訓練與運動完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>邊境牧羊犬訓練與運動完全指南</h3>
+                    <p>邊境牧羊犬是犬界智商冠軍，需要大量腦力與體力活動。</p>
+                </div>
+            </a>
+<a href="posts/post-163.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>暹羅貓個性與叫聲解讀完全指南</h3>
+                    <p>暹羅貓以藍色杏仁眼和「話多」著稱。</p>
+                </div>
+            </a>
+<a href="posts/post-162.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/279_pets-cafe-cat-wall-walkway-shelves-vertical.webp" alt="狗狗日記 - 貴賓犬智商與訓練完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>貴賓犬智商與訓練完全指南</h3>
+                    <p>貴賓犬是犬界智商排名第二的天才狗。</p>
+                </div>
+            </a>
+<a href="posts/post-161.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>波斯貓護理與美容完全指南</h3>
+                    <p>快速回答：波斯貓以優雅的長毛和扁臉聞名。</p>
+                </div>
+            </a>
+<a href="posts/post-160.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>哈士奇犬個性與運動需求完全指南</h3>
+                    <p>哈士奇以狼一般的外表和「二哈」的諧星性格著稱。</p>
+                </div>
+            </a>
+<a href="posts/post-159.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>橘貓的個性特點與有趣事實完全解析</h3>
+                    <p>「十隻橘貓九隻胖」是真的嗎？本文介紹橘貓的毛色遺傳（80%是公貓）、個性特點（親人、愛吃）、體重管理、常見迷思破解，以及橘貓成為網紅的原因。</p>
+                </div>
+            </a>
+<a href="posts/post-158.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/107_pet-french-bulldog-life-jacket-boat.webp" alt="狗狗日記 - 法國鬥牛犬健康與照護完全指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>法國鬥牛犬健康與照護完全指南</h3>
+                    <p>快速回答：法鬥以可愛的扁臉和大耳朵成為人氣犬種。</p>
+                </div>
+            </a>
+<a href="posts/post-157.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>布偶貓個性與飼養完全指南</h3>
+                    <p>布偶貓以藍色大眼睛和溫柔個性被稱為「仙女貓」。</p>
+                </div>
+            </a>
+<a href="posts/post-156.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>拉布拉多犬個性與訓練完全指南</h3>
+                    <p>快速回答：拉布拉多是全球最受歡迎的犬種之一。</p>
+                </div>
+            </a>
+<a href="posts/post-155.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>美國短毛貓健康與護理完全指南</h3>
+                    <p>美國短毛貓是體格強健、個性溫和的經典品種。</p>
+                </div>
+            </a>
+<a href="posts/post-154.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>柯基犬飼養指南：短腿狗的大秘密</h3>
+                    <p>柯基犬以短腿大屁股成為網紅狗。本文介紹柯基的兩個品種（彭布羅克與卡提根）、個性特點、運動需求、脊椎健康護理、減重管理，以及訓練要點。</p>
+                </div>
+            </a>
+<a href="posts/post-153.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>柴犬個性特點與訓練要點完全指南</h3>
+                    <p>柴犬以獨立、傲嬌的個性擄獲眾多粉絲。本文介紹柴犬的歷史淵源、個性特點、訓練挑戰與技巧、社交化重要性、美容護理，以及常見健康問題。</p>
+                </div>
+            </a>
+<a href="posts/post-152.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>英國短毛貓個性與照護完全指南</h3>
+                    <p>英國短毛貓以圓潤可愛的外表和溫和個性著稱。</p>
+                </div>
+            </a>
+<a href="posts/post-151.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>黃金獵犬個性特點與飼養完全指南</h3>
+                    <p>黃金獵犬是最受歡迎的家庭犬之一。本文介紹黃金獵犬的歷史、個性特點、運動需求、美容護理、常見健康問題，以及適合的家庭類型。</p>
+                </div>
+            </a>
+<a href="posts/post-150.html" class="cat-card" data-category="寵物健康">
+                <img src="images/134_pet-art-pixel-8bit-cat-retro-game.webp" alt="寵物健康 - 寵物飲食日誌實作：記錄、比對與調整的三步驟" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物飲食日誌實作：記錄、比對與調整的三步驟</h3>
+                    <p>每天記食材、份量與觀察三欄，七天整理一次，兩週做一次前後比對，調整時一次只改一項。</p>
+                </div>
+            </a>
+<a href="posts/post-149.html" class="cat-card" data-category="寵物健康">
+                <img src="images/273_pets-cafe-patio-petfriendly-seating-water.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡貓營養需求與餵食建議完全指南</h3>
+                    <p>貓咪進入高齡後營養需求會改變。</p>
+                </div>
+            </a>
+<a href="posts/post-148.html" class="cat-card" data-category="寵物健康">
+                <img src="images/114_pet-education-dog-training-hand-signals.webp" alt="寵物健康 - 狗狗體重管理飲食計畫與運動搭配指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗體重管理飲食計畫與運動搭配指南</h3>
+                    <p>狗狗減重不能只靠節食。</p>
+                </div>
+            </a>
+<a href="posts/post-147.html" class="cat-card" data-category="寵物教育">
+                <img src="images/151_pet-space-aerial-view-room-layout-zones.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物有機食品真偽辨識與選購指南</h3>
+                    <p>有機寵物食品標籤眼花撩亂，怎麼辨真偽？本文介紹有機認證標誌、成分標籤閱讀方法、有機飼料的優缺點、價格合理性判斷，以及避免被行銷話術誤導的要點。</p>
+                </div>
+            </a>
+<a href="posts/post-146.html" class="cat-card" data-category="寵物健康">
+                <img src="images/345_pets-memorial-tree-planting-benches.webp" alt="寵物健康 - 貓咪餐具位置與進食環境：提升用餐意願的空間布置" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪餐具位置與進食環境：提升用餐意願的空間布置</h3>
+                    <p>寬口淺盤、碗口與胸口同高、遠離貓砂與人流、並提供一個可觀察四周的位置，是提升用餐意願的四個做法。</p>
+                </div>
+            </a>
+<a href="posts/post-145.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗轉換飼料的漸進比例與觀察紀錄</h3>
+                    <p>以 1:3、1:1、3:1 三段過渡，每段兩天，第七天全換。觀察排便、食量與精神三個指標。</p>
+                </div>
+            </a>
+<a href="posts/post-144.html" class="cat-card" data-category="寵物健康">
+                <img src="images/349_pets-memorial-candle-lighting-wall.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物維生素與營養補充劑選擇指南</h3>
+                    <p>快速回答：寵物需要額外補充維生素嗎？</p>
+                </div>
+            </a>
+<a href="posts/post-143.html" class="cat-card" data-category="寵物健康">
+                <img src="images/160_pet-space-kids-bedroom-loft-bed-pet-play-area.webp" alt="寵物健康 - 貓咪多喝水的5個實用小技巧" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪多喝水的5個實用小技巧</h3>
+                    <p>貓咪喝水少容易引發泌尿問題。</p>
+                </div>
+            </a>
+<a href="posts/post-142.html" class="cat-card" data-category="寵物健康">
+                <img src="images/310_pets-boarding-laundry-facility-washers-dryers.webp" alt="寵物健康 - 狗狗食材輪替觀察法：用飲食日誌找出適合的組合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗食材輪替觀察法：用飲食日誌找出適合的組合</h3>
+                    <p>每天記錄食材、份量與排便狀況，一次只換一種蛋白質，觀察三天。有變化就退回前一組。</p>
+                </div>
+            </a>
+<a href="posts/post-141.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物零食健康選擇與餵食量控制指南</h3>
+                    <p>零食是訓練好幫手，但過量會導致體態過重。</p>
+                </div>
+            </a>
+<a href="posts/post-140.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪營養需求完全解析：肉食動物的飲食密碼</h3>
+                    <p>貓咪是專性肉食動物，營養需求與狗狗大不同。</p>
+                </div>
+            </a>
+<a href="posts/post-139.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗乾糧與濕糧選擇指南：哪個更適合？</h3>
+                    <p>乾糧方便、濕糧可口，該怎麼選？本文比較乾糧與濕糧的優缺點、營養差異、價格考量、適合的狗狗類型，以及乾濕混合餵食的方法與注意事項。</p>
+                </div>
+            </a>
+<a href="posts/post-138.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物生食飲食優缺點分析與安全餵食指南</h3>
+                    <p>生食飲食在寵物圈越來越流行，但爭議也不少。</p>
+                </div>
+            </a>
+<a href="posts/post-137.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪可以吃的人類食物安全清單</h3>
+                    <p>想給貓咪分享人類食物？本文整理貓咪可以安全食用的人類食物、適量餵食原則、需要避免的食物，以及如何用健康零食進行獎勵訓練。</p>
+                </div>
+            </a>
+<a href="posts/post-136.html" class="cat-card" data-category="寵物教育">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗飲食禁忌清單：這些食物絕對不能吃</h3>
+                    <p>快速回答：巧克力、葡萄、洋蔥對狗狗可能致命。</p>
+                </div>
+            </a>
+<a href="posts/post-135.html" class="cat-card" data-category="寵物教育">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗吠叫控制訓練：告別擾人噪音</h3>
+                    <p>狗狗過度吠叫影響鄰居關係。</p>
+                </div>
+            </a>
+<a href="posts/post-134.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪與新寵物和平共處：貓狗、多貓引導指南</h3>
+                    <p>家裡要添新成員？貓咪與新寵物的初次見面至關重要。</p>
+                </div>
+            </a>
+<a href="posts/post-133.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗定點如廁訓練完全指南：室內與室外</h3>
+                    <p>狗狗隨地大小便是新手飼主最頭痛的問題。</p>
+                </div>
+            </a>
+<a href="posts/post-132.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪怕生社交化訓練：從膽小到自信</h3>
+                    <p>貓咪見到陌生人就躲起來？本文介紹貓咪社交化的黃金期、漸進式接觸法、安全空間設置、獎勵聯想建立，以及如何幫助膽小貓咪建立對人的信任感。</p>
+                </div>
+            </a>
+<a href="posts/post-131.html" class="cat-card" data-category="寵物教育">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗不亂撲人訓練方法：熱情也要有禮貌</h3>
+                    <p>狗狗見人就撲既危險又失禮。本文介紹狗狗撲人行為的原因、轉身忽略法、坐下替代法、訪客訓練技巧，以及如何教狗狗用禮貌方式表達熱情。</p>
+                </div>
+            </a>
+<a href="posts/post-130.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪半夜吵鬧解決方案：讓你一夜好眠</h3>
+                    <p>貓咪凌晨跑酷、叫喚讓飼主睡眠不足。本文分析貓咪夜間活躍的原因、白天放電方法、睡前儀式建立、餵食時間調整，以及忽略與獎勵的行為矯正策略。</p>
+                </div>
+            </a>
+<a href="posts/post-129.html" class="cat-card" data-category="寵物教育">
+                <img src="images/165_pets-tiny-bedroom-overbed-cat-highway.webp" alt="狗狗術後裝置引流管恢復中，專業術後照護" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗召回訓練有效方法：一叫就回來的秘訣</h3>
+                    <p>狗狗放出去叫不回來是許多飼主的噩夢。本文介紹召回訓練的基礎建立、長線訓練法、高價值獎勵運用、干擾環境漸進訓練，以及常見錯誤避免。</p>
+                </div>
+            </a>
+<a href="posts/post-128.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪攻擊行為原因分析與應對處理指南</h3>
+                    <p>本文分析貓咪攻擊行為的類型與原因、攻擊前的身體語言訊號、安全應對方法，以及行為矯正方向。</p>
+                </div>
+            </a>
+<a href="posts/post-127.html" class="cat-card" data-category="寵物教育">
+                <img src="images/398_pets-gym-yogamat-dog-paw-texture-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗牽繩行走訓練：告別暴衝與拉扯</h3>
+                    <p>狗狗出門暴衝拉扯讓散步變成折磨。本文介紹牽繩與胸背帶選擇、停止行走法、獎勵行走法、變向訓練等技巧，幫助狗狗學會優雅地陪你散步。</p>
+                </div>
+            </a>
+<a href="posts/post-126.html" class="cat-card" data-category="寵物教育">
+                <img src="images/88_pet-space-laundry-room-pet-washing-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪使用貓抓板訓練方法與引導技巧</h3>
+                    <p>買了貓抓板貓咪卻不用？本文介紹貓抓板的材質選擇、擺放位置、貓薄荷吸引法、遊戲引導技巧，以及如何讓貓咪養成使用貓抓板的習慣。</p>
+                </div>
+            </a>
+<a href="posts/post-125.html" class="cat-card" data-category="寵物教育">
+                <img src="images/140_pet-art-ink-wash-chinese-cat-sumi-e.webp" alt="寵物教育 - 狗狗基礎指令訓練：坐下握手趴下完全教學" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗基礎指令訓練：坐下握手趴下完全教學</h3>
+                    <p>學會基礎指令是狗狗訓練的第一步。本文用圖文步驟教你訓練狗狗坐下、握手、趴下、等待，包含正向獎勵技巧、訓練時機與常見錯誤糾正。</p>
+                </div>
+            </a>
+<a href="posts/post-124.html" class="cat-card" data-category="寵物教育">
+                <img src="images/188_pets-safety-livingroom-furniture-anchored-tv-strap.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪亂尿原因分析與行為矯正完全指南</h3>
+                    <p>快速回答：貓咪突然不在貓砂盆如廁讓飼主崩潰。</p>
+                </div>
+            </a>
+<a href="posts/post-123.html" class="cat-card" data-category="寵物教育">
+                <img src="images/60_corgi-picnic-park-checkered-bandana.webp" alt="寵物教育 - 狗狗分離焦慮識別與改善訓練指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗分離焦慮識別與改善訓練指南</h3>
+                    <p>狗狗在家破壞物品、過度吠叫可能是分離焦慮。</p>
+                </div>
+            </a>
+<a href="posts/post-122.html" class="cat-card" data-category="寵物教育">
+                <img src="images/286_pets-photostudio-outdoor-garden-backdrop-props.webp" alt="寵物教育 - 貓咪亂抓沙發解決方法與貓抓板引導指南" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>貓咪亂抓沙發解決方法與貓抓板引導指南</h3>
+                    <p>貓咪抓沙發是天性，懲罰無效。本文介紹貓咪抓撓行為的原因、貓抓板的選擇與擺放、引導貓咪使用貓抓板的方法，以及保護傢俱的實用技巧。</p>
+                </div>
+            </a>
+<a href="posts/post-121.html" class="cat-card" data-category="寵物教育">
+                <img src="images/43_american-shorthair-tabby-cat-playing-yarn.webp" alt="寵物教育 - 幼犬籠內訓練完全指南：從抗拒到愛上籠子" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>幼犬籠內訓練完全指南：從抗拒到愛上籠子</h3>
+                    <p>籠內訓練不是懲罰，而是給狗狗一個安全的空間。本文介紹籠子選擇、訓練步驟、常見問題解決，以及如何讓幼犬自願進入籠子休息。</p>
+                </div>
+            </a>
+<a href="posts/post-120.html" class="cat-card" data-category="寵物健康">
+                <img src="images/261_pets-grooming-salon-multiple-stations-tables.webp" alt="寵物健康 - 貓咪臉部清潔與環境濕度：眼周、鼻周與下巴的日常整理" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪臉部清潔與環境濕度：眼周、鼻周與下巴的日常整理</h3>
+                    <p>用溫水沾濕純棉布，從眼周往外、鼻周往下、下巴由內往外輕擦，每天一次，擦完吸乾。</p>
+                </div>
+            </a>
+<a href="posts/post-119.html" class="cat-card" data-category="寵物健康">
+                <img src="images/262_pets-spa-bathing-jacuzzi-tub-dogs.webp" alt="寵物健康 - 狗狗指甲修剪正確方法與常見錯誤" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗指甲修剪正確方法與常見錯誤</h3>
+                    <p>狗狗指甲過長會影響行走甚至導致變形，但很多飼主不敢剪。本文介紹狗狗指甲結構、正確修剪步驟、出血處理方法，以及讓狗狗配合的小技巧。</p>
+                </div>
+            </a>
+<a href="posts/post-118.html" class="cat-card" data-category="寵物健康">
+                <img src="images/317_pets-restaurant-entrance-cleaning-water-bowls.webp" alt="寵物健康 - 寵物體態管理的日常做法：餵食量、零食與活動量" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物體態管理的日常做法：餵食量、零食與活動量</h3>
+                    <p>先量體重與体態評分，再把零食降到總熱量一成，最後每天增加兩次十分鐘活動。兩週檢視一次。</p>
+                </div>
+            </a>
+<a href="posts/post-117.html" class="cat-card" data-category="寵物健康">
+                <img src="images/245_pets-eco-bedroom-natural-fiber-nontoxic.webp" alt="寵物健康 - 貓咪換毛季的梳理節奏與居家毛髮管理" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪換毛季的梳理節奏與居家毛髮管理</h3>
+                    <p>短毛貓用橡膠梳、長毛貓用排梳加針梳，每天五分鐘，順毛梳到底。再搭配每天一次的空間吸塵。</p>
+                </div>
+            </a>
+<a href="posts/post-116.html" class="cat-card" data-category="寵物健康">
+                <img src="images/53_corgi-sunglasses-surfboard-beach.webp" alt="寵物健康 - 淺色狗狗的眼周毛髮整理：修剪、清潔與環境粉塵" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>淺色狗狗的眼周毛髮整理：修剪、清潔與環境粉塵</h3>
+                    <p>每天擦拭眼周、每月修剪眼周毛髮、減少環境粉塵，是維持淺色犬眼周清爽的三個關鍵。</p>
+                </div>
+            </a>
+<a href="posts/post-115.html" class="cat-card" data-category="寵物健康">
+                <img src="images/74_pet-interior-midcentury-feeding-station-kitchen.webp" alt="寵物健康 - 夏天帶寵物外出的時段選擇與降溫準備" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>夏天帶寵物外出的時段選擇與降溫準備</h3>
+                    <p>上午十點前、下午四點後出門，路線挑有遮蔭與水源的，隨身帶飲水、濕毛巾、涼感墊與摺疊碗。</p>
+                </div>
+            </a>
+<a href="posts/post-114.html" class="cat-card" data-category="寵物健康">
+                <img src="images/152_pet-space-kitchen-island-feeding-station.webp" alt="寵物健康 - 貓砂盆數量與位置規劃：多貓家庭的如廁環境設計" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓砂盆數量與位置規劃：多貓家庭的如廁環境設計</h3>
+                    <p>數量以貓咪數 + 1 為基準，尺寸至少是貓咪身長 1.5 倍，位置分散且遠離食碗，每天鏟兩次。</p>
+                </div>
+            </a>
+<a href="posts/post-113.html" class="cat-card" data-category="寵物健康">
+                <img src="images/181_pets-safety-kitchen-babygate-chemicals-storage.webp" alt="寵物健康 - 狗狗外出飲食管理：隨行備品與餵食紀律" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗外出飲食管理：隨行備品與餵食紀律</h3>
+                    <p>自備原本的飼料、固定飲水來源、零食不超過日常一成，是外出時最穩定的三個做法。</p>
+                </div>
+            </a>
+<a href="posts/post-112.html" class="cat-card" data-category="寵物健康">
+                <img src="images/244_pets-eco-bathroom-watersaving-greywater.webp" alt="寵物健康 - 寵物外出回家清潔流程：腳掌、毛髮與用品整理" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物外出回家清潔流程：腳掌、毛髮與用品整理</h3>
+                    <p>先擦腳、再梳毛、然後檢查耳朵與腹部、最後清洗牽繩與胸背帶。六個步驟十到十五分鐘完成。</p>
+                </div>
+            </a>
+<a href="posts/post-111.html" class="cat-card" data-category="寵物健康">
+                <img src="images/135_pet-art-ukiyoe-japanese-dog-wave.webp" alt="寵物健康 - 貓咪換季溫濕度管理：保暖、通風與睡窩位置" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪換季溫濕度管理：保暖、通風與睡窩位置</h3>
+                    <p>室溫 24～26 度、濕度 50～60%、睡窩避開出風口與地板冷點，是換季最舒服的組合。</p>
+                </div>
+            </a>
+<a href="posts/post-110.html" class="cat-card" data-category="寵物健康">
+                <img src="images/170_pets-compact-laundryroom-pet-supply-organization.webp" alt="寵物健康 - 狗狗潔牙玩具與飲水安排：日常清潔的實用組合" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗潔牙玩具與飲水安排：日常清潔的實用組合</h3>
+                    <p>潔牙玩具每天給、飲水保持流動、飼料與濕食交替。三者搭配能覆蓋大部分日常清潔需求。</p>
+                </div>
+            </a>
+<a href="posts/post-109.html" class="cat-card" data-category="寵物健康">
+                <img src="images/392_pets-gym-agility-hurdles-colorful-bars-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>多寵家庭的作息安排：新成員加入的第一個月</h3>
+                    <p>第一週完全隔離，第二週交換氣味與物品，第三週隔門共處，第四週短時間同房。每一步都以「雙方都放鬆」為前提。</p>
+                </div>
+            </a>
+<a href="posts/post-108.html" class="cat-card" data-category="寵物健康">
+                <img src="images/156_pet-space-mudroom-washing-station-leash-storage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪進食速度與飼料轉換節奏：減少狼吞虎嚥的餵食設計</h3>
+                    <p>把一餐拆成三到四次小份、使用慢食碗或藏食玩具、飯後半小時內不劇烈活動，是最有效的三個做法。</p>
+                </div>
+            </a>
+<a href="posts/post-107.html" class="cat-card" data-category="寵物健康">
+                <img src="images/pet_vet_exam_dog.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>垂耳狗狗的耳部日常整理：通風、乾燥與清潔</h3>
+                    <p>垂耳犬的耳部照護，八成功夫在乾燥：洗完澡掀耳通風十分鐘、每週翻開檢查一次、只清潔看得到的外側。</p>
+                </div>
+            </a>
+<a href="posts/post-106.html" class="cat-card" data-category="寵物健康">
+                <img src="images/128_pet-holiday-halloween-cat-witch-broom-moon.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>帶狗狗外出後的清潔巡檢：草叢、毛髮與環境檢查習慣</h3>
+                    <p>回家先擦腳掌、翻腹部、看耳朵、梳一次毛。五分鐘的巡檢，能擋掉大多數從草叢帶回來的困擾。</p>
+                </div>
+            </a>
+<a href="posts/post-105.html" class="cat-card" data-category="寵物健康">
+                <img src="images/128_pet-holiday-halloween-cat-witch-broom-moon.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>貓咪餵食節奏管理：定時定量與體態維持的生活安排</h3>
+                    <p>一天三到四餐、每餐固定份量、十分鐘內未吃完就收，是多數貓咪最穩定的節奏。搭配慢食碗效果更好。</p>
+                </div>
+            </a>
+<a href="posts/post-104.html" class="cat-card" data-category="寵物健康">
+                <img src="images/pet_vet_exam_cat.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡犬的行動友善居家：防滑、止滑與高低差改造</h3>
+                    <p>先處理地板止滑，再處理高低差，最後調整食器與睡窩高度。三件事做好，老狗狗的行動明顯輕鬆。</p>
+                </div>
+            </a>
+<a href="posts/post-103.html" class="cat-card" data-category="寵物健康">
+                <img src="images/pet_vet_exam_dog.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物換季居家清潔：毛髮、灰塵與布織品的整理節奏</h3>
+                    <p>每日刮一次地板毛、每週洗一次睡墊、每月清洗窗簾與布沙發套，環境清爽，毛孩自然少抓癢。</p>
+                </div>
+            </a>
+<a href="posts/post-102.html" class="cat-card" data-category="寵物健康">
+                <img src="images/pet_vet_exam_cat.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡貓的飲水環境規劃：讓貓咪願意多喝水的空間設計</h3>
+                    <p>貓咪不愛喝水，多半是位置與容器不對。三個以上水盆、遠離食物與貓砂、寬口淺盤加流動水，飲水量通常會明顯上升。</p>
+                </div>
+            </a>
+<a href="posts/post-101.html" class="cat-card" data-category="寵物健康">
+                <img src="images/110_pet-ferret-playing-toy-playpen.webp" alt="寵物健康 - 狗狗換季皮毛照護：梳毛、洗沐與居家濕度管理" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>狗狗換季皮毛照護：梳毛、洗沐與居家濕度管理</h3>
+                    <p>換季照護三件事：每天梳毛五分鐘、洗沐間隔拉長到三到四週、室內濕度維持在 50～60%。</p>
+                </div>
+            </a>
+<a href="posts/post-100.html" class="cat-card" data-category="寵物健康">
+                <img src="images/233_pets-smart-livingroom-camera-laser-toy.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>智慧寵物餵食器：科技改變寵物餵食方式</h3>
+                    <p>在現代家庭中，智慧寵物餵食器——科技改變寵物餵食方式已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-099.html" class="cat-card" data-category="寵物健康">
+                <img src="images/146_pet-outdoor-dog-beach-sunrise-running.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物安心休養角落：安靜、柔光與低干擾的空間布置</h3>
+                    <p>休養角落的三個條件：遠離主要動線、避免直射光、鋪上熟悉的布料。位置對了，毛孩自然願意長時間待著。</p>
+                </div>
+            </a>
+<a href="posts/post-098.html" class="cat-card" data-category="寵物健康">
+                <img src="images/pet_vet_exam_dog.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>寵物居家安全：每個房間的危險排查</h3>
+                    <p>在現代家庭中，寵物居家安全——每個房間危險排查已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-097.html" class="cat-card" data-category="寵物健康">
+                <img src="images/151_pet-space-aerial-view-room-layout-zones.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-health'">寵物健康</span>
+                    <h3>高齡寵物的居家改造：讓老寵物安享晚年</h3>
+                    <p>在現代家庭中，高齡寵物居家改造——讓老寵物安享晚年已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-096.html" class="cat-card" data-category="居家設計">
+                <img src="images/184_pets-safety-livingroom-nontoxic-plants-high-shelves.webp" alt="居家設計 - 玄關寵物站：進門處的寵物收納設計" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>玄關寵物站：進門處的寵物收納設計</h3>
+                    <p>在現代家庭中，玄關寵物站——進門處寵物收納設計已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-095.html" class="cat-card" data-category="居家設計">
+                <img src="images/158_pet-space-hidden-cat-door-bookshelf-secret-room.webp" alt="居家設計 - 隱藏式貓門：書架後的秘密空間" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>隱藏式貓門：書架後的秘密空間</h3>
+                    <p>在現代家庭中，隱藏式貓門——書架後秘密空間已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-094.html" class="cat-card" data-category="居家設計">
+                <img src="images/1150_pets-psychology-targetstick-plastic-metal-macro.webp" alt="居家設計 - 客廳貓牆：從地板到天花板的攀爬樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>客廳貓牆：從地板到天花板的攀爬樂園</h3>
+                    <p>在現代家庭中，客廳貓牆——從地板到天花板攀爬樂園已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-093.html" class="cat-card" data-category="居家設計">
+                <img src="images/154_pet-space-balcony-catio-multilevel-climbing.webp" alt="居家設計 - 陽台貓樂園：將小空間變成貓咪天堂" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>陽台貓樂園：將小空間變成貓咪天堂</h3>
+                    <p>在現代家庭中，陽台貓樂園——將小空間變成貓咪天堂已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-092.html" class="cat-card" data-category="居家設計">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="居家設計 - 臥室裡的貓咪通道：垂直空間的創意利用" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>臥室裡的貓咪通道：垂直空間的創意利用</h3>
+                    <p>在現代家庭中，臥室裡貓咪通道——垂直空間創意利用已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-091.html" class="cat-card" data-category="居家設計">
+                <img src="images/152_pet-space-kitchen-island-feeding-station.webp" alt="居家設計 - 寵物友善廚房：將餵食區融入室內設計" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='home-design'">居家設計</span>
+                    <h3>寵物友善廚房：將餵食區融入室內設計</h3>
+                    <p>在現代家庭中，寵物友善廚房——將餵食區融入室內設計已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-090.html" class="cat-card" data-category="戶外探險">
+                <img src="images/103_pet-parrot-shoulder-human-interaction.webp" alt="戶外探險 - 雪地森林的狗狗：冬季戶外探險" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>雪地森林的狗狗：冬季戶外探險</h3>
+                    <p>在現代家庭中，雪地森林狗狗——冬季戶外探險已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-089.html" class="cat-card" data-category="戶外探險">
+                <img src="images/148_pet-outdoor-dog-kayaking-river-canyon.webp" alt="戶外探險 - 獨木舟上的狗狗：水上冒險的樂趣" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>獨木舟上的狗狗：水上冒險的樂趣</h3>
+                    <p>在現代家庭中，獨木舟上狗狗——水上冒險樂趣已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-088.html" class="cat-card" data-category="戶外探險">
+                <img src="images/84_pet-space-balcony-catio-climbing-structure.webp" alt="戶外探險 - 海邊日出的狗狗：清晨的海灘漫步" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>海邊日出的狗狗：清晨的海灘漫步</h3>
+                    <p>在現代家庭中，海邊日出狗狗——清晨海灘漫步已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-087.html" class="cat-card" data-category="戶外探險">
+                <img src="images/143_pet-outdoor-dog-camping-tent-lakeside-stars.webp" alt="戶外探險 - 湖邊露營的狗狗：星空下的露營冒險" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>湖邊露營的狗狗：星空下的露營冒險</h3>
+                    <p>在現代家庭中，湖邊露營狗狗——星空下露營冒險已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-086.html" class="cat-card" data-category="戶外探險">
+                <img src="images/142_pet-outdoor-cat-exploring-forest-trail.webp" alt="戶外探險 - 森林探險的貓咪：帶貓咪走進大自然" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>森林探險的貓咪：帶貓咪走進大自然</h3>
+                    <p>在現代家庭中，森林探險貓咪——帶貓咪走進大自然已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-085.html" class="cat-card" data-category="戶外探險">
+                <img src="images/186_pets-safety-balcony-netting-secure-railing-catproof.webp" alt="戶外探險 - 登山的狗狗：帶著狗狗探索高山的樂趣" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">戶外探險</span>
+                    <h3>登山的狗狗：帶著狗狗探索高山的樂趣</h3>
+                    <p>在現代家庭中，登山狗狗——帶著狗狗探索高山樂趣已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-084.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/140_pet-art-ink-wash-chinese-cat-sumi-e.webp" alt="寵物藝術 - 水墨畫中的貓咪：東方藝術的禪意與寵物" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>水墨畫中的貓咪：東方藝術的禪意與寵物</h3>
+                    <p>在現代家庭中，水墨畫中貓咪——東方藝術禪意與寵物已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-083.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/134_pet-art-pixel-8bit-cat-retro-game.webp" alt="寵物藝術 - 像素藝術中的貓咪：復古遊戲風格的寵物畫像" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>像素藝術中的貓咪：復古遊戲風格的寵物畫像</h3>
+                    <p>在現代家庭中，像素藝術中貓咪——復古遊戲風格寵物畫像已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-082.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/135_pet-art-ukiyoe-japanese-dog-wave.webp" alt="寵物藝術 - 浮世繪中的狗狗：日本傳統藝術與寵物" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>浮世繪中的狗狗：日本傳統藝術與寵物</h3>
+                    <p>在現代家庭中，浮世繪中狗狗——日本傳統藝術與寵物已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-081.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/133_pet-art-pop-art-dog-warhol-style.webp" alt="寵物藝術 - 普普藝術風格的狗狗：安迪沃荷的寵物世界" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>普普藝術風格的狗狗：安迪沃荷的寵物世界</h3>
+                    <p>在現代家庭中，普普藝術風格狗狗——安迪沃荷寵物世界已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-080.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/132_pet-art-oil-painting-classical-cat.webp" alt="寵物藝術 - 古典油畫中的貓咪：當貓咪遇見文藝復興" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>古典油畫中的貓咪：當貓咪遇見文藝復興</h3>
+                    <p>在現代家庭中，古典油畫中貓咪——當貓咪遇見文藝復興已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-079.html" class="cat-card" data-category="寵物藝術">
+                <img src="images/131_pet-art-watercolor-golden-retriever.webp" alt="寵物藝術 - 水彩畫中的黃金獵犬：用藝術記錄寵物的美好" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-art'">寵物藝術</span>
+                    <h3>水彩畫中的黃金獵犬：用藝術記錄寵物的美好</h3>
+                    <p>在現代家庭中，水彩畫中黃金獵犬——用藝術記錄寵物美好已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-078.html" class="cat-card" data-category="節日寵物">
+                <img src="images/129_pet-holiday-new-year-dog-party-hat-confetti.webp" alt="節日寵物 - 新年派對的狗狗：如何和寵物迎接新年" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>新年派對的狗狗：如何和寵物迎接新年</h3>
+                    <p>在現代家庭中，新年派對狗狗——如何和寵物迎接新年已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-077.html" class="cat-card" data-category="節日寵物">
+                <img src="images/126_pet-holiday-valentine-cat-heart-glasses-roses.webp" alt="節日寵物 - 情人節的貓咪：用愛寵物度過情人節" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>情人節的貓咪：用愛寵物度過情人節</h3>
+                    <p>在現代家庭中，情人節貓咪——用愛寵物度過情人節已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-076.html" class="cat-card" data-category="節日寵物">
+                <img src="images/124_pet-holiday-thanksgiving-cat-pilgrim-hat.webp" alt="節日寵物 - 感恩節的貓咪：節日餐桌上的寵物安全" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>感恩節的貓咪：節日餐桌上的寵物安全</h3>
+                    <p>在現代家庭中，感恩節貓咪——節日餐桌上寵物安全已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-075.html" class="cat-card" data-category="節日寵物">
+                <img src="images/123_pet-holiday-halloween-dog-wizard-costume.webp" alt="節日寵物 - 萬聖節的狗狗巫師：節日服裝與安全" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>萬聖節的狗狗巫師：節日服裝與安全</h3>
+                    <p>在現代家庭中，萬聖節狗狗巫師——節日服裝與安全已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-074.html" class="cat-card" data-category="節日寵物">
+                <img src="images/122_pet-holiday-easter-cat-bunny-ears-eggs.webp" alt="節日寵物 - 復活節的貓咪：春天的節日與寵物安全" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>復活節的貓咪：春天的節日與寵物安全</h3>
+                    <p>在現代家庭中，復活節貓咪——春天節日與寵物安全已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-073.html" class="cat-card" data-category="節日寵物">
+                <img src="images/121_pet-holiday-christmas-dog-sweater-tree.webp" alt="節日寵物 - 聖誕節的狗狗：如何和寵物度過一個溫馨的聖誕節" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='outdoor-adventure'">節日寵物</span>
+                    <h3>聖誕節的狗狗：如何和寵物度過一個溫馨的聖誕節</h3>
+                    <p>在現代家庭中，聖誕節狗狗——如何和寵物度過一個溫馨聖誕節已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-072.html" class="cat-card" data-category="寵物教育">
+                <img src="images/159_pet-space-living-room-floor-ceiling-climbing-wall.webp" alt="寵物教育 - 帶寵物出遊的安全準備清單：行前檢查與隨行裝備" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>帶寵物出遊的安全準備清單：行前檢查與隨行裝備</h3>
+                    <p>行前檢查四件事：身分識別、牽繩扣具、飲水遮蔭、以及能安撫情緒的熟悉物品。這四項到位，九成的突發狀況都能從容處理。</p>
+                </div>
+            </a>
+<a href="posts/post-071.html" class="cat-card" data-category="寵物教育">
+                <img src="images/44_british-shorthair-lilac-cat-minimalist-interior.webp" alt="寵物教育 - 寵物美容工具與技巧：在家也能做的寵物SPA" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物美容工具與技巧：在家也能做的寵物SPA</h3>
+                    <p>在現代家庭中，寵物美容工具與技巧——在家也能做寵物SPA已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-070.html" class="cat-card" data-category="寵物教育">
+                <img src="images/141_pet-outdoor-dog-hiking-mountain-backpack.webp" alt="寵物教育 - 狗狗訓練手勢：與你的狗狗建立有效溝通" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>狗狗訓練手勢：與你的狗狗建立有效溝通</h3>
+                    <p>在現代家庭中，狗狗訓練手勢——與你狗狗建立有效溝通已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-069.html" class="cat-card" data-category="寵物教育">
+                <img src="images/143_pet-outdoor-dog-camping-tent-lakeside-stars.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>幼犬幼貓的社會化地圖：從家門口到公園的漸進練習</h3>
+                    <p>社會化的關鍵是「少量、多次、好結局」。四階段各走一週，每次十五分鐘，結尾一定给獎勵，比一次帶去熱鬧場合更有效。</p>
+                </div>
+            </a>
+<a href="posts/post-068.html" class="cat-card" data-category="寵物教育">
+                <img src="images/239_pets-smart-bathroom-grooming-drying-station.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物營養學：如何為你的寵物選擇合適的食物</h3>
+                    <p>在現代家庭中，寵物營養學——如何為你寵物選擇合適食物已經成為越來越多人關注的話題。</p>
+                </div>
+            </a>
+<a href="posts/post-067.html" class="cat-card" data-category="寵物教育">
+                <img src="images/136_pet-art-nouveau-mucha-cat-ornate.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-education'">寵物教育</span>
+                    <h3>寵物潔牙習慣養成：潔牙骨、玩具與每日刷牙的搭配</h3>
+                    <p>潔牙不是一次性任務，而是每天三分鐘的固定儀式。從紗布擦拭、潔牙玩具到專用牙刷，三個月大就能開始。</p>
+                </div>
+            </a>
+<a href="posts/post-066.html" class="cat-card" data-category="異寵世界">
+                <img src="images/106_pet-guinea-pig-eating-carrot-cage.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">異寵世界</span>
+                    <h3>吃胡蘿蔔的天竺鼠：小型哺乳動物的飲食智慧</h3>
+                    <p>在一個佈置溫馨的飼養籠中，一隻毛髮蓬鬆的天竺鼠正雙手捧著一根小胡蘿蔔，開心地啃食著。</p>
+                </div>
+            </a>
+<a href="posts/post-065.html" class="cat-card" data-category="異寵世界">
+                <img src="images/105_pet-bearded-dragon-basking-heat-lamp.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">異寵世界</span>
+                    <h3>加熱燈下的鬃獅蜥：爬蟲寵物的世界</h3>
+                    <p>在一個佈置精美的爬蟲飼養箱中，一隻鬃獅蜥安靜地趴在岩石上，享受著加熱燈發出的溫暖光線。</p>
+                </div>
+            </a>
+<a href="posts/post-064.html" class="cat-card" data-category="異寵世界">
+                <img src="images/104_pet-rabbit-agility-course-jumping.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">異寵世界</span>
+                    <h3> agility course的兔子：兔兔的運動天賦</h3>
+                    <p>在一個鋪著人工草皮的室內場地中，一隻白色的侏儒兔正在敏捷訓練場上飛快地奔跑。</p>
+                </div>
+            </a>
+<a href="posts/post-063.html" class="cat-card" data-category="異寵世界">
+                <img src="images/103_pet-parrot-shoulder-human-interaction.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">異寵世界</span>
+                    <h3>肩膀上的鸚鵡：鳥類寵物的智慧與情感</h3>
+                    <p>在一個溫馨的客廳裡，一隻色彩繽紛的金剛鸚鵡站在主人的肩膀上，用彎鉤狀的嘴巴輕輕梳理主人的頭髮，發出輕柔的咕嚕聲。</p>
+                </div>
+            </a>
+<a href="posts/post-062.html" class="cat-card" data-category="異寵世界">
+                <img src="images/102_pet-hedgehog-fairy-garden-miniature.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">異寵世界</span>
+                    <h3>精靈花園的刺蝟：另類寵物的魅力</h3>
+                    <p>在一個精心佈置的精靈花園迷你場景中，一隻非洲迷你刺蝟正好奇地探索著。</p>
+                </div>
+            </a>
+<a href="posts/post-061.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>學游泳的黃金獵犬幼犬：狗狗的第一堂游泳課</h3>
+                    <p>夏日的泳池邊，一隻黃金獵犬幼犬站在淺水區，前爪小心翼翼地拍著水面，眼神中既有好奇又有幾分緊張。</p>
+                </div>
+            </a>
+<a href="posts/post-060.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/60_corgi-picnic-park-checkered-bandana.webp" alt="狗狗日記 - 野餐公園的柯基：狗狗的社交派對" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>野餐公園的柯基：狗狗的社交派對</h3>
+                    <p>在一個陽光明媚的週末下午，公園的草地上鋪著一塊格紋野餐墊，旁邊放著一個藤編野餐籃，籃子裡裝滿了各種美食。</p>
+                </div>
+            </a>
+<a href="posts/post-059.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/59_corgi-astronaut-space-cosmic.webp" alt="狗狗日記 - 太空宇航員的柯基：狗狗的太空夢" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>太空宇航員的柯基：狗狗的太空夢</h3>
+                    <p>在浩瀚的星際空間中，一隻穿著迷你宇航服的柯基犬漂浮在失重狀態裡。</p>
+                </div>
+            </a>
+<a href="posts/post-058.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/58_corgi-bubble-bath-wooden-tub.webp" alt="狗狗日記 - 泡泡浴的柯基：狗狗的SPA時光" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>泡泡浴的柯基：狗狗的SPA時光</h3>
+                    <p>在一個溫馨的浴室裡，一隻柯基犬坐在木質浴缸中，周圍是豐富的泡泡。</p>
+                </div>
+            </a>
+<a href="posts/post-057.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/57_corgi-vintage-pickup-truck-road-trip.webp" alt="狗狗日記 - 復古皮卡的柯基：狗狗的公路旅行" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>復古皮卡的柯基：狗狗的公路旅行</h3>
+                    <p>一輛復古的棕色皮卡車行駛在鄉間小路上，車後座坐著一隻興奮的柯基犬。</p>
+                </div>
+            </a>
+<a href="posts/post-056.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/56_corgi-sunflower-field-summer.webp" alt="狗狗日記 - 向日葵田的柯基：狗狗與夏天的約定" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>向日葵田的柯基：狗狗與夏天的約定</h3>
+                    <p>七月的夏日，陽光燦爛，一片金黃色的向日葵田在微風中輕輕搖曳。</p>
+                </div>
+            </a>
+<a href="posts/post-055.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/55_corgi-yoga-stretch-morning-light.webp" alt="狗狗日記 - 晨光瑜伽的柯基：狗狗的晨練時光" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>晨光瑜伽的柯基：狗狗的晨練時光</h3>
+                    <p>清晨的陽光透過窗簾灑進房間，在地板上形成一片溫暖的光斑。</p>
+                </div>
+            </a>
+<a href="posts/post-054.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/54_corgi-puppy-giant-pumpkin-halloween.webp" alt="狗狗日記 - 巨型南瓜的柯基：狗狗的萬聖節派對" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>巨型南瓜的柯基：狗狗的萬聖節派對</h3>
+                    <p>十月的最後一天，萬聖節來臨。</p>
+                </div>
+            </a>
+<a href="posts/post-053.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/53_corgi-sunglasses-surfboard-beach.webp" alt="狗狗日記 - 沖浪板墨鏡的柯基：狗狗的海邊時尚" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>沖浪板墨鏡的柯基：狗狗的海邊時尚</h3>
+                    <p>夏日的海灘，陽光燦爛，海浪輕拍著沙岸。在這片熱鬧的海灘上，最引人注目的不是衝浪選手，而是一隻趴在衝浪板上、戴著一副酷炫墨鏡的柯基犬。</p>
+                </div>
+            </a>
+<a href="posts/post-052.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/52_corgi-herding-ducklings-meadow.webp" alt="狗狗日記 - 牧鴨的柯基：狗狗的工作本能" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>牧鴨的柯基：狗狗的工作本能</h3>
+                    <p>在一片翠綠的草地上，一隻柯基犬正低著頭、彎著腰，用一種熟練而堅定的姿態牧趕著一群毛茸茸的小鴨子。</p>
+                </div>
+            </a>
+<a href="posts/post-051.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/51_corgi-puppy-yellow-raincoat-puddle.webp" alt="狗狗日記 - 黃色雨衣的柯基幼犬：狗狗的雨天時尚" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>黃色雨衣的柯基幼犬：狗狗的雨天時尚</h3>
+                    <p>雨淅瀝瀝地下著，一個小小的身影出現在街道上——一隻柯基幼犬穿著一件亮黃色的雨衣，四隻小短腿在水坑中使勁跳躍，濺起無數水花。</p>
+                </div>
+            </a>
+<a href="posts/post-050.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/50_british-shorthair-cat-vintage-bookshelf-library.webp" alt="貓咪物語 - 複古書架圖書館的英短：貓咪與閱讀的不解之緣" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>複古書架圖書館的英短：貓咪與閱讀的不解之緣</h3>
+                    <p>在一間充滿書香氣息的複古圖書館裡，高大的木質書架從地板延伸到天花板，架上擺滿了各種各樣的書本。</p>
+                </div>
+            </a>
+<a href="posts/post-049.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>野花草原日落的美短：貓咪的戶外探險</h3>
+                    <p>夕陽西下，金色的陽光灑在一片野花草原上，把整個世界染成了溫暖的橙紅色。</p>
+                </div>
+            </a>
+<a href="posts/post-048.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/48_british-shorthair-cat-latte-cozy-cafe.webp" alt="貓咪物語 - 拿鐵咖啡廳的英短：貓咪咖啡廳的治愈魔法" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>拿鐵咖啡廳的英短：貓咪咖啡廳的治愈魔法</h3>
+                    <p>在一間溫馨的貓咪咖啡廳裡，木質的吧檯上擺著一杯剛出爐的拿鐵，奶泡上畫著一個可愛的貓咪圖案。</p>
+                </div>
+            </a>
+<a href="posts/post-047.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>紙箱辦公室的美短：貓咪的紙箱哲學</h3>
+                    <p>你剛拆完一個快遞，把空紙箱放在地上，轉身去拿剪刀。</p>
+                </div>
+            </a>
+<a href="posts/post-046.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/392_pets-gym-agility-hurdles-colorful-bars-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>秋楓中的英短：貓咪與季節的變化</h3>
+                    <p>深秋的公園，楓樹的葉子被秋霜染成了深紅和金黃。一隻英國短毛貓坐在落葉堆中，一身藍灰色的毛髮在暖色調的背景中顯得格外優雅。</p>
+                </div>
+            </a>
+<a href="posts/post-045.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/153_pet-space-bedroom-under-bed-den-cat-walkways.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>花園裡與蝴蝶親吻的美短：貓咪的好奇心</h3>
+                    <p>在一個陽光明媚的午後，一隻美國短毛貓坐在花園的草地上，鼻子幾乎貼到了一隻停在花朵上的蝴蝶。</p>
+                </div>
+            </a>
+<a href="posts/post-044.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/44_british-shorthair-lilac-cat-minimalist-interior.webp" alt="貓咪物語 - 極簡空間中的英短丁香貓：貓咪與室內設計" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>極簡空間中的英短丁香貓：貓咪與室內設計</h3>
+                    <p>在一個以白色和米色為基調的極簡風格房間中，一隻英國短毛丁香貓安靜地坐在窗邊。</p>
+                </div>
+            </a>
+<a href="posts/post-043.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/43_american-shorthair-tabby-cat-playing-yarn.webp" alt="貓咪物語 - 玩毛線的美短虎斑：貓咪的狩獵遊戲" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>玩毛線的美短虎斑：貓咪的狩獵遊戲</h3>
+                    <p>客廳的地板上，一團毛線球正在「自己」滾動——實際上，是一隻美國短毛虎斑貓正用爪子瘋狂地拍打它。</p>
+                </div>
+            </a>
+<a href="posts/post-042.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/pet_vet_exam_cat.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>金色眼睛的英短藍貓：貓咪的眼睛之謎</h3>
+                    <p>在柔和的燈光下，一隻英國短毛藍貓安靜地坐在那裡，一身藍灰色的濃密毛髮像天鵝絨一樣閃著微光。</p>
+                </div>
+            </a>
+<a href="posts/post-041.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/235_pets-smart-bedroom-bed-temperature-control.webp" alt="貓咪物語 - 陽光窗邊的美短：貓咪的日光浴哲學" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>陽光窗邊的美短：貓咪的日光浴哲學</h3>
+                    <p>午後的陽光透過紗簾灑進窗邊，在地板上形成了一片溫暖的光斑。</p>
+                </div>
+            </a>
+<a href="posts/post-040.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/40_柴犬_雨中撑伞.webp" alt="狗狗日記 - 雨中撐傘的柴犬：狗狗與雨天的故事" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>雨中撐傘的柴犬：狗狗與雨天的故事</h3>
+                    <p>淅瀝瀝的雨下了一整天。</p>
+                </div>
+            </a>
+<a href="posts/post-039.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/39_柴犬_洗衣篮里.webp" alt="狗狗日記 - 洗衣籃裡的柴犬：狗狗的躲藏遊戲" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>洗衣籃裡的柴犬：狗狗的躲藏遊戲</h3>
+                    <p>你打開洗衣機的蓋子，準備把衣服放進去，卻發現一隻柴犬蜷縮在洗衣籃裡，用一雙無辜的眼睛看著你，彷彿在說：「什麼？我在這裡很舒服啊。</p>
+                </div>
+            </a>
+<a href="posts/post-038.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>星空剪影的柴犬：與狗狗一起仰望星空</h3>
+                    <p>遠離城市的光污染，在一片開闊的草地上，銀河橫亙天際，無數星星在夜空中閃耀。</p>
+                </div>
+            </a>
+<a href="posts/post-037.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/37_柴犬_咖啡吧台.webp" alt="狗狗日記 - 咖啡吧台的柴犬：狗狗咖啡廳的興起" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>咖啡吧台的柴犬：狗狗咖啡廳的興起</h3>
+                    <p>在一間溫馨的咖啡廳裡，一隻柴犬站在吧台後面，前爪搭在檯面上，鼻子湊近一杯剛出爐的拿鐵，彷彿在認真地品評咖啡的香氣。</p>
+                </div>
+            </a>
+<a href="posts/post-036.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/36_柴犬_海边追浪.webp" alt="狗狗日記 - 海邊追浪的柴犬：狗狗的海邊假期" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>海邊追浪的柴犬：狗狗的海邊假期</h3>
+                    <p>湛藍的大海，金色的沙灘，白色的浪花。一隻柴犬站在海水與沙灘的交界處，看著一波又一波的浪花湧上來，又退下去。</p>
+                </div>
+            </a>
+<a href="posts/post-035.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/35_柴犬_樱花奔跑.webp" alt="狗狗日記 - 櫻花奔跑的柴犬：春天最治愈的畫面" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>櫻花奔跑的柴犬：春天最治愈的畫面</h3>
+                    <p>四月的京都，哲學之道的櫻花盛開，兩旁的櫻樹形成了一條粉紅色的隧道。</p>
+                </div>
+            </a>
+<a href="posts/post-034.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/34_柴犬_雪埋脑袋.webp" alt="狗狗日記 - 雪埋腦袋的柴犬：狗狗的冬日遊戲" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>雪埋腦袋的柴犬：狗狗的冬日遊戲</h3>
+                    <p>冬天的第一場雪終於來了。</p>
+                </div>
+            </a>
+<a href="posts/post-033.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/33_柴犬_复古摩托.webp" alt="狗狗日記 - 復古摩托上的柴犬：狗狗的冒險精神" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>復古摩托上的柴犬：狗狗的冒險精神</h3>
+                    <p>一輛復古的棕色摩托車停在路邊，一隻柴犬端坐在油箱上，戴著一副小小的護目鏡，耳朵被風吹得向後飄，眼神堅定而興奮，彷彿在說：「出發吧，夥計！」這個畫面既復古又熱血，讓人忍不住想起《逍遙騎士》中的經典場景——只不過主角從兩個牛仔變成了一隻柴犬。</p>
+                </div>
+            </a>
+<a href="posts/post-032.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/32_柴犬_红叶隧道.webp" alt="狗狗日記 - 紅葉隧道中的柴犬：秋天最浪漫的散步" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>紅葉隧道中的柴犬：秋天最浪漫的散步</h3>
+                    <p>十一月的京都，嵐山的紅葉進入了最佳觀賞期。</p>
+                </div>
+            </a>
+<a href="posts/post-031.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/402_pets-daycare-feeding-bowls-food-kibble-macro.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>紙箱探頭的柴犬：狗狗為什麼愛鑽紙箱？</h3>
+                    <p>說到紙箱，大多數人首先想到的是貓咪——畢竟「如果我適合，我就坐」是貓咪的經典名言。</p>
+                </div>
+            </a>
+<a href="posts/post-030.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/30_英短_镜面迷宫.webp" alt="貓咪物語 - 鏡面迷宮中的英短：貓咪能認出鏡中的自己嗎？" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>鏡面迷宮中的英短：貓咪能認出鏡中的自己嗎？</h3>
+                    <p>想像一下：一隻英國短毛貓走進一個由鏡子構成的迷宮，四面八方都是自己的影像。</p>
+                </div>
+            </a>
+<a href="posts/post-029.html" class="cat-card" data-category="狗狗日記">
+                <img src="images/29_英短_天窗仰拍.webp" alt="狗狗日記 - 天窗仰拍的柴犬：狗狗眼中的天空" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='dog-diary'">狗狗日記</span>
+                    <h3>天窗仰拍的柴犬：狗狗眼中的天空</h3>
+                    <p>在一個晴朗的午後，攝影師把相機放在天窗的底部，從下往上仰拍一隻趴在天窗上的柴犬。</p>
+                </div>
+            </a>
+<a href="posts/post-028.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/28_英短_棋盘格透视.webp" alt="貓咪物語 - 棋盤格透視中的英短：貓咪的空間感知能力" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>棋盤格透視中的英短：貓咪的空間感知能力</h3>
+                    <p>在一個黑白相間的棋盤格房間中，一隻英國短毛貓安靜地坐在透視線的交點上。</p>
+                </div>
+            </a>
+<a href="posts/post-027.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/27_英短_万花筒.webp" alt="貓咪物語 - 萬花筒中的英短：貓咪的視覺奇幻世界" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>萬花筒中的英短：貓咪的視覺奇幻世界</h3>
+                    <p>當你透過一個萬花筒看一隻英國短毛貓時，會看到什麼樣的畫面？無數個貓咪的影像在對稱的圖案中重複、旋轉、變形，創造出一場迷幻而美麗的視覺盛宴。</p>
+                </div>
+            </a>
+<a href="posts/post-026.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/26_英短_留声机喇叭.webp" alt="貓咪物語 - 留聲機喇叭中的英短：貓咪的音樂品味" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>留聲機喇叭中的英短：貓咪的音樂品味</h3>
+                    <p>在一個復古風格的客廳中，一台老式留聲機正在播放著舒緩的爵士樂。</p>
+                </div>
+            </a>
+<a href="posts/post-025.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/25_英短_水下仰视.webp" alt="貓咪物語 - 水下仰視的英短：貓咪其實愛喝水？" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>水下仰視的英短：貓咪其實愛喝水？</h3>
+                    <p>你有沒有想過，從水底下往上看一隻正在喝水的貓咪，會是什麼樣子？在一個特殊的拍攝裝置中，攝影師把相機放在一個透明的水槽底部，從水下仰視一隻英國短毛貓喝水的瞬間。</p>
+                </div>
+            </a>
+<a href="posts/post-024.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/24_英短_墙壁裂缝.webp" alt="貓咪物語 - 牆壁裂縫中的英短：貓咪的液體之謎" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>牆壁裂縫中的英短：貓咪的液體之謎</h3>
+                    <p>如果你養過貓，你一定見證過這樣的奇蹟：一個看起來遠比貓咪身體小的縫隙，貓咪卻能不可思議地鑽進去。</p>
+                </div>
+            </a>
+<a href="posts/post-023.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/23_英短_俯视书本.webp" alt="貓咪物語 - 俯視書本上的英短：貓咪與閱讀的慵懶午後" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>俯視書本上的英短：貓咪與閱讀的慵懶午後</h3>
+                    <p>一個安靜的午後，你坐在沙發上翻開一本期待已久的小說，正準備進入書中的世界。</p>
+                </div>
+            </a>
+<a href="posts/post-022.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/22_英短_毛线球迷宫.webp" alt="貓咪物語 - 毛線球迷宮中的英短：貓咪的狩獵本能" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>毛線球迷宮中的英短：貓咪的狩獵本能</h3>
+                    <p>客廳的地板上，一個用毛線搭建的迷宮錯綜複雜。</p>
+                </div>
+            </a>
+<a href="posts/post-021.html" class="cat-card" data-category="貓咪物語">
+                <img src="images/21_英短_钥匙孔视角.webp" alt="貓咪物語 - 鑰匙孔視角的英短：窺探貓咪的秘密世界" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='cat-story'">貓咪物語</span>
+                    <h3>鑰匙孔視角的英短：窺探貓咪的秘密世界</h3>
+                    <p>你有沒有試過從一個完全不同的角度觀察你的貓？比如，從門上的鑰匙孔看過去？在那個圓形的小視野中，一隻英國短毛貓正坐在房間中央，舔著爪子，完全不知道自己正在被窺視。</p>
+                </div>
+            </a>
+<a href="posts/post-020.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/20_居中_溪边鸭嘴兽.webp" alt="萌寵日常 - 溪邊的鴨嘴獸：大自然最古怪的發明" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>溪邊的鴨嘴獸：大自然最古怪的發明</h3>
+                    <p>在澳洲東部的一條清澈小溪中，一個奇怪的生物正在水中覓食。</p>
+                </div>
+            </a>
+<a href="posts/post-019.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/19_居中_树桩猫头鹰.webp" alt="萌寵日常 - 樹樁上的貓頭鷹：黑夜中的智慧象徵" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>樹樁上的貓頭鷹：黑夜中的智慧象徵</h3>
+                    <p>暮色降臨，森林漸漸安靜下來。在一個古老的樹樁上，一隻貓頭鷹安靜地棲息著，一雙又大又圓的眼睛在昏暗中閃爍著智慧的光芒。</p>
+                </div>
+            </a>
+<a href="posts/post-018.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/18_居中_蝴蝶小猪.webp" alt="萌寵日常 - 蝴蝶旁的小豬：農場動物的智慧與情感" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>蝴蝶旁的小豬：農場動物的智慧與情感</h3>
+                    <p>在一片翠綠的草地上，一隻粉紅色的小豬正好奇地望著停在鼻尖前的一隻蝴蝶。</p>
+                </div>
+            </a>
+<a href="posts/post-017.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/17_居中_晨雾小鹿.webp" alt="萌寵日常 - 晨霧中的小鹿：森林精靈的溫柔目光" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>晨霧中的小鹿：森林精靈的溫柔目光</h3>
+                    <p>清晨的森林被一層薄霧籠罩，陽光透過樹葉的縫隙灑下來，形成一道道金色的光柱。</p>
+                </div>
+            </a>
+<a href="posts/post-016.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/16_居中_树干考拉.webp" alt="萌寵日常 - 樹幹上的無尾熊：最會睡覺的動物" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>樹幹上的無尾熊：最會睡覺的動物</h3>
+                    <p>在澳洲東部的桉樹林中，一隻無尾熊緊緊抱著樹幹，眼睛緊閉，一動也不動。如果不是偶爾的呼吸起伏，你幾乎以為那是一個絨毛玩具。</p>
+                </div>
+            </a>
+<a href="posts/post-015.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/15_居中_沙滩海豹.webp" alt="萌寵日常 - 沙灘上的海豹：海洋與陸地之間的優雅舞者" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>沙灘上的海豹：海洋與陸地之間的優雅舞者</h3>
+                    <p>在一個陽光明媚的午後，一片寧靜的沙灘上，一隻斑海豹正懶洋洋地躺在溫暖的沙子上。</p>
+                </div>
+            </a>
+<a href="posts/post-014.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/14_居中_落叶刺猬.webp" alt="萌寵日常 - 落葉中的刺蝟：秋天裡的小刺球" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>落葉中的刺蝟：秋天裡的小刺球</h3>
+                    <p>秋風吹過，金黃色的楓葉鋪滿了森林的地面。在落葉深處，一個小小的身影正在蠕動——一隻刺蝟用尖尖的鼻子翻開落葉，尋找著藏在下面的昆蟲和漿果。</p>
+                </div>
+            </a>
+<a href="posts/post-013.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/13_居中_树枝树懒.webp" alt="萌寵日常 - 樹枝上的樹懶：慢，是一種生活哲學" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>樹枝上的樹懶：慢，是一種生活哲學</h3>
+                    <p>在中美洲和南美洲的熱帶雨林中，一隻三趾樹懶用長長的爪子鉤住樹枝，身體懸掛在半空中，眼睛半閉，一動也不動。</p>
+                </div>
+            </a>
+<a href="posts/post-012.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/12_居中_冰面企鹅.webp" alt="萌寵日常 - 冰面上的企鵝：南極紳士的生存智慧" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>冰面上的企鵝：南極紳士的生存智慧</h3>
+                    <p>南極的冬天，氣溫可以降到零下60°C，風速可以超過每小時200公里。</p>
+                </div>
+            </a>
+<a href="posts/post-011.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/11_居中_花海小羊.webp" alt="萌寵日常 - 花海中的小羊：治癒系動物的心理魔力" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>花海中的小羊：治癒系動物的心理魔力</h3>
+                    <p>在一片紫色的薰衣草花海中，一隻白色的小羊安靜地站著，陽光透過雲層灑在牠蓬鬆的毛髮上，周圍是隨風搖曳的花穗。</p>
+                </div>
+            </a>
+<a href="posts/post-010.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/10_鱼缸倒影蓝猫.webp" alt="萌寵日常 - 魚缸倒影中的藍貓：當貓咪遇見另一個自己" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>魚缸倒影中的藍貓：當貓咪遇見另一個自己</h3>
+                    <p>客廳的角落，一個大型魚缸安靜地佇立著，金魚在翠綠的水草間悠遊。一隻英國短毛藍貓跳到魚缸旁的櫃子上，把前爪搭在缸壁上，鼻子幾乎貼到了玻璃。</p>
+                </div>
+            </a>
+<a href="posts/post-009.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/09_雪中小狐狸.webp" alt="萌寵日常 - 雪地中的小狐狸：北國精靈的生存傳奇" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>雪地中的小狐狸：北國精靈的生存傳奇</h3>
+                    <p>冬日的北海道，積雪覆蓋了整個森林，世界變成了一片純白。就在這片寂靜中，一團橘紅色的身影突然出現——一隻小狐狸踏著積雪，緩緩走來。</p>
+                </div>
+            </a>
+<a href="posts/post-008.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/08_草莓田豚鼠.webp" alt="萌寵日常 - 草莓田中的天竺鼠：舌尖上的寵物樂園" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>草莓田中的天竺鼠：舌尖上的寵物樂園</h3>
+                    <p>畫面中，一隻毛髮蓬鬆的天竺鼠站在鬱鬱蔥蔥的草莓田裡，周圍是翠綠的葉子和點綴其間的紅色果實。</p>
+                </div>
+            </a>
+<a href="posts/post-007.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/07_倒挂小熊猫.webp" alt="萌寵日常 - 倒掛的小熊貓：動物園裡最矯健的運動員" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>倒掛的小熊貓：動物園裡最矯健的運動員</h3>
+                    <p>如果你去過動物園的小熊貓館，你一定看過這樣的畫面：一隻小熊貓用後腿和尾巴鉤住樹枝，身體完全倒掛下來，頭朝下望著你，一雙圓滾滾的眼睛閃爍著好奇的光芒。</p>
+                </div>
+            </a>
+<a href="posts/post-006.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/06_秋叶柴犬.webp" alt="萌寵日常 - 秋葉中的柴犬：日本國犬的四季物語" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>秋葉中的柴犬：日本國犬的四季物語</h3>
+                    <p>在日本京都的嵐山，每到十一月，楓葉就會把整個山頭染成一片火紅。遊客們從世界各地趕來，只為了一睹這片秋日奇景。</p>
+                </div>
+            </a>
+<a href="posts/post-005.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/05_蘑菇伞兔子.webp" alt="萌寵日常 - 蘑菇傘下的兔子：一場微型世界的奇幻之旅" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>蘑菇傘下的兔子：一場微型世界的奇幻之旅</h3>
+                    <p>想像一下：在一片鬱鬱蔥蔥的草地上，一朵比兔子還大的紅白點點蘑菇撐起了一把天然的傘，一隻潔白的小兔子坐在蘑菇傘下，耳朵豎起，鼻子微微抖動，彷彿在等待一場遲到的下午茶。</p>
+                </div>
+            </a>
+<a href="posts/post-004.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/04_合十水獭.webp" alt="可愛寵物生活照片" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>合十的水獺：網路迷因背後的真實動物行為</h3>
+                    <p>如果你活躍於網路世界，你一定看過那張照片：一隻水獺用後腿站立，前爪合在胸前，頭微微低下，表情看起來既虔誠又認真，彷彿正在向誰祈禱。</p>
+                </div>
+            </a>
+<a href="posts/post-003.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/03_仓鼠南瓜车.webp" alt="萌寵日常 - 倉鼠的南瓜車：童話故事在現實中上演" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>倉鼠的南瓜車：童話故事在現實中上演</h3>
+                    <p>灰姑娘的南瓜車是童話裡最經典的意象之一，但你有沒有想過，如果把南瓜車縮小到倉鼠的尺寸，會是什麼樣子？最近，一位日本的寵物主人在社群媒體上分享了她為倉鼠打造的「南瓜屋」——一個用真正的南瓜雕刻而成的小屋，裡面鋪著柔軟的墊料，旁邊還有迷你的鞦韆和溜滑梯。</p>
+                </div>
+            </a>
+<a href="posts/post-002.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/105_pet-bearded-dragon-basking-heat-lamp.webp" alt="萌寵日常 - 魚眼鏡頭下的柯基：當短腿狗遇上超廣角" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>魚眼鏡頭下的柯基：當短腿狗遇上超廣角</h3>
+                    <p>如果你曾經用過魚眼鏡頭，你就知道它有多麼瘋狂——畫面邊緣的一切都被扭曲、拉長，直線變成弧線，正常的臉孔變成了卡通人物。</p>
+                </div>
+            </a>
+<a href="posts/post-001.html" class="cat-card" data-category="萌寵日常">
+                <img src="images/50_british-shorthair-cat-vintage-bookshelf-library.webp" alt="萌寵日常 - 茶杯裡的橘貓：世界上最療癒的角落" class="cat-card-img" loading="lazy">
+                <div class="cat-card-body">
+                    <span class="cat-badge" onclick="event.stopPropagation(); location.href='pet-daily'">萌寵日常</span>
+                    <h3>茶杯裡的橘貓：世界上最療癒的角落</h3>
+                    <p>你有沒有過這樣的經驗：滑手機時突然看到一張動物照片，然後不自覺地停下來，嘴角微微上揚，甚至把整張圖放大看了好幾秒？如果有，那麼你已經體驗過所謂的「萌寵效應」了。</p>
+                </div>
+            </a></div>
+        <div style="text-align:center; margin-top:2rem;">
+            <a href="./#categories" class="back-btn">← 返回文章分類</a>
+        </div>
+    </main>
+    <footer class="cat-footer">
+        <p>© 2026 ZooTecture 入梯毛孩｜<a href="./">首頁</a> ｜ <a href="blog.html">全部文章</a></p>
+    </footer>
+    <script>
+        // ZooTecture 動態 Blog：由 /api/articles 載入（分頁/分類/搜尋）
+        // API 失敗時保留下方靜態文章卡（SEO 保全）。靜態 posts/*.html 網址不變。
+        var API_BASE = (location.hostname === 'zootecture-site.pages.dev') ? 'https://zootecture-api.10return-com.workers.dev' : '';
+        var grid = document.getElementById('articleGrid');
+        var params = new URLSearchParams(location.search);
+        var currentCat = params.get('cat') || '全部';
+        var currentQ = params.get('q') || '';
+        var page = 1;
+
+        function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+        function normalizeImg(name) { var f = String(name == null ? '' : name).trim(); if (!f) return ''; f = f.replace(/^images\//, '').replace(/\.(jpg|jpeg|png)$/i, '.webp'); return 'images/' + f; }
+        function firstImg(a) { try { var arr = JSON.parse(a.images || '[]'); return (arr && arr.length) ? normalizeImg(arr[0]) : ''; } catch (e) { return ''; } }
+        function cardHtml(a) {
+            var link = a.url ? a.url : ('article.html?id=' + a.id);
+            var img = firstImg(a);
+            var imgTag = img ? '<img src="' + esc(img) + '" alt="' + esc(a.title) + '" class="cat-card-img" loading="lazy">' : '';
+            return '<a href="' + esc(link) + '" class="cat-card" data-category="' + esc(a.category) + '">' + imgTag +
+                '<div class="cat-card-body"><span class="cat-badge">' + esc(a.category || '未分類') + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.meta_desc) + '</p></div></a>';
+        }
+        function renderPager(data) {
+            var pg = document.getElementById('pager');
+            if (!pg) return;
+            if (data.pages > 1) {
+                pg.style.display = 'flex';
+                pg.innerHTML = '';
+                for (var i = 1; i <= data.pages; i++) {
+                    var b = document.createElement('button');
+                    b.className = 'filter-btn' + (i === data.page ? ' active' : '');
+                    b.textContent = i;
+                    b.onclick = function (p) { return function () { page = p; load(); }; }(i);
+                    pg.appendChild(b);
+                }
+            } else { pg.style.display = 'none'; pg.innerHTML = ''; }
+        }
+        function load() {
+            var qs = new URLSearchParams({ page: page, limit: 24 });
+            if (currentCat !== '全部') qs.set('category', currentCat);
+            if (currentQ) qs.set('q', currentQ);
+            fetch(API_BASE + '/api/articles?' + qs.toString())
+                .then(function (r) { return r.json(); })
+                .then(function (d) {
+                    if (!d.ok || !d.data) throw 0;
+                    grid.innerHTML = d.data.items.length ? d.data.items.map(cardHtml).join('') : '<div style="grid-column:1/-1;text-align:center;padding:2rem;color:#555;">查無文章</div>';
+                    renderPager(d.data);
+                    document.querySelectorAll('.filter-btn[data-cat]').forEach(function (b) {
+                        b.classList.toggle('active', b.dataset.cat === currentCat || (b.dataset.cat === '全部' && currentCat === '全部'));
+                    });
+                })
+                .catch(function (e) { /* API 失敗：保留靜態卡片（SEO 保全） */ });
+        }
+        // 分類按鈕
+        document.querySelectorAll('.filter-btn[data-cat]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                currentCat = btn.dataset.cat; page = 1; load();
+            });
+        });
+        // 搜尋
+        var sbox = document.getElementById('blogSearch');
+        if (sbox) { sbox.value = currentQ; sbox.addEventListener('keydown', function (e) { if (e.key === 'Enter') { currentQ = sbox.value.trim(); page = 1; load(); } }); }
+        // 分類管理系統驅動：由 /api/categories（分類表）重建篩選按鈕
+        function loadCats() {
+            fetch(API_BASE + '/api/categories')
+                .then(function (r) { return r.json(); })
+                .then(function (d) {
+                    if (!d.ok || !d.data) throw 0;
+                    var fb = document.querySelector('.filter-bar');
+                    if (!fb) return;
+                    var html = '<button class="filter-btn' + (currentCat === '全部' ? ' active' : '') + '" data-cat="全部">全部</button>';
+                    html += d.data.map(function (c) {
+                        return '<button class="filter-btn' + (currentCat === c.name ? ' active' : '') + '" data-cat="' + esc(c.name) + '">' + esc(c.name) + '</button>';
+                    }).join('');
+                    fb.innerHTML = html;
+                    document.querySelectorAll('.filter-btn[data-cat]').forEach(function (btn) {
+                        btn.addEventListener('click', function () { currentCat = btn.dataset.cat; page = 1; load(); });
+                    });
+                })
+                .catch(function () { /* API 失敗：保留靜態篩選按鈕（SEO 保全） */ });
+        }
+        // 啟動：載入分類＋動態文章（失敗則保留靜態卡片）
+        loadCats();
+        load();
+    </script>
+
+    <!-- Internal Linking Footer -->
+    <div style="background:#1a1a2e; color:#fff !important; padding:2rem 5%; margin-top:3rem; text-align:center;">
+        <div style="max-width:800px; margin:0 auto;">
+            <p style="margin-bottom:1rem; font-size:1rem;">
+                <a href="./" style="color:#F5B841;">首頁</a> ｜ 
+                <a href="blog.html" style="color:#F5B841;">全部文章</a> ｜ 
+                <a href="pet-space.html" style="color:#F5B841;">寵物空間規劃</a> ｜ 
+                <a href="pet-health.html" style="color:#F5B841;">寵物健康</a> ｜ 
+                <a href="pet-education.html" style="color:#F5B841;">寵物教育</a> ｜ 
+                <a href="dog-diary.html" style="color:#F5B841;">狗狗日記</a> ｜ 
+                <a href="cat-story.html" style="color:#F5B841;">貓咪物語</a> ｜ 
+                <a href="sitemap.xml" style="color:#F5B841;">網站地圖</a> ｜ 
+                <a href="rss.xml" style="color:#F5B841;">RSS訂閱</a>
+            </p>
+            <p style="font-size:0.95rem; opacity:1;">© 2026 ZooTecture 入梯毛孩｜寵物知識部落格</p>
+        </div>
+    </div>
+
+
+<script>
+function toggleDropdown() {
+  var dd = document.getElementById("catDropdown");
+  var btn = dd.previousElementSibling;
+  dd.classList.toggle("show");
+  btn.classList.toggle("active");
+}
+function toggleCat(index) {
+  var content = document.getElementById("cat-content-" + index);
+  var accordion = content.parentElement;
+  accordion.classList.toggle("open");
+}
+document.addEventListener("click", function(e) {
+  var dd = document.getElementById("catDropdown");
+  if (dd && !dd.parentElement.contains(e.target)) {
+    dd.classList.remove("show");
+    var btn = dd.previousElementSibling;
+    if (btn) btn.classList.remove("active");
+  }
+});
+</script>
+<script>
+function toggleMobileNav() {
+    var nav = document.querySelector('.site-nav');
+    if (nav) { nav.classList.toggle('show'); }
+}
+</script>
+<script src="js/sidebar-mega.js" defer></script>
+<button class="zsb-toggle" type="button" aria-controls="zsbSidebar" aria-expanded="false" aria-label="開啟主題分類導覽"><span class="zsb-tg-icon">📚</span>主題分類</button><div class="zsb-backdrop"></div><aside class="zsb-sidebar" id="zsbSidebar" aria-label="主題分類導覽" aria-hidden="true"><div class="zsb-head" style="position:relative;"><button class="zsb-close" type="button" aria-label="關閉主題分類導覽">✕</button><h2>主題分類</h2><p>依你家的情況，從主題找到文章</p></div><div class="zsb-body"><details class="zsb-group" id="zsb-g-萌寵日常"><summary><span class="zsb-name">萌寵日常</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-daily.html">→ 進入「萌寵日常」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">療癒動物寫真</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-001.html">茶杯裡的橘貓：世界上最療癒的角落</a></li><li><a href="posts/post-002.html">魚眼鏡頭下的柯基：當短腿狗遇上超廣角</a></li><li><a href="posts/post-003.html">倉鼠的南瓜車：童話故事在現實中上演</a></li><li><a href="posts/post-005.html">蘑菇傘下的兔子：一場微型世界的奇幻之旅</a></li><li><a href="posts/post-006.html">秋葉中的柴犬：日本國犬的四季物語</a></li><li><a href="posts/post-008.html">草莓田中的天竺鼠：舌尖上的寵物樂園</a></li><li><a href="posts/post-010.html">魚缸倒影中的藍貓：當貓咪遇見另一個自己</a></li><li><a href="posts/post-011.html">花海中的小羊：治癒系動物的心理魔力</a></li><li><a href="posts/post-014.html">落葉中的刺蝟：秋天裡的小刺球</a></li><li><a href="posts/post-015.html">沙灘上的海豹：海洋與陸地之間的優雅舞者</a></li><li><a href="posts/post-017.html">晨霧中的小鹿：森林精靈的溫柔目光</a></li><li><a href="posts/post-018.html">蝴蝶旁的小豬：農場動物的智慧與情感</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">動物行為解讀</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-004.html">合十的水獺：網路迷因背後的真實動物行為</a></li><li><a href="posts/post-007.html">倒掛的小熊貓：動物園裡最矯健的運動員</a></li><li><a href="posts/post-009.html">雪地中的小狐狸：北國精靈的生存傳奇</a></li><li><a href="posts/post-012.html">冰面上的企鵝：南極紳士的生存智慧</a></li><li><a href="posts/post-013.html">樹枝上的樹懶：慢，是一種生活哲學</a></li><li><a href="posts/post-016.html">樹幹上的無尾熊：最會睡覺的動物</a></li><li><a href="posts/post-019.html">樹樁上的貓頭鷹：黑夜中的智慧象徵</a></li><li><a href="posts/post-020.html">溪邊的鴨嘴獸：大自然最古怪的發明</a></li><li><a href="posts/pet-daily-rhythm.html">一天的節奏：餵食、遊戲、休息的時間表</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-貓咪物語"><summary><span class="zsb-name">貓咪物語</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="cat-story.html">→ 進入「貓咪物語」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">貓咪行為觀察</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-021.html">鑰匙孔視角的英短：窺探貓咪的秘密世界</a></li><li><a href="posts/post-022.html">毛線球迷宮中的英短：貓咪的狩獵本能</a></li><li><a href="posts/post-023.html">俯視書本上的英短：貓咪與閱讀的慵懶午後</a></li><li><a href="posts/post-024.html">牆壁裂縫中的英短：貓咪的液體之謎</a></li><li><a href="posts/post-025.html">水下仰視的英短：貓咪其實愛喝水？</a></li><li><a href="posts/post-026.html">留聲機喇叭中的英短：貓咪的音樂品味</a></li><li><a href="posts/post-027.html">萬花筒中的英短：貓咪的視覺奇幻世界</a></li><li><a href="posts/post-028.html">棋盤格透視中的英短：貓咪的空間感知能力</a></li><li><a href="posts/post-030.html">鏡面迷宮中的英短：貓咪能認出鏡中的自己嗎？</a></li><li><a href="posts/post-041.html">陽光窗邊的美短：貓咪的日光浴哲學</a></li><li><a href="posts/post-042.html">金色眼睛的英短藍貓：貓咪的眼睛之謎</a></li><li><a href="posts/post-043.html">玩毛線的美短虎斑：貓咪的狩獵遊戲</a></li><li><a href="posts/post-044.html">極簡空間中的英短丁香貓：貓咪與室內設計</a></li><li><a href="posts/post-045.html">花園裡與蝴蝶親吻的美短：貓咪的好奇心</a></li><li><a href="posts/post-046.html">秋楓中的英短：貓咪與季節的變化</a></li><li><a href="posts/post-047.html">紙箱辦公室的美短：貓咪的紙箱哲學</a></li><li><a href="posts/post-048.html">拿鐵咖啡廳的英短：貓咪咖啡廳的治愈魔法</a></li><li><a href="posts/post-049.html">野花草原日落的美短：貓咪的戶外探險</a></li><li><a href="posts/post-050.html">複古書架圖書館的英短：貓咪與閱讀的不解之緣</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">貓咪品種圖鑑</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-152.html">英國短毛貓個性與照護完全指南</a></li><li><a href="posts/post-155.html">美國短毛貓健康與護理完全指南</a></li><li><a href="posts/post-157.html">布偶貓個性與飼養完全指南</a></li><li><a href="posts/post-159.html">橘貓的個性特點與有趣事實完全解析</a></li><li><a href="posts/post-161.html">波斯貓護理與美容完全指南</a></li><li><a href="posts/post-163.html">暹羅貓個性與叫聲解讀完全指南</a></li><li><a href="posts/post-165.html">緬因貓個性與飼養完全指南</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">貓咪照護入門</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-166.html">新手養貓完全指南：從準備到適應的第一個月</a></li><li><a href="posts/post-169.html">幼貓餵養與照護完全指南：從斷奶到成年</a></li><li><a href="posts/post-172.html">貓咪洗澡正確步驟與讓貓咪不掙扎的技巧</a></li><li><a href="posts/post-175.html">貓咪毛髮護理與梳毛技巧完全指南</a></li><li><a href="posts/post-178.html">貓咪眼睛護理與常見眼部問題</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">貓咪用品與環境</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-182.html">貓砂種類比較與選擇完全指南</a></li><li><a href="posts/post-186.html">貓跳台選購與安裝完全指南</a></li><li><a href="posts/post-189.html">貓咪飲水器選擇與清潔完全指南</a></li><li><a href="posts/cat-window-perch.html">窗邊觀景台：把窗戶變成貓的專屬電視</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">多貓家庭</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-199.html">多貓家庭的和平共處完全指南</a></li><li><a href="posts/multi-cat-zone.html">多貓家庭分區：五種資源不能共用的原則</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-狗狗日記"><summary><span class="zsb-name">狗狗日記</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="dog-diary.html">→ 進入「狗狗日記」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">狗狗生活寫真</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-029.html">天窗仰拍的柴犬：狗狗眼中的天空</a></li><li><a href="posts/post-031.html">紙箱探頭的柴犬：狗狗為什麼愛鑽紙箱？</a></li><li><a href="posts/post-032.html">紅葉隧道中的柴犬：秋天最浪漫的散步</a></li><li><a href="posts/post-033.html">復古摩托上的柴犬：狗狗的冒險精神</a></li><li><a href="posts/post-034.html">雪埋腦袋的柴犬：狗狗的冬日遊戲</a></li><li><a href="posts/post-035.html">櫻花奔跑的柴犬：春天最治愈的畫面</a></li><li><a href="posts/post-036.html">海邊追浪的柴犬：狗狗的海邊假期</a></li><li><a href="posts/post-037.html">咖啡吧台的柴犬：狗狗咖啡廳的興起</a></li><li><a href="posts/post-038.html">星空剪影的柴犬：與狗狗一起仰望星空</a></li><li><a href="posts/post-039.html">洗衣籃裡的柴犬：狗狗的躲藏遊戲</a></li><li><a href="posts/post-040.html">雨中撐傘的柴犬：狗狗與雨天的故事</a></li><li><a href="posts/post-051.html">黃色雨衣的柯基幼犬：狗狗的雨天時尚</a></li><li><a href="posts/post-052.html">牧鴨的柯基：狗狗的工作本能</a></li><li><a href="posts/post-053.html">沖浪板墨鏡的柯基：狗狗的海邊時尚</a></li><li><a href="posts/post-054.html">巨型南瓜的柯基：狗狗的萬聖節派對</a></li><li><a href="posts/post-055.html">晨光瑜伽的柯基：狗狗的晨練時光</a></li><li><a href="posts/post-056.html">向日葵田的柯基：狗狗與夏天的約定</a></li><li><a href="posts/post-057.html">復古皮卡的柯基：狗狗的公路旅行</a></li><li><a href="posts/post-058.html">泡泡浴的柯基：狗狗的SPA時光</a></li><li><a href="posts/post-059.html">太空宇航員的柯基：狗狗的太空夢</a></li><li><a href="posts/post-060.html">野餐公園的柯基：狗狗的社交派對</a></li><li><a href="posts/post-061.html">學游泳的黃金獵犬幼犬：狗狗的第一堂游泳課</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">犬種圖鑑與飼養</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-151.html">黃金獵犬個性特點與飼養完全指南</a></li><li><a href="posts/post-153.html">柴犬個性特點與訓練要點完全指南</a></li><li><a href="posts/post-154.html">柯基犬飼養指南：短腿狗的大秘密</a></li><li><a href="posts/post-156.html">拉布拉多犬個性與訓練完全指南</a></li><li><a href="posts/post-158.html">法國鬥牛犬健康與照護完全指南</a></li><li><a href="posts/post-160.html">哈士奇犬個性與運動需求完全指南</a></li><li><a href="posts/post-162.html">貴賓犬智商與訓練完全指南</a></li><li><a href="posts/post-164.html">邊境牧羊犬訓練與運動完全指南</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">狗狗照護與美容</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-167.html">新手養狗入門指南：你需要知道的一切</a></li><li><a href="posts/post-168.html">幼犬到家第一週的照護與訓練指南</a></li><li><a href="posts/post-173.html">狗狗洗澡頻率與正確方法完全指南</a></li><li><a href="posts/post-176.html">狗狗毛髮護理與美容完全指南</a></li><li><a href="posts/post-183.html">狗狗牽繩與胸背帶選擇完全指南</a></li><li><a href="posts/post-187.html">狗狗玩具種類與安全選擇完全指南</a></li><li><a href="posts/dog-apartment-life.html">公寓養狗：隔音、如廁與運動量的三個平衡</a></li><li><a href="posts/dog-summer-paw.html">夏日地面溫度與散步時間表：實測心得</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-異寵世界"><summary><span class="zsb-name">異寵世界</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-daily.html">→ 進入「異寵世界」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">小型哺乳動物</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-062.html">精靈花園的刺蝟：另類寵物的魅力</a></li><li><a href="posts/post-064.html">agility course的兔子：兔兔的運動天賦</a></li><li><a href="posts/post-066.html">吃胡蘿蔔的天竺鼠：小型哺乳動物的飲食智慧</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">鳥類寵物</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-063.html">肩膀上的鸚鵡：鳥類寵物的智慧與情感</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">爬蟲寵物</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-065.html">加熱燈下的鬃獅蜥：爬蟲寵物的世界</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-節日寵物"><summary><span class="zsb-name">節日寵物</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="outdoor-adventure.html">→ 進入「節日寵物」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">節慶與寵物安全</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-073.html">聖誕節的狗狗：如何和寵物度過一個溫馨的聖誕節</a></li><li><a href="posts/post-074.html">復活節的貓咪：春天的節日與寵物安全</a></li><li><a href="posts/post-075.html">萬聖節的狗狗巫師：節日服裝與安全</a></li><li><a href="posts/post-076.html">感恩節的貓咪：節日餐桌上的寵物安全</a></li><li><a href="posts/post-077.html">情人節的貓咪：用愛寵物度過情人節</a></li><li><a href="posts/post-078.html">新年派對的狗狗：如何和寵物迎接新年</a></li><li><a href="posts/post-193.html">過年期間寵物照護與安全須知</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-寵物健康"><summary><span class="zsb-name">寵物健康</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-health.html">→ 進入「寵物健康」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">高齡與長期照護</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-097.html">高齡寵物的居家改造：讓老寵物安享晚年</a></li><li><a href="posts/post-099.html">寵物安心休養角落：安靜、柔光與低干擾的空間布置</a></li><li><a href="posts/post-170.html">高齡貓照護與生活品質提升完全指南</a></li><li><a href="posts/post-171.html">高齡犬健康管理與照護完全指南</a></li><li><a href="posts/post-195.html">寵物過世後的悲傷處理與紀念方式</a></li><li><a href="posts/post-200.html">寵物遺囑與照護計畫：為毛孩子的未來著想</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">居家安全與環境</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-098.html">寵物居家安全：每個房間的危險排查</a></li><li><a href="posts/post-191.html">夏季居家降溫布置：涼感角落與通風動線</a></li><li><a href="posts/post-192.html">冬天寵物保暖與禦寒完全指南</a></li><li><a href="posts/post-194.html">梅雨季居家除濕：寵物用品乾燥與空間通風</a></li><li><a href="posts/pet-air-quality.html">室內空氣與毛孩：換氣次數、PM2.5 與異味管理</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">日常護理與清潔</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-110.html">狗狗潔牙玩具與飲水安排：日常清潔的實用組合</a></li><li><a href="posts/post-116.html">淺色狗狗的眼周毛髮整理：修剪、清潔與環境粉塵</a></li><li><a href="posts/post-117.html">貓咪換毛季的梳理節奏與居家毛髮管理</a></li><li><a href="posts/post-119.html">狗狗指甲修剪正確方法與常見錯誤</a></li><li><a href="posts/post-120.html">貓咪臉部清潔與環境濕度：眼周、鼻周與下巴的日常整理</a></li><li><a href="posts/post-143.html">貓咪多喝水的5個實用小技巧</a></li><li><a href="posts/post-179.html">狗狗刷牙練習：從抗拒到配合的步驟拆解</a></li><li><a href="posts/post-180.html">狗狗如廁後的清潔習慣與散步動線</a></li><li><a href="posts/water-intake-plan.html">飲水地圖：多點水盆與流動水的配置法</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">營養與體態管理</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-118.html">寵物體態管理的日常做法：餵食量、零食與活動量</a></li><li><a href="posts/post-142.html">狗狗食材輪替觀察法：用飲食日誌找出適合的組合</a></li><li><a href="posts/post-144.html">寵物維生素與營養補充劑選擇指南</a></li><li><a href="posts/post-146.html">貓咪餐具位置與進食環境：提升用餐意願的空間布置</a></li><li><a href="posts/post-148.html">狗狗體重管理飲食計畫與運動搭配指南</a></li><li><a href="posts/post-149.html">高齡貓營養需求與餵食建議完全指南</a></li><li><a href="posts/post-150.html">寵物飲食日誌實作：記錄、比對與調整的三步驟</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">健康觀察與日常判斷</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-101.html">狗狗換季皮毛照護：梳毛、洗沐與居家濕度管理</a></li><li><a href="posts/post-102.html">高齡貓的飲水環境規劃：讓貓咪願意多喝水的空間設計</a></li><li><a href="posts/post-103.html">寵物換季居家清潔：毛髮、灰塵與布織品的整理節奏</a></li><li><a href="posts/post-104.html">高齡犬的行動友善居家：防滑、止滑與高低差改造</a></li><li><a href="posts/post-105.html">貓咪餵食節奏管理：定時定量與體態維持的生活安排</a></li><li><a href="posts/post-106.html">帶狗狗外出後的清潔巡檢：草叢、毛髮與環境檢查習慣</a></li><li><a href="posts/post-107.html">垂耳狗狗的耳部日常整理：通風、乾燥與清潔</a></li><li><a href="posts/post-108.html">貓咪進食速度與飼料轉換節奏：減少狼吞虎嚥的餵食設計</a></li><li><a href="posts/post-109.html">多寵家庭的作息安排：新成員加入的第一個月</a></li><li><a href="posts/post-111.html">貓咪換季溫濕度管理：保暖、通風與睡窩位置</a></li><li><a href="posts/post-112.html">寵物外出回家清潔流程：腳掌、毛髮與用品整理</a></li><li><a href="posts/post-113.html">狗狗外出飲食管理：隨行備品與餵食紀律</a></li><li><a href="posts/post-114.html">貓砂盆數量與位置規劃：多貓家庭的如廁環境設計</a></li><li><a href="posts/post-115.html">夏天帶寵物外出的時段選擇與降溫準備</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">照護用品與保險</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-100.html">智慧寵物餵食器：科技改變寵物餵食方式</a></li><li><a href="posts/post-181.html">寵物保險值得買嗎？完整分析與選擇指南</a></li><li><a href="posts/post-184.html">貓窩與狗窩選購原則與推薦</a></li><li><a href="posts/post-190.html">寵物空氣清淨機選購指南：對抗毛髮與異味</a></li><li><a href="posts/summer-heat-plan.html">夏季高溫因應：室內降溫與外出時段表</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-寵物教育"><summary><span class="zsb-name">寵物教育</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-education.html">→ 進入「寵物教育」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">狗狗訓練</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-070.html">狗狗訓練手勢：與你的狗狗建立有效溝通</a></li><li><a href="posts/post-121.html">幼犬籠內訓練完全指南：從抗拒到愛上籠子</a></li><li><a href="posts/post-123.html">狗狗分離焦慮識別與改善訓練指南</a></li><li><a href="posts/post-125.html">狗狗基礎指令訓練：坐下握手趴下完全教學</a></li><li><a href="posts/post-127.html">狗狗牽繩行走訓練：告別暴衝與拉扯</a></li><li><a href="posts/post-129.html">狗狗召回訓練有效方法：一叫就回來的秘訣</a></li><li><a href="posts/post-131.html">狗狗不亂撲人訓練方法：熱情也要有禮貌</a></li><li><a href="posts/post-133.html">狗狗定點如廁訓練完全指南：室內與室外</a></li><li><a href="posts/post-135.html">狗狗吠叫控制訓練：告別擾人噪音</a></li><li><a href="posts/puppy-first-month.html">幼犬到家的第一個月：四週作息表</a></li><li><a href="posts/dog-city-walk.html">都市散步禮儀：牽繩、電梯、騎樓的公約</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">貓咪行為矯正</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-122.html">貓咪亂抓沙發解決方法與貓抓板引導指南</a></li><li><a href="posts/post-124.html">貓咪亂尿原因分析與行為矯正完全指南</a></li><li><a href="posts/post-126.html">貓咪使用貓抓板訓練方法與引導技巧</a></li><li><a href="posts/post-128.html">貓咪攻擊行為原因分析與應對處理指南</a></li><li><a href="posts/post-130.html">貓咪半夜吵鬧解決方案：讓你一夜好眠</a></li><li><a href="posts/post-132.html">貓咪怕生社交化訓練：從膽小到自信</a></li><li><a href="posts/post-134.html">貓咪與新寵物和平共處：貓狗、多貓引導指南</a></li><li><a href="posts/cat-scratch-solution.html">貓抓板配置學：數量、位置、材質的標準</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">飲食與營養知識</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-068.html">寵物營養學：如何為你的寵物選擇合適的食物</a></li><li><a href="posts/post-136.html">狗狗飲食禁忌清單：這些食物絕對不能吃</a></li><li><a href="posts/post-137.html">貓咪可以吃的人類食物安全清單</a></li><li><a href="posts/post-138.html">寵物生食飲食優缺點分析與安全餵食指南</a></li><li><a href="posts/post-139.html">狗狗乾糧與濕糧選擇指南：哪個更適合？</a></li><li><a href="posts/post-140.html">貓咪營養需求完全解析：肉食動物的飲食密碼</a></li><li><a href="posts/post-141.html">寵物零食健康選擇與餵食量控制指南</a></li><li><a href="posts/post-145.html">狗狗轉換飼料的漸進比例與觀察紀錄</a></li><li><a href="posts/post-147.html">寵物有機食品真偽辨識與選購指南</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">日常照護技能</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-067.html">寵物潔牙習慣養成：潔牙骨、玩具與每日刷牙的搭配</a></li><li><a href="posts/post-069.html">幼犬幼貓的社會化地圖：從家門口到公園的漸進練習</a></li><li><a href="posts/post-071.html">寵物美容工具與技巧：在家也能做的寵物SPA</a></li><li><a href="posts/post-072.html">帶寵物出遊的安全準備清單：行前檢查與隨行裝備</a></li><li><a href="posts/post-174.html">寵物指甲修剪完全指南：狗狗與貓咪</a></li><li><a href="posts/post-177.html">寵物耳朵清潔正確方法與常見問題</a></li><li><a href="posts/post-185.html">寵物自動餵食器推薦與使用完全指南</a></li><li><a href="posts/post-188.html">寵物運輸籃選購與使用完全指南</a></li><li><a href="posts/post-196.html">帶寵物搬家的完整準備與適應指南</a></li><li><a href="posts/post-198.html">領養寵物前的準備與評估完全指南</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-寵物空間規劃"><summary><span class="zsb-name">寵物空間規劃</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-space.html">→ 進入「寵物空間規劃」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">住宅整體規劃</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-201.html">小公寓寵物空間規劃完全指南：5坪也能擁有舒適生活</a></li><li><a href="posts/post-210.html">樓梯下的寵物空間利用：被忽略的黃金區域</a></li><li><a href="posts/post-211.html">多貓家庭空間規劃：讓每隻貓都有自己的領域</a></li><li><a href="posts/post-212.html">多狗家庭空間規劃：和平共處的空間魔法</a></li><li><a href="posts/post-213.html">貓狗共處空間設計：打造和諧的跨物種家庭</a></li><li><a href="posts/post-230.html">租屋族寵物空間規劃：不釘牆也能打造舒適家園</a></li><li><a href="posts/post-231.html">挑高住宅寵物垂直空間：把高度變成優勢</a></li><li><a href="posts/post-235.html">寵物安全閘門與空間分隔：靈活劃分家中區域</a></li><li><a href="posts/post-245.html">夾層空間的寵物利用：開發被忽略的垂直寶地</a></li><li><a href="posts/post-246.html">走廊空間的寵物功能化：把動線變成遊戲場</a></li><li><a href="posts/pet-room-design.html">毛孩專屬房怎麼配：小宅裡挪出一間房的做法</a></li><li><a href="posts/rental-pet-living.html">租屋養寵不釘牆：可回復的改造法</a></li><li><a href="posts/senior-pet-floor.html">高齡毛孩的地板改造：止滑、照明與夜間動線</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">機能空間設計</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-202.html">開放式廚房寵物餵食區設計：美觀與實用兼具</a></li><li><a href="posts/post-203.html">臥室貓咪垂直走道設計：從地板到天花板的貓咪高速公路</a></li><li><a href="posts/post-204.html">客廳貓牆與攀爬系統設計：把整面牆變成貓咪樂園</a></li><li><a href="posts/post-205.html">陽台貓樂園Catio設計：安全的戶外貓咪空間</a></li><li><a href="posts/post-206.html">居家辦公室寵物友善空間設計：工作與陪伴兼得</a></li><li><a href="posts/post-207.html">玄關寵物清潔站設計：進門第一步的整潔把關</a></li><li><a href="posts/post-208.html">洗衣間寵物洗澡區規劃：一機多用的空間魔法</a></li><li><a href="posts/post-209.html">隱藏式貓砂盆設計：讓貓如廁區消失於無形</a></li><li><a href="posts/post-216.html">寵物玩具收納與遊戲區設計：整潔又有趣</a></li><li><a href="posts/post-217.html">寵物用品收納系統設計：告別雜亂</a></li><li><a href="posts/post-218.html">寵物友善浴室設計：洗澡與護理的專屬空間</a></li><li><a href="posts/post-219.html">寵物餐廚空間設計：餵食與收納的完美整合</a></li><li><a href="posts/post-220.html">寵物睡眠區域規劃：給毛孩子一個好夢</a></li><li><a href="posts/post-232.html">窗邊寵物觀景台設計：給毛孩子一個風景窗</a></li><li><a href="posts/post-233.html">電視牆整合寵物空間：娛樂與陪伴的結合</a></li><li><a href="posts/post-234.html">中島廚房的寵物區：現代廚房的寵物整合</a></li><li><a href="posts/post-247.html">衣櫃內的隱藏貓窩：收納與寵物空間的完美結合</a></li><li><a href="posts/cat-wall-trend.html">貓牆設計趨勢：從貓跳台到整面牆的動線革命</a></li><li><a href="posts/smart-pet-home.html">智慧家庭與毛孩：餵食器、攝影機、除濕機怎麼連</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">風格與預算</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-226.html">智慧寵物空間設計：科技改變寵物生活</a></li><li><a href="posts/post-227.html">環保寵物友善空間設計：綠色生活從家開始</a></li><li><a href="posts/post-228.html">北歐風寵物空間設計：簡約與溫馨的完美結合</a></li><li><a href="posts/post-229.html">工業風寵物空間設計：粗獷與個性的寵物樂園</a></li><li><a href="posts/post-236.html">寵物空間預算規劃與DIY：小資族也能打造夢幻空間</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">戶外與季節空間</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-221.html">花園寵物友善戶外空間設計：安全的遊樂場</a></li><li><a href="posts/post-222.html">後院狗狗遊樂區設計：放電與娛樂的天堂</a></li><li><a href="posts/post-223.html">寵物泳池與戲水區設計：夏天的清涼樂園</a></li><li><a href="posts/post-224.html">冬季寵物保暖空間設計：對抗寒冬的溫暖堡壘</a></li><li><a href="posts/post-225.html">夏季寵物降溫空間設計：對抗酷暑的清涼綠洲</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">商用空間設計</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-237.html">寵物咖啡廳空間設計：營造人寵共樂的場域</a></li><li><a href="posts/post-238.html">寵物旅館空間規劃：給毛孩子一個安心的暫住家</a></li><li><a href="posts/post-239.html">寵物美容沙龍空間規劃：專業與舒適兼具</a></li><li><a href="posts/post-240.html">寵物訓練學校空間設計：紀律與快樂的學習場</a></li><li><a href="posts/post-241.html">寵物友善商業空間：分區動線與氣味管理</a></li><li><a href="posts/post-242.html">寵物友善活動中心：遊戲區與休息區的空間規劃</a></li><li><a href="posts/post-243.html">寵物攝影棚空間設計：捕捉毛孩子最美瞬間</a></li><li><a href="posts/post-244.html">寵物紀念空間設計：溫柔道別的神聖場域</a></li><li><a href="posts/post-248.html">寵物餐廳空間設計：人寵共食的新趨勢</a></li><li><a href="posts/post-249.html">寵物水上樂園空間設計：夏天的終極放電場</a></li><li><a href="posts/post-250.html">寵物滑雪渡假村空間設計：冬季的雪地樂園</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">高齡與幼寵空間</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-214.html">高齡寵物友善空間改造：讓老寵物行動自如</a></li><li><a href="posts/post-215.html">幼犬幼貓安全空間規劃：寶寶級的防護設計</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-居家設計"><summary><span class="zsb-name">居家設計</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="home-design.html">→ 進入「居家設計」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">室內整合設計</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-091.html">寵物友善廚房：將餵食區融入室內設計</a></li><li><a href="posts/post-092.html">臥室裡的貓咪通道：垂直空間的創意利用</a></li><li><a href="posts/post-093.html">陽台貓樂園：將小空間變成貓咪天堂</a></li><li><a href="posts/post-094.html">客廳貓牆：從地板到天花板的攀爬樂園</a></li><li><a href="posts/post-095.html">隱藏式貓門：書架後的秘密空間</a></li><li><a href="posts/post-096.html">玄關寵物站：進門處的寵物收納設計</a></li><li><a href="posts/warm-minimal-pet.html">暖簡約遇上毛孩：材質、顏色與清潔的三角難題</a></li><li><a href="posts/pet-storage-wall.html">一面收納牆養一隻貓：垂直收納與貓道整合</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-戶外探險"><summary><span class="zsb-name">戶外探險</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="outdoor-adventure.html">→ 進入「戶外探險」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">戶外活動</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-085.html">登山的狗狗：帶著狗狗探索高山的樂趣</a></li><li><a href="posts/post-086.html">森林探險的貓咪：帶貓咪走進大自然</a></li><li><a href="posts/post-087.html">湖邊露營的狗狗：星空下的露營冒險</a></li><li><a href="posts/post-088.html">海邊日出的狗狗：清晨的海灘漫步</a></li><li><a href="posts/post-089.html">獨木舟上的狗狗：水上冒險的樂趣</a></li><li><a href="posts/post-090.html">雪地森林的狗狗：冬季戶外探險</a></li><li><a href="posts/pet-camping-guide.html">露營帶毛孩：營位選擇與裝備清單</a></li></ul></details><details class="zsb-sub"><summary><span class="zsb-name">旅行準備</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-197.html">寵物旅行：帶貓狗出遠門的注意事項</a></li></ul></details></div></details><details class="zsb-group" id="zsb-g-寵物藝術"><summary><span class="zsb-name">寵物藝術</span><span class="zsb-arrow">▶</span></summary><div class="zsb-group-body"><a class="zsb-catlink" href="pet-art.html">→ 進入「寵物藝術」分類頁</a><details class="zsb-sub"><summary><span class="zsb-name">藝術風格</span><span class="zsb-arrow">▶</span></summary><ul class="zsb-list"><li><a href="posts/post-079.html">水彩畫中的黃金獵犬：用藝術記錄寵物的美好</a></li><li><a href="posts/post-080.html">古典油畫中的貓咪：當貓咪遇見文藝復興</a></li><li><a href="posts/post-081.html">普普藝術風格的狗狗：安迪沃荷的寵物世界</a></li><li><a href="posts/post-082.html">浮世繪中的狗狗：日本傳統藝術與寵物</a></li><li><a href="posts/post-083.html">像素藝術中的貓咪：復古遊戲風格的寵物畫像</a></li><li><a href="posts/post-084.html">水墨畫中的貓咪：東方藝術的禪意與寵物</a></li><li><a href="posts/pet-portrait-wall.html">毛孩肖像牆：輸出尺寸、材質與燈光的做法</a></li></ul></details></div></details></div><div class="zsb-foot"><a href="blog.html">文章總覽</a>　·　<a href="shop.html">商品</a>　·　<a href="./">首頁</a></div></aside>
+<script src="js/header-cats.js?v=20261219" defer></script>
+</body>
+</html>
