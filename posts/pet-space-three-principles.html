@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,11 +455,11 @@ main.container article{min-width:0;max-width:100%}
 <p>結果是：好看，但牠不用；或是用了，你維持不了。</p>
 <p>三個原則可以解決大部分問題。</p>
 <h2>一、三個原則與做法</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>空間設計三原則<span>順序不能顛倒</span></caption><thead><tr><th>原則</th><th>意思</th><th>具體做法</th><th>優先</th></tr></thead><tbody><tr><th>安全</th><td>沒有可預見的風險</td><td>紗窗、電線、縫隙、止滑</td><td class="warn">最高</td></tr><tr><th>順寵</th><td>順著天性設計</td><td>垂直、躲藏、動線</td><td>高</td></tr><tr><th>可持續</th><td>你能長期維持</td><td>可拆洗、好清理、低成本</td><td>高</td></tr><tr><th>彈性</th><td>能隨年齡調整</td><td>模組化、可移動</td><td>中</td></tr><tr><th>美觀</th><td>與生活風格協調</td><td>材質與色系</td><td>最後</td></tr></tbody></table><p class="cmp-note">順序錯了，最後都要拆掉重做。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>空間設計三原則<span>順序不能顛倒</span></caption><thead><tr><th>原則</th><th>意思</th><th>具體做法</th><th>優先</th></tr></thead><tbody><tr><th>安全</th><td data-label="意思">沒有可預見的風險</td><td data-label="具體做法">紗窗、電線、縫隙、止滑</td><td class="warn" data-label="優先">最高</td></tr><tr><th>順寵</th><td data-label="意思">順著天性設計</td><td data-label="具體做法">垂直、躲藏、動線</td><td data-label="優先">高</td></tr><tr><th>可持續</th><td data-label="意思">你能長期維持</td><td data-label="具體做法">可拆洗、好清理、低成本</td><td data-label="優先">高</td></tr><tr><th>彈性</th><td data-label="意思">能隨年齡調整</td><td data-label="具體做法">模組化、可移動</td><td data-label="優先">中</td></tr><tr><th>美觀</th><td data-label="意思">與生活風格協調</td><td data-label="具體做法">材質與色系</td><td data-label="優先">最後</td></tr></tbody></table><p class="cmp-note">順序錯了，最後都要拆掉重做。</p></div>
 <h2>二、空間類型的配置重點</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-space-three-principles-2.webp" alt="ZooTecture 毛毛神經建築：寵物空間學，專治空間 Bug、守護百萬裝潢。PetLogic 毛毛邏輯：動物行為學，專治溝通障礙、讀懂求救訊號。｜寵物空間規劃" title="ZooTecture 毛毛神經建築：寵物空間學，專治空間 Bug、守護百萬裝潢。PetLogic 毛毛邏輯：動物行為學，專治溝通障礙、讀懂求救訊號。" loading="lazy"><figcaption>ZooTecture 毛毛神經建築：寵物空間學，專治空間 Bug、守護百萬裝潢。PetLogic 毛毛邏輯：動物行為學，專治溝通障礙、讀懂求救訊號。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>不同空間的配置<span>依面積與家庭</span></caption><thead><tr><th>空間</th><th>重點</th><th>做法</th><th>避免</th></tr></thead><tbody><tr><th>小套房</th><td>垂直與躲藏</td><td>頂天立架、床下空間</td><td>大型貓跳台</td></tr><tr><th>兩房</th><td>分區</td><td>砂盆區、休息區分開</td><td>全部集中在客廳</td></tr><tr><th>多寵</th><td>資源分散</td><td>每區各一套</td><td>單一路線</td></tr><tr><th>有小孩</th><td>界線</td><td>可關門的寵物區</td><td>開放式無退路</td></tr><tr><th>租屋</th><td>可逆</td><td>免鑽孔、可移動</td><td>固定櫃體</td></tr></tbody></table><p class="cmp-note">多寵家庭最常犯的錯是<strong>資源集中</strong>。一隻守著，另一隻就不敢用。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>不同空間的配置<span>依面積與家庭</span></caption><thead><tr><th>空間</th><th>重點</th><th>做法</th><th>避免</th></tr></thead><tbody><tr><th>小套房</th><td data-label="重點">垂直與躲藏</td><td data-label="做法">頂天立架、床下空間</td><td data-label="避免">大型貓跳台</td></tr><tr><th>兩房</th><td data-label="重點">分區</td><td data-label="做法">砂盆區、休息區分開</td><td data-label="避免">全部集中在客廳</td></tr><tr><th>多寵</th><td data-label="重點">資源分散</td><td data-label="做法">每區各一套</td><td data-label="避免">單一路線</td></tr><tr><th>有小孩</th><td data-label="重點">界線</td><td data-label="做法">可關門的寵物區</td><td data-label="避免">開放式無退路</td></tr><tr><th>租屋</th><td data-label="重點">可逆</td><td data-label="做法">免鑽孔、可移動</td><td data-label="避免">固定櫃體</td></tr></tbody></table><p class="cmp-note">多寵家庭最常犯的錯是<strong>資源集中</strong>。一隻守著，另一隻就不敢用。</p></div>
 <h2>三、三個最容易忽略的細節</h2>
 <ol>
 <li><strong>止滑</strong>：磁磚對老犬與短腿犬不友善。</li>

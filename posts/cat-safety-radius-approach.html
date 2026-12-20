@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>這就是貓。你進，牠退；你退，牠進。</p>
 <p>不是牠難搞，是牠有一個看不見的<strong>安全半徑</strong>。這篇要把那個半徑畫出來。</p>
 <h2>一、三個圈：貓怎麼決定距離</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓的三層距離圈<span>站錯圈，再友善都被當威脅</span></caption><thead><tr><th>圈層</th><th>距離</th><th>貓的狀態</th><th>正確做法</th></tr></thead><tbody><tr><th>警戒圈</th><td>3–5 公尺以上</td><td>觀察、可逃</td><td>不動、不看、做自己的事</td></tr><tr><th>觀察圈</th><td>1.5–3 公尺</td><td>好奇、耳朵朝前</td><td>側身、坐下、慢眨眼</td></tr><tr><th>互動圈</th><td>1 公尺內</td><td>願意接觸</td><td>伸手指讓牠聞</td></tr><tr><th>核心圈</th><td>貼身</td><td>放鬆、踏踏</td><td>不抱、不動、讓牠主導</td></tr></tbody></table><p class="cmp-note">安全半徑不是固定值。害怕的貓可能是五公尺，熟悉的貓可能只剩三十公分。看牠的反應，不要看數字。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓的三層距離圈<span>站錯圈，再友善都被當威脅</span></caption><thead><tr><th>圈層</th><th>距離</th><th>貓的狀態</th><th>正確做法</th></tr></thead><tbody><tr><th>警戒圈</th><td data-label="距離">3–5 公尺以上</td><td data-label="貓的狀態">觀察、可逃</td><td data-label="正確做法">不動、不看、做自己的事</td></tr><tr><th>觀察圈</th><td data-label="距離">1.5–3 公尺</td><td data-label="貓的狀態">好奇、耳朵朝前</td><td data-label="正確做法">側身、坐下、慢眨眼</td></tr><tr><th>互動圈</th><td data-label="距離">1 公尺內</td><td data-label="貓的狀態">願意接觸</td><td data-label="正確做法">伸手指讓牠聞</td></tr><tr><th>核心圈</th><td data-label="距離">貼身</td><td data-label="貓的狀態">放鬆、踏踏</td><td data-label="正確做法">不抱、不動、讓牠主導</td></tr></tbody></table><p class="cmp-note">安全半徑不是固定值。害怕的貓可能是五公尺，熟悉的貓可能只剩三十公分。看牠的反應，不要看數字。</p></div>
 <h2>二、為什麼追會失敗</h2>
 <p>追逐在貓的認知裡有兩種意思：狩獵，或威脅。兩種都會讓牠跑。</p>
 <p>而且你一旦追，牠就學會「這個人會突然變大、變快」。下次你只是站起來，牠就開始退。</p>
@@ -452,7 +466,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safety-radius-approach-3.webp" alt="你不是貓不喜歡的人，你只是動作太大了。｜貓咪物語" title="你不是貓不喜歡的人，你只是動作太大了。" loading="lazy"><figcaption>你不是貓不喜歡的人，你只是動作太大了。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safety-radius-approach-4.webp" alt="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。｜貓咪物語" title="每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。" loading="lazy"><figcaption>每一隻貓都有自己的「安全半徑」。這個半徑的大小取決於牠的個性、過去經驗、當下環境。 警戒距離（3-5公尺以上）：貓覺得安全，可以遠遠觀察你。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>三個靠近動作與 NG 對照<span>慢、低、側，是關鍵三個字</span></caption><thead><tr><th>動作</th><th>正確版</th><th>NG 版</th><th>差異</th></tr></thead><tbody><tr><th>高度</th><td>蹲下、坐下</td><td>站著俯身</td><td>俯身像掠食者</td></tr><tr><th>方向</th><td>側身、斜向</td><td>正面直線逼近</td><td>正面等於挑戰</td></tr><tr><th>速度</th><td>慢，中途停住</td><td>快步、突然伸手</td><td>快＝猎物或威脅</td></tr><tr><th>眼神</th><td>半瞇、慢眨眼</td><td>直視死盯</td><td>直視是壓力</td></tr><tr><th>手</th><td>一根手指、低於牠的臉</td><td>手掌從上方蓋下</td><td>上方＝捕捉</td></tr></tbody></table><p class="cmp-note">最有效的一招其實是<strong>不靠近</strong>。你坐著做自己的事，牠通常會自己來。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三個靠近動作與 NG 對照<span>慢、低、側，是關鍵三個字</span></caption><thead><tr><th>動作</th><th>正確版</th><th>NG 版</th><th>差異</th></tr></thead><tbody><tr><th>高度</th><td data-label="正確版">蹲下、坐下</td><td data-label="NG 版">站著俯身</td><td data-label="差異">俯身像掠食者</td></tr><tr><th>方向</th><td data-label="正確版">側身、斜向</td><td data-label="NG 版">正面直線逼近</td><td data-label="差異">正面等於挑戰</td></tr><tr><th>速度</th><td data-label="正確版">慢，中途停住</td><td data-label="NG 版">快步、突然伸手</td><td data-label="差異">快＝猎物或威脅</td></tr><tr><th>眼神</th><td data-label="正確版">半瞇、慢眨眼</td><td data-label="NG 版">直視死盯</td><td data-label="差異">直視是壓力</td></tr><tr><th>手</th><td data-label="正確版">一根手指、低於牠的臉</td><td data-label="NG 版">手掌從上方蓋下</td><td data-label="差異">上方＝捕捉</td></tr></tbody></table><p class="cmp-note">最有效的一招其實是<strong>不靠近</strong>。你坐著做自己的事，牠通常會自己來。</p></div>
 <h2>四、五個追貓禁忌</h2>
 <ol>
 <li><strong>不要在牠躲起來時伸手抓</strong>：牠會把躲藏點跟危險連在一起，之後更難安撫。</li>

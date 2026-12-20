@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,9 +454,9 @@ main.container article{min-width:0;max-width:100%}
 <p>柴犬的皮膚狀況，常讓飼主很挫折：好了又來，反覆不斷。</p>
 <p>原因通常不是單一，而是環境、飲食與清潔三件事同時出問題。</p>
 <h2>一、環境層面的四個調整</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>環境四個關鍵<span>潮濕是主因</span></caption><thead><tr><th>項目</th><th>問題</th><th>做法</th><th>效果</th></tr></thead><tbody><tr><th>濕度</th><td>台灣全年偏高</td><td>除濕 50–60%</td><td class="good">高</td></tr><tr><th>睡墊</th><td>潮濕、塵蟎累積</td><td>可拆洗、每週洗</td><td>高</td></tr><tr><th>散步後</th><td>腳掌與腹部潮濕</td><td>擦乾、尤其趾間</td><td>高</td></tr><tr><th>草地</th><td>雨後潮濕與刺激</td><td>避開雨後、回家清潔</td><td>中</td></tr><tr><th>通風</th><td>密閉空間悶</td><td>對流或循環扇</td><td>中</td></tr></tbody></table><p class="cmp-note">最有效的一步是<strong>擦乾趾間</strong>。這個細節常被忽略。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>環境四個關鍵<span>潮濕是主因</span></caption><thead><tr><th>項目</th><th>問題</th><th>做法</th><th>效果</th></tr></thead><tbody><tr><th>濕度</th><td data-label="問題">台灣全年偏高</td><td data-label="做法">除濕 50–60%</td><td class="good" data-label="效果">高</td></tr><tr><th>睡墊</th><td data-label="問題">潮濕、塵蟎累積</td><td data-label="做法">可拆洗、每週洗</td><td data-label="效果">高</td></tr><tr><th>散步後</th><td data-label="問題">腳掌與腹部潮濕</td><td data-label="做法">擦乾、尤其趾間</td><td data-label="效果">高</td></tr><tr><th>草地</th><td data-label="問題">雨後潮濕與刺激</td><td data-label="做法">避開雨後、回家清潔</td><td data-label="效果">中</td></tr><tr><th>通風</th><td data-label="問題">密閉空間悶</td><td data-label="做法">對流或循環扇</td><td data-label="效果">中</td></tr></tbody></table><p class="cmp-note">最有效的一步是<strong>擦乾趾間</strong>。這個細節常被忽略。</p></div>
 <h2>二、飲食與日常照護</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>飲食與照護的調整<span>一次只改一項</span></caption><thead><tr><th>項目</th><th>做法</th><th>觀察期</th><th>注意</th></tr></thead><tbody><tr><th>主食穩定</th><td>不頻繁換品牌</td><td>4–8 週</td><td>換食要漸進</td></tr><tr><th>零食單純</th><td>成分越簡單越好</td><td>2 週</td><td>避免重調味</td></tr><tr><th>油脂比例</th><td>依獸醫建議調整</td><td>4 週</td><td>不自行加量</td></tr><tr><th>飲水</th><td>多點、每天換</td><td>持續</td><td>—</td></tr><tr><th>梳毛</th><td>每週 2–3 次</td><td>持續</td><td>帶走廢毛與皮屑</td></tr><tr><th>洗澡</th><td>3–4 週一次</td><td>持續</td><td>務必吹乾</td></tr></tbody></table><p class="cmp-note">換食或換產品時，<strong>一次只改一項</strong>，才能判斷有沒有效。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>飲食與照護的調整<span>一次只改一項</span></caption><thead><tr><th>項目</th><th>做法</th><th>觀察期</th><th>注意</th></tr></thead><tbody><tr><th>主食穩定</th><td data-label="做法">不頻繁換品牌</td><td data-label="觀察期">4–8 週</td><td data-label="注意">換食要漸進</td></tr><tr><th>零食單純</th><td data-label="做法">成分越簡單越好</td><td data-label="觀察期">2 週</td><td data-label="注意">避免重調味</td></tr><tr><th>油脂比例</th><td data-label="做法">依獸醫建議調整</td><td data-label="觀察期">4 週</td><td data-label="注意">不自行加量</td></tr><tr><th>飲水</th><td data-label="做法">多點、每天換</td><td data-label="觀察期">持續</td><td data-label="注意">—</td></tr><tr><th>梳毛</th><td data-label="做法">每週 2–3 次</td><td data-label="觀察期">持續</td><td data-label="注意">帶走廢毛與皮屑</td></tr><tr><th>洗澡</th><td data-label="做法">3–4 週一次</td><td data-label="觀察期">持續</td><td data-label="注意">務必吹乾</td></tr></tbody></table><p class="cmp-note">換食或換產品時，<strong>一次只改一項</strong>，才能判斷有沒有效。</p></div>
 <h2>三、記錄的力量</h2>
 <p>用一張表記下：日期、飲食、散步地點、皮膚狀況。兩週後回看，常會找到關聯。</p>
 <p>例如「每次雨後去草地，隔天就開始抓」。</p>

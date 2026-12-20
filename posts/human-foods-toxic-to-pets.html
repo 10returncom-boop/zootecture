@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,12 +456,12 @@ main.container article{min-width:0;max-width:100%}
 <p>差別在於：哪一種食物、什麼體型、多長時間之內。</p>
 <h2>一、六類高風險食物：風險不是同一級</h2>
 <p>先講清楚，這不是完整清單，但是最常見的前六名。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>六類高風險人類食物<span>依危險程度排序，不是依常見度</span></caption><thead><tr><th>食物</th><th>主要風險</th><th>貓狗敏感度</th><th>少量也可能出事</th></tr></thead><tbody><tr><th>木糖醇（代糖）</th><td>血糖快速下降</td><td>狗極敏感</td><td class="warn">是</td></tr><tr><th>葡萄與葡萄乾</th><td>腎臟負擔</td><td>狗較常見</td><td class="warn">是</td></tr><tr><th>巧克力</th><td>心跳與神經興奮</td><td>狗＞貓</td><td>依純度而定</td></tr><tr><th>洋蔥、蒜、韭菜</th><td>紅血球受損</td><td>貓狗皆敏感</td><td>濃縮粉末更危險</td></tr><tr><th>酒精</th><td>神經抑制</td><td>皆敏感</td><td class="warn">是</td></tr><tr><th>夏威夷豆</th><td>無力、後肢顫抖</td><td>狗</td><td>少量即可能</td></tr></tbody></table><p class="cmp-note">體型越小，<strong>同樣份量的相對風險越高</strong>。三公斤的貓與三十公斤的狗，吃同一塊蛋糕是兩件事。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>六類高風險人類食物<span>依危險程度排序，不是依常見度</span></caption><thead><tr><th>食物</th><th>主要風險</th><th>貓狗敏感度</th><th>少量也可能出事</th></tr></thead><tbody><tr><th>木糖醇（代糖）</th><td data-label="主要風險">血糖快速下降</td><td data-label="貓狗敏感度">狗極敏感</td><td class="warn" data-label="少量也可能出事">是</td></tr><tr><th>葡萄與葡萄乾</th><td data-label="主要風險">腎臟負擔</td><td data-label="貓狗敏感度">狗較常見</td><td class="warn" data-label="少量也可能出事">是</td></tr><tr><th>巧克力</th><td data-label="主要風險">心跳與神經興奮</td><td data-label="貓狗敏感度">狗＞貓</td><td data-label="少量也可能出事">依純度而定</td></tr><tr><th>洋蔥、蒜、韭菜</th><td data-label="主要風險">紅血球受損</td><td data-label="貓狗敏感度">貓狗皆敏感</td><td data-label="少量也可能出事">濃縮粉末更危險</td></tr><tr><th>酒精</th><td data-label="主要風險">神經抑制</td><td data-label="貓狗敏感度">皆敏感</td><td class="warn" data-label="少量也可能出事">是</td></tr><tr><th>夏威夷豆</th><td data-label="主要風險">無力、後肢顫抖</td><td data-label="貓狗敏感度">狗</td><td data-label="少量也可能出事">少量即可能</td></tr></tbody></table><p class="cmp-note">體型越小，<strong>同樣份量的相對風險越高</strong>。三公斤的貓與三十公斤的狗，吃同一塊蛋糕是兩件事。</p></div>
 <h2>二、時間軸：什麼時候會出現狀況</h2>
 <p>知道時間軸，你才知道「現在要不要衝」。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/human-foods-toxic-to-pets-2.webp" alt="餐桌上的地雷：貓狗誤食人類食物的風險分級與現場處理順序｜寵物健康" title="餐桌上的地雷：貓狗誤食人類食物的風險分級與現場處理順序" loading="lazy"><figcaption></figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>誤食後常見時間軸與行動建議<span>以最後一次進食時間起算</span></caption><thead><tr><th>時間</th><th>可能出現</th><th>你要做的事</th><th>是否需要就醫</th></tr></thead><tbody><tr><th>0–30 分鐘</th><td>多半無症狀</td><td>保留包裝、記下份量</td><td>視食物種類</td></tr><tr><th>30–120 分鐘</th><td>嘔吐、流口水、躁動</td><td>電話諮詢並準備出門</td><td class="warn">多數需要</td></tr><tr><th>2–6 小時</th><td>無力、心跳變化</td><td>直接就醫，不再觀察</td><td class="warn">是</td></tr><tr><th>6–24 小時</th><td>腹瀉、精神差、尿量變化</td><td>就醫並帶尿液資訊</td><td class="warn">是</td></tr><tr><th>24 小時後</th><td>可能延遲出現</td><td>持續觀察 3 天</td><td>有異常即就醫</td></tr></tbody></table><p class="cmp-note">葡萄與木糖醇的狀況<strong>可能延後出現</strong>，所以「現在看起來沒事」不等於安全。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>誤食後常見時間軸與行動建議<span>以最後一次進食時間起算</span></caption><thead><tr><th>時間</th><th>可能出現</th><th>你要做的事</th><th>是否需要就醫</th></tr></thead><tbody><tr><th>0–30 分鐘</th><td data-label="可能出現">多半無症狀</td><td data-label="你要做的事">保留包裝、記下份量</td><td data-label="是否需要就醫">視食物種類</td></tr><tr><th>30–120 分鐘</th><td data-label="可能出現">嘔吐、流口水、躁動</td><td data-label="你要做的事">電話諮詢並準備出門</td><td class="warn" data-label="是否需要就醫">多數需要</td></tr><tr><th>2–6 小時</th><td data-label="可能出現">無力、心跳變化</td><td data-label="你要做的事">直接就醫，不再觀察</td><td class="warn" data-label="是否需要就醫">是</td></tr><tr><th>6–24 小時</th><td data-label="可能出現">腹瀉、精神差、尿量變化</td><td data-label="你要做的事">就醫並帶尿液資訊</td><td class="warn" data-label="是否需要就醫">是</td></tr><tr><th>24 小時後</th><td data-label="可能出現">可能延遲出現</td><td data-label="你要做的事">持續觀察 3 天</td><td data-label="是否需要就醫">有異常即就醫</td></tr></tbody></table><p class="cmp-note">葡萄與木糖醇的狀況<strong>可能延後出現</strong>，所以「現在看起來沒事」不等於安全。</p></div>
 <h2>三、現場處理順序：四步，不要跳</h2>
 <ol>
 <li><strong>移開食物</strong>：先斷絕繼續吃，再談其他。</li>

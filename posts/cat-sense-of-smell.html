@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,7 +455,7 @@ main.container article{min-width:0;max-width:100%}
 <p>哪裡是自己的、哪裡有陌生味道、誰剛回來、哪個角落變了，牠全都清楚。</p>
 <p>理解這件事，很多行為問題就說得通了。</p>
 <h2>一、嗅覺能力：差距有多大</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>人與貓的嗅覺比較<span>不是「比較靈」，是不同系統</span></caption><thead><tr><th>項目</th><th>人類</th><th>貓</th><th>意義</th></tr></thead><tbody><tr><th>嗅覺受器</th><td>約 500 萬</td><td>約 2 億</td><td>解析度差距大</td></tr><tr><th>犁鼻器</th><td>退化</td><td>發達</td><td>可分析費洛蒙</td></tr><tr><th>氣味記憶</th><td>中</td><td class="good">強</td><td>記得住很久</td></tr><tr><th>氣味定位</th><td>弱</td><td>強</td><td>可判斷方向</td></tr><tr><th>對強香反應</th><td>低</td><td class="warn">高</td><td>精油、香氛負擔</td></tr></tbody></table><p class="cmp-note">那個「張嘴聞」的動作叫<strong>裂唇嗅反應</strong>，是牠在用犁鼻器分析氣味，不是表情怪。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>人與貓的嗅覺比較<span>不是「比較靈」，是不同系統</span></caption><thead><tr><th>項目</th><th>人類</th><th>貓</th><th>意義</th></tr></thead><tbody><tr><th>嗅覺受器</th><td data-label="人類">約 500 萬</td><td data-label="貓">約 2 億</td><td data-label="意義">解析度差距大</td></tr><tr><th>犁鼻器</th><td data-label="人類">退化</td><td data-label="貓">發達</td><td data-label="意義">可分析費洛蒙</td></tr><tr><th>氣味記憶</th><td data-label="人類">中</td><td class="good" data-label="貓">強</td><td data-label="意義">記得住很久</td></tr><tr><th>氣味定位</th><td data-label="人類">弱</td><td data-label="貓">強</td><td data-label="意義">可判斷方向</td></tr><tr><th>對強香反應</th><td data-label="人類">低</td><td class="warn" data-label="貓">高</td><td data-label="意義">精油、香氛負擔</td></tr></tbody></table><p class="cmp-note">那個「張嘴聞」的動作叫<strong>裂唇嗅反應</strong>，是牠在用犁鼻器分析氣味，不是表情怪。</p></div>
 <h2>二、氣味的功能：三個用途</h2>
 <p><strong>一、辨識</strong>：牠靠氣味確認「這是我的人」。你出差三天回來，牠會先聞再決定要不要理你。</p>
 <p><strong>二、領域</strong>：臉頰、下巴、尾巴根部有腺體，蹭家具就是在簽名。</p>
@@ -450,7 +464,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-sense-of-smell-2.webp" alt="對貓咪來說，世界主要靠鼻子「聞」出來！它們小小的鼻子藏著超強嗅覺，就像超級探測儀，能判斷環境安全與否｜貓咪物語" title="對貓咪來說，世界主要靠鼻子「聞」出來！它們小小的鼻子藏著超強嗅覺，就像超級探測儀，能判斷環境安全與否" loading="lazy"><figcaption>對貓咪來說，世界主要靠鼻子「聞」出來！它們小小的鼻子藏著超強嗅覺，就像超級探測儀，能判斷環境安全與否</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-sense-of-smell-3.webp" alt="貓的世界是用聞的：嗅覺能力、氣味標記與居家氣味的安排｜貓咪物語" title="貓的世界是用聞的：嗅覺能力、氣味標記與居家氣味的安排" loading="lazy"><figcaption></figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>常見氣味變化與貓的反應<span>行為問題常從這裡來</span></caption><thead><tr><th>變化</th><th>常見反應</th><th>原因</th><th>做法</th></tr></thead><tbody><tr><th>搬家</th><td>躲藏、亂尿</td><td>地圖全毀</td><td>先布置一間「原味房」</td></tr><tr><th>新家具</th><td>不敢接近、繞路</td><td>陌生氣味</td><td>放舊布、等牠自己靠近</td></tr><tr><th>換洗衣精</th><td>躲你、不親</td><td>你的味道變了</td><td>換回或稀釋</td></tr><tr><th>新貓砂</th><td>拒用、亂尿</td><td>氣味不同</td><td>新舊混用一週</td></tr><tr><th>香氛／精油</th><td>打噴嚏、躲開</td><td class="warn">嗅覺刺激過強</td><td>避免使用</td></tr><tr><th>訪客</th><td>躲、緊張</td><td>陌生氣味入侵</td><td>提供高處退路</td></tr></tbody></table><p class="cmp-note">搬家時最有用的做法：<strong>先讓一個房間保持原樣</strong>，放牠的舊墊子與砂盆，等牠穩定再說。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>常見氣味變化與貓的反應<span>行為問題常從這裡來</span></caption><thead><tr><th>變化</th><th>常見反應</th><th>原因</th><th>做法</th></tr></thead><tbody><tr><th>搬家</th><td data-label="常見反應">躲藏、亂尿</td><td data-label="原因">地圖全毀</td><td data-label="做法">先布置一間「原味房」</td></tr><tr><th>新家具</th><td data-label="常見反應">不敢接近、繞路</td><td data-label="原因">陌生氣味</td><td data-label="做法">放舊布、等牠自己靠近</td></tr><tr><th>換洗衣精</th><td data-label="常見反應">躲你、不親</td><td data-label="原因">你的味道變了</td><td data-label="做法">換回或稀釋</td></tr><tr><th>新貓砂</th><td data-label="常見反應">拒用、亂尿</td><td data-label="原因">氣味不同</td><td data-label="做法">新舊混用一週</td></tr><tr><th>香氛／精油</th><td data-label="常見反應">打噴嚏、躲開</td><td class="warn" data-label="原因">嗅覺刺激過強</td><td data-label="做法">避免使用</td></tr><tr><th>訪客</th><td data-label="常見反應">躲、緊張</td><td data-label="原因">陌生氣味入侵</td><td data-label="做法">提供高處退路</td></tr></tbody></table><p class="cmp-note">搬家時最有用的做法：<strong>先讓一個房間保持原樣</strong>，放牠的舊墊子與砂盆，等牠穩定再說。</p></div>
 <h2>四、實用做法：把氣味變成工具</h2>
 <ol>
 <li><strong>搬家</strong>：舊布、舊砂、舊玩具先進新家。</li>

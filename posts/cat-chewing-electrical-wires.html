@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -450,9 +464,9 @@ main.container article{min-width:0;max-width:100%}
 <p>延長線、充電線、耳機線，垂在那裡就會隨氣流微微晃動。對貓來說，那是一個「活著的目標」。</p>
 <p>再加上咬下去有阻力、有回饋，這種手感對獵人來說很有成就感。所以有些貓不是餓、不是無聊，就是單純覺得好玩。</p>
 <h2>家裡最危險的五個位置</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>高風險電線位置檢查表<span>一個下午就能全部檢查完</span></caption><thead><tr><th>位置</th><th>為什麼吸引貓</th><th>風險</th><th>防護做法</th></tr></thead><tbody><tr><th>書桌後方</th><td>線多、隱蔽、有灰塵味</td><td class="warn">高</td><td>整線槽＋束帶固定</td></tr><tr><th>床邊充電線</th><td>垂在床邊，會晃</td><td class="warn">極高</td><td>改用短線、用完收起</td></tr><tr><th>電視櫃後</th><td>延長線集中、縫隙多</td><td class="warn">高</td><td>硬質套管＋擋板</td></tr><tr><th>冷氣、除濕機電源</th><td>貼地、容易被當獵物</td><td>中高</td><td>走線貼牆、加護蓋</td></tr><tr><th>窗簾、落地燈</th><td>線垂到地面，隨風擺</td><td>中</td><td>縮短長度、綁高</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>越「垂」的線越危險</strong>。貓對垂墜物的興趣，遠高於沿牆固定的線。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>高風險電線位置檢查表<span>一個下午就能全部檢查完</span></caption><thead><tr><th>位置</th><th>為什麼吸引貓</th><th>風險</th><th>防護做法</th></tr></thead><tbody><tr><th>書桌後方</th><td data-label="為什麼吸引貓">線多、隱蔽、有灰塵味</td><td class="warn" data-label="風險">高</td><td data-label="防護做法">整線槽＋束帶固定</td></tr><tr><th>床邊充電線</th><td data-label="為什麼吸引貓">垂在床邊，會晃</td><td class="warn" data-label="風險">極高</td><td data-label="防護做法">改用短線、用完收起</td></tr><tr><th>電視櫃後</th><td data-label="為什麼吸引貓">延長線集中、縫隙多</td><td class="warn" data-label="風險">高</td><td data-label="防護做法">硬質套管＋擋板</td></tr><tr><th>冷氣、除濕機電源</th><td data-label="為什麼吸引貓">貼地、容易被當獵物</td><td data-label="風險">中高</td><td data-label="防護做法">走線貼牆、加護蓋</td></tr><tr><th>窗簾、落地燈</th><td data-label="為什麼吸引貓">線垂到地面，隨風擺</td><td data-label="風險">中</td><td data-label="防護做法">縮短長度、綁高</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>越「垂」的線越危險</strong>。貓對垂墜物的興趣，遠高於沿牆固定的線。</p></div>
 <h2>四種防護做法，哪個真的有用？</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>防咬方案比較表<span>按「實際有效性」排序，不是按價格</span></caption><thead><tr><th>做法</th><th>有效性</th><th>成本</th><th>施工難度</th><th>備註</th></tr></thead><tbody><tr><th>整線槽＋束帶固定</th><td>★★★★★</td><td class="good">低</td><td>低</td><td class="good">最推薦，直接把線變不見</td></tr><tr><th>硬質塑膠套管</th><td>★★★★</td><td>低</td><td>低</td><td>適合局部外露段</td></tr><tr><th>收線隱藏（走牆角、進櫃）</th><td>★★★★★</td><td>中</td><td>中</td><td>裝潢時做最省事</td></tr><tr><th>防咬噴劑</th><td>★★</td><td>低</td><td>零</td><td class="warn">味道會揮發，需要一直補</td></tr><tr><th>只用膠帶纏</th><td>★</td><td class="good">零</td><td>低</td><td class="warn">貓還是會咬，膠帶還可能被吃</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>能「藏」就不要「擋」</strong>。貓的耐心比你想的久，擋得住三天，擋不住三個月。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>防咬方案比較表<span>按「實際有效性」排序，不是按價格</span></caption><thead><tr><th>做法</th><th>有效性</th><th>成本</th><th>施工難度</th><th>備註</th></tr></thead><tbody><tr><th>整線槽＋束帶固定</th><td data-label="有效性">★★★★★</td><td class="good" data-label="成本">低</td><td data-label="施工難度">低</td><td class="good" data-label="備註">最推薦，直接把線變不見</td></tr><tr><th>硬質塑膠套管</th><td data-label="有效性">★★★★</td><td data-label="成本">低</td><td data-label="施工難度">低</td><td data-label="備註">適合局部外露段</td></tr><tr><th>收線隱藏（走牆角、進櫃）</th><td data-label="有效性">★★★★★</td><td data-label="成本">中</td><td data-label="施工難度">中</td><td data-label="備註">裝潢時做最省事</td></tr><tr><th>防咬噴劑</th><td data-label="有效性">★★</td><td data-label="成本">低</td><td data-label="施工難度">零</td><td class="warn" data-label="備註">味道會揮發，需要一直補</td></tr><tr><th>只用膠帶纏</th><td data-label="有效性">★</td><td class="good" data-label="成本">零</td><td data-label="施工難度">低</td><td class="warn" data-label="備註">貓還是會咬，膠帶還可能被吃</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>能「藏」就不要「擋」</strong>。貓的耐心比你想的久，擋得住三天，擋不住三個月。</p></div>
 <h2>發現咬痕，先做這三件事</h2>
 <ol>
 <li><strong>立刻斷電、換線</strong>：有咬痕的線不要再使用，尤其是內層已經露出的。不要用膠帶纏一纏繼續用。</li>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -443,7 +457,7 @@ main.container article{min-width:0;max-width:100%}
 <p>貓對廁所的要求比你想得高：粉塵不能嗆、砂要踩得穩、尿完不能濕腳、味道不能燻。任何一項不合格，牠的解法就是「換地方上」。而憋尿對貓來說，代價很高。</p>
 <p>這篇不談品牌，只談參數。看完你自己就會篩。</p>
 <h2>一、四種主流材質，先搞清楚差異</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種貓砂材質對照<span>沒有全能款，只有適合你家的組合</span></caption><thead><tr><th>材質</th><th>結團力</th><th>粉塵</th><th>除臭</th><th>可沖馬桶</th><th>主要缺點</th></tr></thead><tbody><tr><th>豆腐砂</th><td>中高</td><td>低</td><td>好</td><td>可（少量）</td><td>潮濕易軟、單價偏高</td></tr><tr><th>礦砂</th><td>強</td><td class="warn">中高（便宜款）</td><td>穩定</td><td>不可</td><td>重、粉塵、垃圾量大</td></tr><tr><th>混合砂</th><td>強</td><td>中低</td><td>好</td><td>部分可</td><td>品質落差大，要看比例</td></tr><tr><th>木屑砂</th><td>弱（多為崩解式）</td><td>低</td><td>中</td><td>不可</td><td>不結團、需雙層盆</td></tr></tbody></table><p class="cmp-note">先想一件事：<strong>你家通風好不好、願不願意每天鏟</strong>。通風差又懶得鏟，選礦砂會很辛苦；願意每天清，豆腐砂或混合砂都好用。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四種貓砂材質對照<span>沒有全能款，只有適合你家的組合</span></caption><thead><tr><th>材質</th><th>結團力</th><th>粉塵</th><th>除臭</th><th>可沖馬桶</th><th>主要缺點</th></tr></thead><tbody><tr><th>豆腐砂</th><td data-label="結團力">中高</td><td data-label="粉塵">低</td><td data-label="除臭">好</td><td data-label="可沖馬桶">可（少量）</td><td data-label="主要缺點">潮濕易軟、單價偏高</td></tr><tr><th>礦砂</th><td data-label="結團力">強</td><td class="warn" data-label="粉塵">中高（便宜款）</td><td data-label="除臭">穩定</td><td data-label="可沖馬桶">不可</td><td data-label="主要缺點">重、粉塵、垃圾量大</td></tr><tr><th>混合砂</th><td data-label="結團力">強</td><td data-label="粉塵">中低</td><td data-label="除臭">好</td><td data-label="可沖馬桶">部分可</td><td data-label="主要缺點">品質落差大，要看比例</td></tr><tr><th>木屑砂</th><td data-label="結團力">弱（多為崩解式）</td><td data-label="粉塵">低</td><td data-label="除臭">中</td><td data-label="可沖馬桶">不可</td><td data-label="主要缺點">不結團、需雙層盆</td></tr></tbody></table><p class="cmp-note">先想一件事：<strong>你家通風好不好、願不願意每天鏟</strong>。通風差又懶得鏟，選礦砂會很辛苦；願意每天清，豆腐砂或混合砂都好用。</p></div>
 <p>還有一個常被忽略的變數是貓的偏好。有些貓討厭豆腐砂的顆粒感，有些貓嫌礦砂太硬。換砂之前，先放一盆新砂在旁邊讓牠自己選，比猜半天有效。</p>
 <h2>二、參數一：粉塵，直接影響呼吸道</h2>
 <p>粉塵不是「看起來髒」而已。細小粉末會飄在空氣裡，貓每天低頭扒砂，等於每天吸一次。長期下來容易打噴嚏、眼睛紅、呼吸道敏感。</p>
@@ -464,7 +478,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>五、中段：九天換砂節奏，不要一次全換</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-litter-selection-parameters-2.webp" alt="換新貓砂不要一次全換，用九天漸進替換，貓咪才不會抗拒｜萌寵日常" title="換新貓砂不要一次全換，用九天漸進替換，貓咪才不會抗拒" loading="lazy"><figcaption>換新貓砂不要一次全換，用九天漸進替換，貓咪才不會抗拒</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>換砂與維護節奏表<span>按這張表走，貓幾乎不會抗議</span></caption><thead><tr><th>時間</th><th>新舊比例</th><th>要做的事</th><th>觀察重點</th></tr></thead><tbody><tr><th>第 1–3 天</th><td>舊 7：新 3</td><td>混合均勻，放在原位置</td><td>有沒有刻意避開新砂區</td></tr><tr><th>第 4–6 天</th><td>舊 5：新 5</td><td>維持每天鏟、補砂</td><td>使用次數是否下降</td></tr><tr><th>第 7–9 天</th><td>舊 3：新 7</td><td>整盆換新前先清洗盆子</td><td>有沒有開始在盆外聞</td></tr><tr><th>第 10 天後</th><td>全新砂</td><td>每週整盆換、每月清洗盆</td><td>尿量與頻率是否正常</td></tr></tbody></table><p class="cmp-note">如果中途出現憋尿、在盆外徘徊，退回上一階段，多撐三天再往前。貓的適應速度比狗慢很多。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>換砂與維護節奏表<span>按這張表走，貓幾乎不會抗議</span></caption><thead><tr><th>時間</th><th>新舊比例</th><th>要做的事</th><th>觀察重點</th></tr></thead><tbody><tr><th>第 1–3 天</th><td data-label="新舊比例">舊 7：新 3</td><td data-label="要做的事">混合均勻，放在原位置</td><td data-label="觀察重點">有沒有刻意避開新砂區</td></tr><tr><th>第 4–6 天</th><td data-label="新舊比例">舊 5：新 5</td><td data-label="要做的事">維持每天鏟、補砂</td><td data-label="觀察重點">使用次數是否下降</td></tr><tr><th>第 7–9 天</th><td data-label="新舊比例">舊 3：新 7</td><td data-label="要做的事">整盆換新前先清洗盆子</td><td data-label="觀察重點">有沒有開始在盆外聞</td></tr><tr><th>第 10 天後</th><td data-label="新舊比例">全新砂</td><td data-label="要做的事">每週整盆換、每月清洗盆</td><td data-label="觀察重點">尿量與頻率是否正常</td></tr></tbody></table><p class="cmp-note">如果中途出現憋尿、在盆外徘徊，退回上一階段，多撐三天再往前。貓的適應速度比狗慢很多。</p></div>
 <h2>六、砂盆本身也要檢查</h2>
 <p>再好的砂，配上不合適的盆也白搭。四個基本原則：</p>
 <ol>

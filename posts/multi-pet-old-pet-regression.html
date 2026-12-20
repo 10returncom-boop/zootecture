@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,11 +455,11 @@ main.container article{min-width:0;max-width:100%}
 <p>很多飼主以為是「吃醋」，其實是<strong>資源與地位感被打破</strong>。</p>
 <p>處理原則不是處罰舊的，也不是偏愛新的，是重建秩序。</p>
 <h2>一、五種退化行為與原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>退化行為與真正原因<span>不是報復</span></caption><thead><tr><th>行為</th><th>真正原因</th><th>常見誤解</th><th>優先處理</th></tr></thead><tbody><tr><th>亂尿</th><td>領域與砂盆壓力</td><td>報復</td><td>砂盆數量與位置</td></tr><tr><th>躲藏</th><td>安全感不足</td><td>自閉</td><td>增加高處與出口</td></tr><tr><th>不吃</th><td>資源競爭</td><td>挑食</td><td>分開餵食</td></tr><tr><th>黏人</th><td>地位不確定</td><td>撒嬌</td><td>固定一對一時間</td></tr><tr><th>攻擊新成員</th><td>防禦與界線</td><td>兇</td><td>降低相遇頻率</td></tr></tbody></table><p class="cmp-note">最常見的誤判是<strong>把亂尿當報復</strong>。處罰只會讓牠更沒安全感。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>退化行為與真正原因<span>不是報復</span></caption><thead><tr><th>行為</th><th>真正原因</th><th>常見誤解</th><th>優先處理</th></tr></thead><tbody><tr><th>亂尿</th><td data-label="真正原因">領域與砂盆壓力</td><td data-label="常見誤解">報復</td><td data-label="優先處理">砂盆數量與位置</td></tr><tr><th>躲藏</th><td data-label="真正原因">安全感不足</td><td data-label="常見誤解">自閉</td><td data-label="優先處理">增加高處與出口</td></tr><tr><th>不吃</th><td data-label="真正原因">資源競爭</td><td data-label="常見誤解">挑食</td><td data-label="優先處理">分開餵食</td></tr><tr><th>黏人</th><td data-label="真正原因">地位不確定</td><td data-label="常見誤解">撒嬌</td><td data-label="優先處理">固定一對一時間</td></tr><tr><th>攻擊新成員</th><td data-label="真正原因">防禦與界線</td><td data-label="常見誤解">兇</td><td data-label="優先處理">降低相遇頻率</td></tr></tbody></table><p class="cmp-note">最常見的誤判是<strong>把亂尿當報復</strong>。處罰只會讓牠更沒安全感。</p></div>
 <h2>二、分階段修復</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/multi-pet-old-pet-regression-2.webp" alt="新成員來了，舊毛孩開始亂尿：多寵家庭的退化行為怎麼處理｜寵物教育" title="新成員來了，舊毛孩開始亂尿：多寵家庭的退化行為怎麼處理" loading="lazy"><figcaption></figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>四階段修復流程<span>寧慢不要快</span></caption><thead><tr><th>階段</th><th>時間</th><th>做法</th><th>觀察</th></tr></thead><tbody><tr><th>分區</th><td>第 1 週</td><td>完全分開，各自生活</td><td>舊毛孩是否恢復進食</td></tr><tr><th>氣味</th><td>第 1–2 週</td><td>交換布料、隔門相處</td><td>是否願意靠近門</td></tr><tr><th>短暫見面</th><td>第 3 週</td><td>3–5 分鐘，有零食</td><td>是否出現警訊</td></tr><tr><th>共處</th><td>第 4 週起</td><td>延長時間、增加資源</td><td>是否回穩</td></tr></tbody></table><p class="cmp-note"><strong>資源要加倍</strong>：砂盆、水碗、睡窩、藏身處各多一套。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四階段修復流程<span>寧慢不要快</span></caption><thead><tr><th>階段</th><th>時間</th><th>做法</th><th>觀察</th></tr></thead><tbody><tr><th>分區</th><td data-label="時間">第 1 週</td><td data-label="做法">完全分開，各自生活</td><td data-label="觀察">舊毛孩是否恢復進食</td></tr><tr><th>氣味</th><td data-label="時間">第 1–2 週</td><td data-label="做法">交換布料、隔門相處</td><td data-label="觀察">是否願意靠近門</td></tr><tr><th>短暫見面</th><td data-label="時間">第 3 週</td><td data-label="做法">3–5 分鐘，有零食</td><td data-label="觀察">是否出現警訊</td></tr><tr><th>共處</th><td data-label="時間">第 4 週起</td><td data-label="做法">延長時間、增加資源</td><td data-label="觀察">是否回穩</td></tr></tbody></table><p class="cmp-note"><strong>資源要加倍</strong>：砂盆、水碗、睡窩、藏身處各多一套。</p></div>
 <h2>三、五個不敗原則</h2>
 <ol>
 <li><strong>先舊後新</strong>：先照顧舊毛孩的情緒。</li>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,11 +454,11 @@ main.container article{min-width:0;max-width:100%}
 <p>台灣的濕度，對毛孩的皮膚是長期的考驗。</p>
 <p>很多反覆的狀況，不是照護不勤，是<strong>環境太濕</strong>。</p>
 <h2>一、五個環境指標</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>五個該監控的環境數字<span>濕度最關鍵</span></caption><thead><tr><th>指標</th><th>理想範圍</th><th>過高的影響</th><th>做法</th></tr></thead><tbody><tr><th>相對濕度</th><td>50–60%</td><td class="warn">皮膚與被毛負擔</td><td>除濕機</td></tr><tr><th>睡墊濕度</th><td>乾爽</td><td>長時間悶</td><td>可拆洗、日曬</td></tr><tr><th>地板</th><td>乾燥</td><td>腹部長時間接觸</td><td>拖後通風</td></tr><tr><th>通風</th><td>有空氣流動</td><td>悶、異味</td><td>循環扇</td></tr><tr><th>日照</th><td>每日適度</td><td>完全陰暗易潮</td><td>開窗或除濕</td></tr></tbody></table><p class="cmp-note">買一台濕度計，比買任何產品都值得。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五個該監控的環境數字<span>濕度最關鍵</span></caption><thead><tr><th>指標</th><th>理想範圍</th><th>過高的影響</th><th>做法</th></tr></thead><tbody><tr><th>相對濕度</th><td data-label="理想範圍">50–60%</td><td class="warn" data-label="過高的影響">皮膚與被毛負擔</td><td data-label="做法">除濕機</td></tr><tr><th>睡墊濕度</th><td data-label="理想範圍">乾爽</td><td data-label="過高的影響">長時間悶</td><td data-label="做法">可拆洗、日曬</td></tr><tr><th>地板</th><td data-label="理想範圍">乾燥</td><td data-label="過高的影響">腹部長時間接觸</td><td data-label="做法">拖後通風</td></tr><tr><th>通風</th><td data-label="理想範圍">有空氣流動</td><td data-label="過高的影響">悶、異味</td><td data-label="做法">循環扇</td></tr><tr><th>日照</th><td data-label="理想範圍">每日適度</td><td data-label="過高的影響">完全陰暗易潮</td><td data-label="做法">開窗或除濕</td></tr></tbody></table><p class="cmp-note">買一台濕度計，比買任何產品都值得。</p></div>
 <h2>二、每日擦乾流程</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-humidity-skin-care-2.webp" alt="保持乾燥、正確照護、環境清潔、強化皮膚抵抗力」四大重點，耐心護理、不隨意中斷照護，就能徹底斷根黴菌感染，讓毛孩皮膚恢復健康、毛量順利長回來。｜寵物健康" title="保持乾燥、正確照護、環境清潔、強化皮膚抵抗力」四大重點，耐心護理、不隨意中斷照護，就能徹底斷根黴菌感染，讓毛孩皮膚恢復健康、毛量順利長回來。" loading="lazy"><figcaption>保持乾燥、正確照護、環境清潔、強化皮膚抵抗力」四大重點，耐心護理、不隨意中斷照護，就能徹底斷根黴菌感染，讓毛孩皮膚恢復健康、毛量順利長回來。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>每日五步驟<span>散步與如廁後</span></caption><thead><tr><th>步驟</th><th>部位</th><th>工具</th><th>注意</th></tr></thead><tbody><tr><th>1</th><td>腳掌</td><td>乾毛巾</td><td>趾間要擦到</td></tr><tr><th>2</th><td>腹部</td><td>乾毛巾</td><td>短腿犬重點</td></tr><tr><th>3</th><td>腋下與股溝</td><td>紙巾</td><td>易積濕</td></tr><tr><th>4</th><td>耳朵外側</td><td>乾布</td><td>不深入耳道</td></tr><tr><th>5</th><td>被毛</td><td>吸水毛巾</td><td>長毛分層擦</td></tr></tbody></table><p class="cmp-note">最容易漏的是<strong>趾間</strong>。那裡悶住最容易出狀況。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>每日五步驟<span>散步與如廁後</span></caption><thead><tr><th>步驟</th><th>部位</th><th>工具</th><th>注意</th></tr></thead><tbody><tr><th>1</th><td data-label="部位">腳掌</td><td data-label="工具">乾毛巾</td><td data-label="注意">趾間要擦到</td></tr><tr><th>2</th><td data-label="部位">腹部</td><td data-label="工具">乾毛巾</td><td data-label="注意">短腿犬重點</td></tr><tr><th>3</th><td data-label="部位">腋下與股溝</td><td data-label="工具">紙巾</td><td data-label="注意">易積濕</td></tr><tr><th>4</th><td data-label="部位">耳朵外側</td><td data-label="工具">乾布</td><td data-label="注意">不深入耳道</td></tr><tr><th>5</th><td data-label="部位">被毛</td><td data-label="工具">吸水毛巾</td><td data-label="注意">長毛分層擦</td></tr></tbody></table><p class="cmp-note">最容易漏的是<strong>趾間</strong>。那裡悶住最容易出狀況。</p></div>
 <h2>三、每週安排</h2>
 <ol>
 <li><strong>洗睡墊</strong>：60 度以上或日曬。</li>

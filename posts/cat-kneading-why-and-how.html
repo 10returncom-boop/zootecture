@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>踏踏（很多人叫踩奶）是貓最沒有防備的行為之一。牠一邊踩，一邊可能呼嚕、半閉眼、甚至流口水。那個狀態裡，牠完全放鬆。</p>
 <p>但為什麼要踩？為什麼有些貓一輩子不踩？這篇把它講清楚。</p>
 <h2>一、踏踏的四種情境</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>踏踏發生的四種情境<span>同一個動作，四種心理</span></caption><thead><tr><th>情境</th><th>貓的狀態</th><th>常見表現</th><th>你的回應</th></tr></thead><tbody><tr><th>睡前放鬆</th><td>安全、想睡</td><td>慢慢踩、呼嚕、半閉眼</td><td>不動，讓牠踩完</td></tr><tr><th>討摸討關注</th><td>主動社交</td><td>踩幾下就頂你的手</td><td>輕摸頭部</td></tr><tr><th>整理睡窩</th><td>本能</td><td>在毯子上轉圈再踩</td><td>給一條專屬毯</td></tr><tr><th>發情或壓力</th><td>亢奮</td><td>踩得很急、叫聲多</td><td>觀察是否需評估</td></tr></tbody></table><p class="cmp-note">最常見的是第一種。<strong>踏踏＝我現在很安全</strong>，這是牠把幼貓時期的記憶搬到你身上。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>踏踏發生的四種情境<span>同一個動作，四種心理</span></caption><thead><tr><th>情境</th><th>貓的狀態</th><th>常見表現</th><th>你的回應</th></tr></thead><tbody><tr><th>睡前放鬆</th><td data-label="貓的狀態">安全、想睡</td><td data-label="常見表現">慢慢踩、呼嚕、半閉眼</td><td data-label="你的回應">不動，讓牠踩完</td></tr><tr><th>討摸討關注</th><td data-label="貓的狀態">主動社交</td><td data-label="常見表現">踩幾下就頂你的手</td><td data-label="你的回應">輕摸頭部</td></tr><tr><th>整理睡窩</th><td data-label="貓的狀態">本能</td><td data-label="常見表現">在毯子上轉圈再踩</td><td data-label="你的回應">給一條專屬毯</td></tr><tr><th>發情或壓力</th><td data-label="貓的狀態">亢奮</td><td data-label="常見表現">踩得很急、叫聲多</td><td data-label="你的回應">觀察是否需評估</td></tr></tbody></table><p class="cmp-note">最常見的是第一種。<strong>踏踏＝我現在很安全</strong>，這是牠把幼貓時期的記憶搬到你身上。</p></div>
 <h2>二、為什麼是「你」</h2>
 <p>幼貓吃奶時會用前掌按壓母貓的腹部，促進奶水流出。這個動作跟「溫暖、飽足、安全」綁在一起，變成一種深層的安撫機制。</p>
 <p>長大之後，這個機制還在。當牠找到一個柔軟、溫暖、有熟悉氣味的表面，就會啟動。</p>
@@ -461,7 +475,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-kneading-why-and-how-3.webp" alt="找一條柔軟、厚實、有絨毛感的毯子或毛巾。不要用你心愛的高級棉被或名牌睡衣——因為會被抓壞。｜貓咪物語" title="找一條柔軟、厚實、有絨毛感的毯子或毛巾。不要用你心愛的高級棉被或名牌睡衣——因為會被抓壞。" loading="lazy"><figcaption>找一條柔軟、厚實、有絨毛感的毯子或毛巾。不要用你心愛的高級棉被或名牌睡衣——因為會被抓壞。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-kneading-why-and-how-4.webp" alt="如果貓的踏踏讓你很痛，問題通常出在指甲：  短毛貓：每1-2週剪一次指甲  長毛貓：每2-3週剪一次指甲｜貓咪物語" title="如果貓的踏踏讓你很痛，問題通常出在指甲：  短毛貓：每1-2週剪一次指甲  長毛貓：每2-3週剪一次指甲" loading="lazy"><figcaption>如果貓的踏踏讓你很痛，問題通常出在指甲：  短毛貓：每1-2週剪一次指甲  長毛貓：每2-3週剪一次指甲</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>踏踏疼痛的四個解法<span>不要用拒絕來回應信任</span></caption><thead><tr><th>解法</th><th>做法</th><th>效果</th><th>注意</th></tr></thead><tbody><tr><th>剪指甲</th><td>短毛貓 1–2 週、長毛貓 2–3 週</td><td class="good">最直接</td><td>只剪前端透明處</td></tr><tr><th>墊厚毯</th><td>大腿上鋪絨毯</td><td class="good">高</td><td>選可洗、耐抓的</td></tr><tr><th>引導到毯子</th><td>牠開始踩就輕移到專屬毯</td><td>中高</td><td>不要用推的</td></tr><tr><th>改變姿勢</th><td>側躺，減少腹部受力</td><td>中</td><td>動作要慢</td></tr></tbody></table><p class="cmp-note">不要用「把牠推開」來解決。<strong>被拒絕的踏踏，可能會讓牠以後不再主動親近</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>踏踏疼痛的四個解法<span>不要用拒絕來回應信任</span></caption><thead><tr><th>解法</th><th>做法</th><th>效果</th><th>注意</th></tr></thead><tbody><tr><th>剪指甲</th><td data-label="做法">短毛貓 1–2 週、長毛貓 2–3 週</td><td class="good" data-label="效果">最直接</td><td data-label="注意">只剪前端透明處</td></tr><tr><th>墊厚毯</th><td data-label="做法">大腿上鋪絨毯</td><td class="good" data-label="效果">高</td><td data-label="注意">選可洗、耐抓的</td></tr><tr><th>引導到毯子</th><td data-label="做法">牠開始踩就輕移到專屬毯</td><td data-label="效果">中高</td><td data-label="注意">不要用推的</td></tr><tr><th>改變姿勢</th><td data-label="做法">側躺，減少腹部受力</td><td data-label="效果">中</td><td data-label="注意">動作要慢</td></tr></tbody></table><p class="cmp-note">不要用「把牠推開」來解決。<strong>被拒絕的踏踏，可能會讓牠以後不再主動親近</strong>。</p></div>
 <h2>五、牠的那條毯子，不要洗太乾淨</h2>
 <p>貓對氣味非常敏感。牠特別愛踩的那條毯子或那件衣服，通常有你或牠自己的味道。</p>
 <p>建議：準備一條「專屬踏踏毯」，只在牠踩的時候出現，清洗頻率降低（但要保持乾淨、無塵蟎問題時仍要洗）。氣味的連續性，對貓來說是一種安全感。</p>

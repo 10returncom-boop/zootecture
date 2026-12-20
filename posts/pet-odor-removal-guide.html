@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,13 +456,13 @@ main.container article{min-width:0;max-width:100%}
 <p>而多數人的第一反應是買芳香劑。這通常是最糟的解法，因為它只是把味道疊上去。</p>
 <h2>一、先找源頭：味道通常來自五個地方</h2>
 <p>不是「整個家都有味道」，是某幾個點在持續釋放。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>寵物異味五大來源與處理優先序<span>先處理會持續釋放的那一種</span></caption><thead><tr><th>來源</th><th>味道特徵</th><th>處理方式</th><th>優先度</th></tr></thead><tbody><tr><th>貓砂盆</th><td>氨味、刺鼻</td><td>每日鏟、定期整盆換砂</td><td class="warn">最高</td></tr><tr><th>布質家具</th><td>悶、油脂味</td><td>可拆洗＋深層清潔</td><td>高</td></tr><tr><th>地毯／地墊</th><td>潮、霉味</td><td>曝曬、更換、改用可洗式</td><td>高</td></tr><tr><th>毛孩本身</th><td>體味、口氣</td><td>梳毛、口腔清潔、飲食調整</td><td>中</td></tr><tr><th>牆面／縫隙</th><td>尿味殘留</td><td>酵素清潔、局部處理</td><td>中</td></tr></tbody></table><p class="cmp-note">貓尿的關鍵是<strong>尿酸結晶</strong>，一般清潔劑洗不掉。要選能分解尿酸的酵素型清潔產品，並且「濕敷」讓它有時間作用。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>寵物異味五大來源與處理優先序<span>先處理會持續釋放的那一種</span></caption><thead><tr><th>來源</th><th>味道特徵</th><th>處理方式</th><th>優先度</th></tr></thead><tbody><tr><th>貓砂盆</th><td data-label="味道特徵">氨味、刺鼻</td><td data-label="處理方式">每日鏟、定期整盆換砂</td><td class="warn" data-label="優先度">最高</td></tr><tr><th>布質家具</th><td data-label="味道特徵">悶、油脂味</td><td data-label="處理方式">可拆洗＋深層清潔</td><td data-label="優先度">高</td></tr><tr><th>地毯／地墊</th><td data-label="味道特徵">潮、霉味</td><td data-label="處理方式">曝曬、更換、改用可洗式</td><td data-label="優先度">高</td></tr><tr><th>毛孩本身</th><td data-label="味道特徵">體味、口氣</td><td data-label="處理方式">梳毛、口腔清潔、飲食調整</td><td data-label="優先度">中</td></tr><tr><th>牆面／縫隙</th><td data-label="味道特徵">尿味殘留</td><td data-label="處理方式">酵素清潔、局部處理</td><td data-label="優先度">中</td></tr></tbody></table><p class="cmp-note">貓尿的關鍵是<strong>尿酸結晶</strong>，一般清潔劑洗不掉。要選能分解尿酸的酵素型清潔產品，並且「濕敷」讓它有時間作用。</p></div>
 <h2>二、材質決定你能不能真的除乾淨</h2>
 <p>同樣的味道，落在不同材質上，難度差十倍。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-odor-removal-guide-2.webp" alt="室內長期寵物味怎麼辦｜從源頭改善居家空氣品質｜居家設計" title="室內長期寵物味怎麼辦｜從源頭改善居家空氣品質" loading="lazy"><figcaption>室內長期寵物味怎麼辦｜從源頭改善居家空氣品質</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-odor-removal-guide-3.webp" alt="口腔異味處理：定期刷牙、潔牙零食，口臭會混雜體味瀰漫室內；若持續腐臭味需就醫檢查牙周病。｜居家設計" title="口腔異味處理：定期刷牙、潔牙零食，口臭會混雜體味瀰漫室內；若持續腐臭味需就醫檢查牙周病。" loading="lazy"><figcaption>口腔異味處理：定期刷牙、潔牙零食，口臭會混雜體味瀰漫室內；若持續腐臭味需就醫檢查牙周病。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>常見材質的吸附與清潔難度<span>裝修前就該知道的事</span></caption><thead><tr><th>材質</th><th>吸附程度</th><th>清潔難度</th><th>建議</th></tr></thead><tbody><tr><th>磁磚／石材</th><td>低</td><td>易</td><td class="good">首選</td></tr><tr><th>超耐磨地板</th><td>低</td><td>易</td><td class="good">優先</td></tr><tr><th>短毛地毯</th><td>中</td><td>中</td><td>可機洗者優先</td></tr><tr><th>長毛地毯</th><td>高</td><td>難</td><td class="warn">不建議</td></tr><tr><th>布沙發（不可拆）</th><td>高</td><td>難</td><td class="warn">選可拆洗</td></tr><tr><th>壁紙／軟包</th><td>高</td><td>極難</td><td class="warn">避免</td></tr></tbody></table><p class="cmp-note">裝修階段的一句話：<strong>能拆洗的，才是能除味的</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>常見材質的吸附與清潔難度<span>裝修前就該知道的事</span></caption><thead><tr><th>材質</th><th>吸附程度</th><th>清潔難度</th><th>建議</th></tr></thead><tbody><tr><th>磁磚／石材</th><td data-label="吸附程度">低</td><td data-label="清潔難度">易</td><td class="good" data-label="建議">首選</td></tr><tr><th>超耐磨地板</th><td data-label="吸附程度">低</td><td data-label="清潔難度">易</td><td class="good" data-label="建議">優先</td></tr><tr><th>短毛地毯</th><td data-label="吸附程度">中</td><td data-label="清潔難度">中</td><td data-label="建議">可機洗者優先</td></tr><tr><th>長毛地毯</th><td data-label="吸附程度">高</td><td data-label="清潔難度">難</td><td class="warn" data-label="建議">不建議</td></tr><tr><th>布沙發（不可拆）</th><td data-label="吸附程度">高</td><td data-label="清潔難度">難</td><td class="warn" data-label="建議">選可拆洗</td></tr><tr><th>壁紙／軟包</th><td data-label="吸附程度">高</td><td data-label="清潔難度">極難</td><td class="warn" data-label="建議">避免</td></tr></tbody></table><p class="cmp-note">裝修階段的一句話：<strong>能拆洗的，才是能除味的</strong>。</p></div>
 <h2>三、正確順序：四步，不要跳</h2>
 <ol>
 <li><strong>移除</strong>：清掉排泄物、嘔吐物、被污染的砂。</li>

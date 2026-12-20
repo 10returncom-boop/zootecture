@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -443,7 +457,7 @@ main.container article{min-width:0;max-width:100%}
 <p>你開始懷疑：「這隻貓是不是故意的？」</p>
 <p>老實說，牠不是故意，但也不是巧合。牠只是比你更懂一件事：<strong>注意力是有價值的資源，而你的注意力在忙碌時最值錢</strong>。</p>
 <h2>一、反向關注不是壞習慣，是三件事疊起來</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>反向關注的三個機制<span>不是叛逆，是行為被強化了</span></caption><thead><tr><th>機制</th><th>貓的視角</th><th>你的反應</th><th>結果</th></tr></thead><tbody><tr><th>選擇性注意</th><td>你專注時身體靜止、眼神固定</td><td>推牠、看牠、說話</td><td>牠得到高品質回應</td></tr><tr><th>間歇性增強</th><td>有時成功、有時失敗</td><td>忙的時候才反應</td><td>行為被最強地鞏固</td></tr><tr><th>無聊缺口</th><td>白天睡太久，晚上精力滿</td><td>只有晚上才互動</td><td>夜晚成為活動時段</td></tr></tbody></table><p class="cmp-note">最關鍵的是第二項：<strong>不固定的回應，比每次都有回應更難戒</strong>。這在行為學裡叫間歇性增強，也是貓最容易被養成「壓鍵盤」的原因。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>反向關注的三個機制<span>不是叛逆，是行為被強化了</span></caption><thead><tr><th>機制</th><th>貓的視角</th><th>你的反應</th><th>結果</th></tr></thead><tbody><tr><th>選擇性注意</th><td data-label="貓的視角">你專注時身體靜止、眼神固定</td><td data-label="你的反應">推牠、看牠、說話</td><td data-label="結果">牠得到高品質回應</td></tr><tr><th>間歇性增強</th><td data-label="貓的視角">有時成功、有時失敗</td><td data-label="你的反應">忙的時候才反應</td><td data-label="結果">行為被最強地鞏固</td></tr><tr><th>無聊缺口</th><td data-label="貓的視角">白天睡太久，晚上精力滿</td><td data-label="你的反應">只有晚上才互動</td><td data-label="結果">夜晚成為活動時段</td></tr></tbody></table><p class="cmp-note">最關鍵的是第二項：<strong>不固定的回應，比每次都有回應更難戒</strong>。這在行為學裡叫間歇性增強，也是貓最容易被養成「壓鍵盤」的原因。</p></div>
 <h2>二、牠為什麼挑你忙的時候</h2>
 <p>三個原因，很實際：</p>
 <ul>
@@ -459,7 +473,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-attention-seeking-pattern-2.webp" alt="貓會挑你注意力最集中的時刻出現，因為那時的你有反應｜貓咪物語" title="貓會挑你注意力最集中的時刻出現，因為那時的你有反應" loading="lazy"><figcaption>貓會挑你注意力最集中的時刻出現，因為那時的你有反應</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-attention-seeking-pattern-3.webp" alt="貓的注意力需求是波浪狀的，不是平均分配的｜貓咪物語" title="貓的注意力需求是波浪狀的，不是平均分配的" loading="lazy"><figcaption>貓的注意力需求是波浪狀的，不是平均分配的</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種回應策略比較<span>先滿足需求，再要求安靜</span></caption><thead><tr><th>策略</th><th>怎麼做</th><th>效果</th><th>適合情境</th></tr></thead><tbody><tr><th>先給 3 分鐘</th><td>放下工作，專心玩 3 分鐘，收尾讓牠抓到</td><td class="good">最好，需求被滿足</td><td>晚間固定時段</td></tr><tr><th>提供替代品</th><td>桌上放一個專屬紙盒或坐墊</td><td>中高，牠有位置就不壓鍵盤</td><td>長時間用電腦</td></tr><tr><th>環境先行</th><td>睡前先玩一輪＋餵食</td><td>高，直接把高峰往前移</td><td>半夜暴走型</td></tr><tr><th>完全忽略</th><td>不看不說不推，持續數週</td><td>慢，但有效</td><td>已養成習慣時</td></tr></tbody></table><p class="cmp-note">最差的做法是「有時理、有時罵」。那等於在告訴牠：<strong>這件事值得一直試</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四種回應策略比較<span>先滿足需求，再要求安靜</span></caption><thead><tr><th>策略</th><th>怎麼做</th><th>效果</th><th>適合情境</th></tr></thead><tbody><tr><th>先給 3 分鐘</th><td data-label="怎麼做">放下工作，專心玩 3 分鐘，收尾讓牠抓到</td><td class="good" data-label="效果">最好，需求被滿足</td><td data-label="適合情境">晚間固定時段</td></tr><tr><th>提供替代品</th><td data-label="怎麼做">桌上放一個專屬紙盒或坐墊</td><td data-label="效果">中高，牠有位置就不壓鍵盤</td><td data-label="適合情境">長時間用電腦</td></tr><tr><th>環境先行</th><td data-label="怎麼做">睡前先玩一輪＋餵食</td><td data-label="效果">高，直接把高峰往前移</td><td data-label="適合情境">半夜暴走型</td></tr><tr><th>完全忽略</th><td data-label="怎麼做">不看不說不推，持續數週</td><td data-label="效果">慢，但有效</td><td data-label="適合情境">已養成習慣時</td></tr></tbody></table><p class="cmp-note">最差的做法是「有時理、有時罵」。那等於在告訴牠：<strong>這件事值得一直試</strong>。</p></div>
 <h2>五、把時間往前挪：最省力的一招</h2>
 <p>如果你不希望牠半夜開演唱會，最有效的不是罵，是<strong>把牠的高峰提前</strong>。</p>
 <p>做法：睡前 60–90 分鐘，安排一次完整狩獵遊戲（10–15 分鐘，收尾要讓牠真的抓到），接著給一餐或一部分晚餐。貓的生理邏輯是「狩獵—進食—理毛—睡覺」，流程跑完，牠就會自己去睡。</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,7 +455,7 @@ main.container article{min-width:0;max-width:100%}
 <p>騎樓窄、機車多、公園規則各縣市不同，夏天柏油路燙到可以煎蛋。你在家訓練得再好，出門還是會遇到一堆變數。</p>
 <p>這篇把十年來最常被問的十件事收在一起，從牽繩到地面溫度，全部是可以直接用的。</p>
 <h2>一、十件事總表</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>台灣遛狗十個實務重點<span>環境才是最大的變數</span></caption><thead><tr><th>項目</th><th>做法</th><th>為什麼</th></tr></thead><tbody><tr><th>牽繩</th><td>隨時繫，長度 1.5–2 公尺</td><td>法規與安全的基本</td></tr><tr><th>牽具</th><td>胸背帶優先</td><td>避免壓迫氣管</td></tr><tr><th>地面溫度</th><td>手背貼地三秒</td><td>超過體感就太燙</td></tr><tr><th>時段</th><td>清晨與夜間</td><td>避開高溫與人潮</td></tr><tr><th>補水</th><td>每 20 分鐘一次</td><td>台灣濕熱，散熱差</td></tr><tr><th>相遇</th><td>繞半圈、不直線對衝</td><td>降低對峙</td></tr><tr><td>打招呼</td><td>先問對方飼主</td><td>不是每隻狗都想社交</td></tr><tr><th>排泄</th><td>一定清</td><td>社區觀感與衛生</td></tr><tr><th>短鼻犬</th><td>縮短時程、帶水</td><td>散熱效率差</td></tr><tr><th>幼犬</th><td>疫苗完整後再落地</td><td>感染風險</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是第三項。<strong>地面溫度跟氣溫差很多</strong>，夏天中午的柏油可以到五十度以上。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>台灣遛狗十個實務重點<span>環境才是最大的變數</span></caption><thead><tr><th>項目</th><th>做法</th><th>為什麼</th></tr></thead><tbody><tr><th>牽繩</th><td data-label="做法">隨時繫，長度 1.5–2 公尺</td><td data-label="為什麼">法規與安全的基本</td></tr><tr><th>牽具</th><td data-label="做法">胸背帶優先</td><td data-label="為什麼">避免壓迫氣管</td></tr><tr><th>地面溫度</th><td data-label="做法">手背貼地三秒</td><td data-label="為什麼">超過體感就太燙</td></tr><tr><th>時段</th><td data-label="做法">清晨與夜間</td><td data-label="為什麼">避開高溫與人潮</td></tr><tr><th>補水</th><td data-label="做法">每 20 分鐘一次</td><td data-label="為什麼">台灣濕熱，散熱差</td></tr><tr><th>相遇</th><td data-label="做法">繞半圈、不直線對衝</td><td data-label="為什麼">降低對峙</td></tr><tr><td data-label="項目">打招呼</td><td data-label="做法">先問對方飼主</td><td data-label="為什麼">不是每隻狗都想社交</td></tr><tr><th>排泄</th><td data-label="做法">一定清</td><td data-label="為什麼">社區觀感與衛生</td></tr><tr><th>短鼻犬</th><td data-label="做法">縮短時程、帶水</td><td data-label="為什麼">散熱效率差</td></tr><tr><th>幼犬</th><td data-label="做法">疫苗完整後再落地</td><td data-label="為什麼">感染風險</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是第三項。<strong>地面溫度跟氣溫差很多</strong>，夏天中午的柏油可以到五十度以上。</p></div>
 <h2>二、牽繩不是形式，是保險</h2>
 <p>很多人覺得「牠很乖，不會跑」。但觸發點往往不是牠想跑，是突然的機車聲、鞭炮、其他狗。</p>
 <p>建議：</p>
@@ -457,7 +471,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/taiwan-dog-walking-etiquette-4.webp" alt="柯基吐著舌頭，看起來放鬆開心，它的狀態呼應「攜帶清水與飲水碗」的建議，提醒飼主長時間遛狗時，需隨身攜帶飲水，運動後及時補充，避免狗狗過度口渴或中暑，維持戶外活動的舒適與安全。｜戶外探險" title="柯基吐著舌頭，看起來放鬆開心，它的狀態呼應「攜帶清水與飲水碗」的建議，提醒飼主長時間遛狗時，需隨身攜帶飲水，運動後及時補充，避免狗狗過度口渴或中暑，維持戶外活動的舒適與安全。" loading="lazy"><figcaption>柯基吐著舌頭，看起來放鬆開心，它的狀態呼應「攜帶清水與飲水碗」的建議，提醒飼主長時間遛狗時，需隨身攜帶飲水，運動後及時補充，避免狗狗過度口渴或中暑，維持戶外活動的舒適與安全。</figcaption></figure>
 
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>路上遇到其他狗的四種情境<span>先保護，再社交</span></caption><thead><tr><th>情境</th><th>對方狀態</th><th>你的做法</th><th>避免</th></tr></thead><tbody><tr><th>對方牽著、放鬆</th><td>尾巴自然、步伐鬆</td><td>詢問後短暫接觸</td><td>一次太多隻</td></tr><tr><th>對方牽著、緊繃</th><td>身體僵、直視</td><td>繞開、拉短牽繩</td><td>正面接近</td></tr><tr><th>對方未牽繩</th><td>直接衝來</td><td>擋在中間、慢慢退</td><td>抱起你的狗</td></tr><tr><th>你的狗緊張</th><td>夾尾、後退</td><td>帶離、給空間</td><td>強迫打招呼</td></tr></tbody></table><p class="cmp-note">抱起狗會讓牠失去退路，也可能讓對方更興奮。<strong>用身體擋、用聲音穩住，比抱起來安全</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>路上遇到其他狗的四種情境<span>先保護，再社交</span></caption><thead><tr><th>情境</th><th>對方狀態</th><th>你的做法</th><th>避免</th></tr></thead><tbody><tr><th>對方牽著、放鬆</th><td data-label="對方狀態">尾巴自然、步伐鬆</td><td data-label="你的做法">詢問後短暫接觸</td><td data-label="避免">一次太多隻</td></tr><tr><th>對方牽著、緊繃</th><td data-label="對方狀態">身體僵、直視</td><td data-label="你的做法">繞開、拉短牽繩</td><td data-label="避免">正面接近</td></tr><tr><th>對方未牽繩</th><td data-label="對方狀態">直接衝來</td><td data-label="你的做法">擋在中間、慢慢退</td><td data-label="避免">抱起你的狗</td></tr><tr><th>你的狗緊張</th><td data-label="對方狀態">夾尾、後退</td><td data-label="你的做法">帶離、給空間</td><td data-label="避免">強迫打招呼</td></tr></tbody></table><p class="cmp-note">抱起狗會讓牠失去退路，也可能讓對方更興奮。<strong>用身體擋、用聲音穩住，比抱起來安全</strong>。</p></div>
 <h2>四、地面與天氣的實務判斷</h2>
 <ol>
 <li><strong>手背測試</strong>：貼地三秒，覺得燙就改路線或改時段。</li>

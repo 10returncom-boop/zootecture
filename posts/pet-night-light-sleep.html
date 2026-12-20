@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -439,7 +453,7 @@ main.container article{min-width:0;max-width:100%}
 <div class="post-content">
 <p>先問一個問題：你家晚上睡覺時，是整個家都暗的，還是會留一盞小燈在貓窩、狗墊旁邊？</p>
 <p>很多人的答案是後者，理由是「怕牠一個人黑黑的會害怕」。出發點很溫柔，但如果你最近發現牠半夜特別嗨、白天怎麼叫都叫不醒，那盞燈很可能就是元凶之一。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>夜燈對貓狗的四種影響<span>不是「有燈就好」，也不是「全暗最好」</span></caption><thead><tr><th>光線狀態</th><th>對睡眠的影響</th><th>對情緒的影響</th><th>適合對象</th><th>注意事項</th></tr></thead><tbody><tr><th>全暗</th><td class="good">最符合生理節律</td><td>少數怕黑的個體會不安</td><td>健康的年輕貓狗</td><td>通道要清空，避免碰撞</td></tr><tr><th>微光地腳燈</th><td class="good">影響小</td><td class="good">提供路徑安全感</td><td>老犬、老貓、視力退化者</td><td>光要朝下、不直射眼睛</td></tr><tr><th>小夜燈常亮</th><td>中（亮度與色溫決定）</td><td>中</td><td>剛到家的幼犬、適應期</td><td>選暖色、低亮度、遠離窩</td></tr><tr><th>感應燈瞬間全亮</th><td class="warn">高（易被驚醒）</td><td class="warn">高</td><td>不建議</td><td>若要裝，設漸亮與延遲熄滅</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>看牠半夜會不會醒來走動、白天會不會睡過頭</strong>。這兩件事比燈的規格更能反映實際影響。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>夜燈對貓狗的四種影響<span>不是「有燈就好」，也不是「全暗最好」</span></caption><thead><tr><th>光線狀態</th><th>對睡眠的影響</th><th>對情緒的影響</th><th>適合對象</th><th>注意事項</th></tr></thead><tbody><tr><th>全暗</th><td class="good" data-label="對睡眠的影響">最符合生理節律</td><td data-label="對情緒的影響">少數怕黑的個體會不安</td><td data-label="適合對象">健康的年輕貓狗</td><td data-label="注意事項">通道要清空，避免碰撞</td></tr><tr><th>微光地腳燈</th><td class="good" data-label="對睡眠的影響">影響小</td><td class="good" data-label="對情緒的影響">提供路徑安全感</td><td data-label="適合對象">老犬、老貓、視力退化者</td><td data-label="注意事項">光要朝下、不直射眼睛</td></tr><tr><th>小夜燈常亮</th><td data-label="對睡眠的影響">中（亮度與色溫決定）</td><td data-label="對情緒的影響">中</td><td data-label="適合對象">剛到家的幼犬、適應期</td><td data-label="注意事項">選暖色、低亮度、遠離窩</td></tr><tr><th>感應燈瞬間全亮</th><td class="warn" data-label="對睡眠的影響">高（易被驚醒）</td><td class="warn" data-label="對情緒的影響">高</td><td data-label="適合對象">不建議</td><td data-label="注意事項">若要裝，設漸亮與延遲熄滅</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>看牠半夜會不會醒來走動、白天會不會睡過頭</strong>。這兩件事比燈的規格更能反映實際影響。</p></div>
 <h2>你覺得暗，牠覺得還很亮</h2>
 <p>貓與狗在低光源下的視覺能力，遠遠超過人類。你眼中「幾乎看不到」的夜燈、充電器指示燈、走廊透進來的光，在牠們眼裡都是明確的訊號：現在還不是睡覺時間。</p>
 <p>光線會壓抑褪黑激素的分泌——那是告訴身體「該睡了」的荷爾蒙。節律一亂，整天的作息就跟著翻車。</p>
@@ -474,7 +488,7 @@ main.container article{min-width:0;max-width:100%}
 <p>做個小實驗：把睡眠區的光源全部移開，窗簾換厚，持續一到兩週，觀察半夜暴衝的頻率有沒有下降。</p>
 <p>但也要記得排除其他原因。疼痛、泌尿系統問題、環境壓力、分離焦慮、老年認知變化，都可能造成類似表現。燈光只是其中一個變數，不是唯一答案。如果調整兩週完全沒改善，就該安排檢查。</p>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種夜間照明方案比較<span>依家庭習慣與毛孩年齡選擇</span></caption><thead><tr><th>方案</th><th>安裝成本</th><th>對毛孩友善度</th><th>適用情境</th><th>缺點</th></tr></thead><tbody><tr><th>走廊地腳燈</th><td>中（需配線）</td><td>★★★★★</td><td>有老毛孩、夜間常起身</td><td>施工較麻煩</td></tr><tr><th>插電式暖光小夜燈</th><td class="good">低</td><td>★★★★</td><td>租屋、臨時過渡</td><td>位置固定，容易擋到插座</td></tr><tr><th>感應式燈條</th><td>中</td><td>★★★（需設定漸亮）</td><td>走道、櫃內</td><td>預設常為瞬間全亮</td></tr><tr><th>完全不開燈</th><td class="good">零</td><td>★★★</td><td>健康、熟悉環境的毛孩</td><td>老毛孩容易碰撞</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>如果只是「怕牠黑」，先別急著開燈</strong>。多數貓狗在熟悉環境裡完全不需要光源，真正需要的是沒有障礙物的走道。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四種夜間照明方案比較<span>依家庭習慣與毛孩年齡選擇</span></caption><thead><tr><th>方案</th><th>安裝成本</th><th>對毛孩友善度</th><th>適用情境</th><th>缺點</th></tr></thead><tbody><tr><th>走廊地腳燈</th><td data-label="安裝成本">中（需配線）</td><td data-label="對毛孩友善度">★★★★★</td><td data-label="適用情境">有老毛孩、夜間常起身</td><td data-label="缺點">施工較麻煩</td></tr><tr><th>插電式暖光小夜燈</th><td class="good" data-label="安裝成本">低</td><td data-label="對毛孩友善度">★★★★</td><td data-label="適用情境">租屋、臨時過渡</td><td data-label="缺點">位置固定，容易擋到插座</td></tr><tr><th>感應式燈條</th><td data-label="安裝成本">中</td><td data-label="對毛孩友善度">★★★（需設定漸亮）</td><td data-label="適用情境">走道、櫃內</td><td data-label="缺點">預設常為瞬間全亮</td></tr><tr><th>完全不開燈</th><td class="good" data-label="安裝成本">零</td><td data-label="對毛孩友善度">★★★</td><td data-label="適用情境">健康、熟悉環境的毛孩</td><td data-label="缺點">老毛孩容易碰撞</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>如果只是「怕牠黑」，先別急著開燈</strong>。多數貓狗在熟悉環境裡完全不需要光源，真正需要的是沒有障礙物的走道。</p></div>
 <h2>與其調燈，不如先調這三件事</h2>
 <p>很多人把睡眠問題全歸給光線，但實務上更常見的原因在這三項：</p>
 <ul>

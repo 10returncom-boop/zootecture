@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,7 +455,7 @@ main.container article{min-width:0;max-width:100%}
 <p>貓躺在沙發上，肚子朝上，看起來柔軟又放鬆。你心裡想「就是現在」，彎腰、雙手一撈，把牠抱到胸前，正準備說一句「你今天好可愛」，牠的後腿開始蹬、身體像彈簧一樣扭，喉嚨發出低鳴，接著一記爪子劃過你的手背，落地、甩尾、走人，還回頭看你一眼。</p>
 <p>你站在原地，手上三條紅線，心裡一個問號：<strong>牠是不是不愛我？</strong></p>
 <p>先給你答案：不是。多數時候，問題出在「抱」這個動作本身，而不是你們的感情。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓被抱時的四種反應與含義<span>同一聲喵，意思可能完全相反</span></caption><thead><tr><th>反應</th><th>身體訊號</th><th>牠的意思</th><th>你該怎麼做</th></tr></thead><tbody><tr><th>放鬆、呼嚕</th><td>身體軟、腳自然垂、尾巴輕擺</td><td class="good">舒服、信任</td><td>維持，但別抱太久</td></tr><tr><th>僵硬、尾巴拍打</th><td>四肢緊繃、耳朵微後</td><td>已經不舒服，正在忍耐</td><td>立刻放下，不要測底線</td></tr><tr><th>推你、後腳蹬</th><td>前掌推胸口、身體後仰</td><td>我要下去</td><td>放下，並給牠一個退路</td></tr><tr><th>哈氣、出爪</th><td>瞳孔放大、耳朵全貼</td><td class="warn">已經超過極限</td><td>放下、離開，不要再伸手</td></tr></tbody></table><p class="cmp-note">關鍵觀念：<strong>呼嚕不等於開心</strong>。貓在緊張、甚至不舒服時也會呼嚕，要搭配身體是否柔軟一起看。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓被抱時的四種反應與含義<span>同一聲喵，意思可能完全相反</span></caption><thead><tr><th>反應</th><th>身體訊號</th><th>牠的意思</th><th>你該怎麼做</th></tr></thead><tbody><tr><th>放鬆、呼嚕</th><td data-label="身體訊號">身體軟、腳自然垂、尾巴輕擺</td><td class="good" data-label="牠的意思">舒服、信任</td><td data-label="你該怎麼做">維持，但別抱太久</td></tr><tr><th>僵硬、尾巴拍打</th><td data-label="身體訊號">四肢緊繃、耳朵微後</td><td data-label="牠的意思">已經不舒服，正在忍耐</td><td data-label="你該怎麼做">立刻放下，不要測底線</td></tr><tr><th>推你、後腳蹬</th><td data-label="身體訊號">前掌推胸口、身體後仰</td><td data-label="牠的意思">我要下去</td><td data-label="你該怎麼做">放下，並給牠一個退路</td></tr><tr><th>哈氣、出爪</th><td data-label="身體訊號">瞳孔放大、耳朵全貼</td><td class="warn" data-label="牠的意思">已經超過極限</td><td data-label="你該怎麼做">放下、離開，不要再伸手</td></tr></tbody></table><p class="cmp-note">關鍵觀念：<strong>呼嚕不等於開心</strong>。貓在緊張、甚至不舒服時也會呼嚕，要搭配身體是否柔軟一起看。</p></div>
 <h2>貓的邏輯：腳踩得到地，才有安全可言</h2>
 <p>對貓來說，掌控感等於安全感。四隻腳踩在地面，代表牠隨時可以走、可以躲、可以逃。一旦被抱起來、四肢懸空，牠就失去了所有選項。</p>
 <p>你可以想像一下：如果有人把你抱離地面，而你完全不知道他下一步要幹嘛、也不知道什麼時候會放下來，你會放鬆嗎？大概不會。</p>
@@ -475,7 +489,7 @@ main.container article{min-width:0;max-width:100%}
 <p>如果這隻貓以前很願意被抱，最近卻一碰身體就閃、就叫、就攻擊，要優先懷疑身體不舒服：關節疼痛、腹部不適、牙齒問題、外傷都有可能。</p>
 <p>貓很會忍痛，也很會隱藏。行為突然改變，往往是身體先出了問題。這種情況不要當成「個性變差」，先安排檢查比較安心。</p>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種抱法比較<span>不是每種貓都能接受每一種抱法</span></caption><thead><tr><th>抱法</th><th>支撐度</th><th>貓的接受度</th><th>適合情境</th><th>風險</th></tr></thead><tbody><tr><th>一手托胸、一手托臀</th><td>★★★★★</td><td>高</td><td>短距離移動</td><td>幾乎沒有</td></tr><tr><th>貼肩抱（讓牠看後方）</th><td>★★★★</td><td>中高</td><td>安撫、看診前</td><td>衣服可能被爪勾</td></tr><tr><th>抱腋下舉起</th><td>★</td><td class="warn">低</td><td>不建議</td><td>後腳懸空、沒有安全感</td></tr><tr><th>像嬰兒一樣翻肚抱</th><td>★★</td><td class="warn">極低</td><td>只有極少數貓接受</td><td>腹部暴露、容易反擊</td></tr><tr><th>讓牠自己走上身</th><td>★★★</td><td class="good">最高</td><td>日常相處</td><td>需要先建立習慣</td></tr></tbody></table><p class="cmp-note">最實用的一招：<strong>不要「抱起來」，改成「讓牠上來」</strong>。拍一拍大腿、等牠自己走過來，接受度差十倍。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五種抱法比較<span>不是每種貓都能接受每一種抱法</span></caption><thead><tr><th>抱法</th><th>支撐度</th><th>貓的接受度</th><th>適合情境</th><th>風險</th></tr></thead><tbody><tr><th>一手托胸、一手托臀</th><td data-label="支撐度">★★★★★</td><td data-label="貓的接受度">高</td><td data-label="適合情境">短距離移動</td><td data-label="風險">幾乎沒有</td></tr><tr><th>貼肩抱（讓牠看後方）</th><td data-label="支撐度">★★★★</td><td data-label="貓的接受度">中高</td><td data-label="適合情境">安撫、看診前</td><td data-label="風險">衣服可能被爪勾</td></tr><tr><th>抱腋下舉起</th><td data-label="支撐度">★</td><td class="warn" data-label="貓的接受度">低</td><td data-label="適合情境">不建議</td><td data-label="風險">後腳懸空、沒有安全感</td></tr><tr><th>像嬰兒一樣翻肚抱</th><td data-label="支撐度">★★</td><td class="warn" data-label="貓的接受度">極低</td><td data-label="適合情境">只有極少數貓接受</td><td data-label="風險">腹部暴露、容易反擊</td></tr><tr><th>讓牠自己走上身</th><td data-label="支撐度">★★★</td><td class="good" data-label="貓的接受度">最高</td><td data-label="適合情境">日常相處</td><td data-label="風險">需要先建立習慣</td></tr></tbody></table><p class="cmp-note">最實用的一招：<strong>不要「抱起來」，改成「讓牠上來」</strong>。拍一拍大腿、等牠自己走過來，接受度差十倍。</p></div>
 <h2>怎麼讓貓慢慢接受被抱</h2>
 <p>如果牠現在完全不能抱，但又需要移動（例如看診、剪指甲），可以用漸進的方式：</p>
 <ol>

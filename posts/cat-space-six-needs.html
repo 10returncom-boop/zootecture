@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,13 +454,13 @@ main.container article{min-width:0;max-width:100%}
 <p>「我家很小，能不能養貓？」這是常見問題。</p>
 <p>答案是可以，前提是你給對結構。貓的需求不是坪數，是<strong>高度、躲藏、動線、資源、可控與遊戲</strong>。</p>
 <h2>一、六大需求：一項都不能少</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓咪空間六大需求<span>缺哪一項，行為問題就從那裡來</span></caption><thead><tr><th>需求</th><th>具體內容</th><th>不足的表現</th><th>優先度</th></tr></thead><tbody><tr><th>垂直高度</th><td>可觀察的高處</td><td>爆衝、抓家具</td><td class="warn">最高</td></tr><tr><th>躲藏處</th><td>單向出口的暗處</td><td>過度警戒、躲床下</td><td class="warn">最高</td></tr><tr><th>動線</th><td>可繞行、不被迫面對</td><td>堵門、衝突</td><td>高</td></tr><tr><th>資源</th><td>砂盆、水、食物分散</td><td>亂尿、搶食</td><td>高</td></tr><tr><th>可控感</th><td>能自己決定距離</td><td>攻擊、防禦</td><td>中高</td></tr><tr><th>遊戲</th><td>每日狩獵式互動</td><td>夜間爆衝、過度理毛</td><td>中</td></tr></tbody></table><p class="cmp-note">最常被忽略的是<strong>躲藏處</strong>。一隻沒有退路的貓，只能選擇戰鬥或逃跑。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓咪空間六大需求<span>缺哪一項，行為問題就從那裡來</span></caption><thead><tr><th>需求</th><th>具體內容</th><th>不足的表現</th><th>優先度</th></tr></thead><tbody><tr><th>垂直高度</th><td data-label="具體內容">可觀察的高處</td><td data-label="不足的表現">爆衝、抓家具</td><td class="warn" data-label="優先度">最高</td></tr><tr><th>躲藏處</th><td data-label="具體內容">單向出口的暗處</td><td data-label="不足的表現">過度警戒、躲床下</td><td class="warn" data-label="優先度">最高</td></tr><tr><th>動線</th><td data-label="具體內容">可繞行、不被迫面對</td><td data-label="不足的表現">堵門、衝突</td><td data-label="優先度">高</td></tr><tr><th>資源</th><td data-label="具體內容">砂盆、水、食物分散</td><td data-label="不足的表現">亂尿、搶食</td><td data-label="優先度">高</td></tr><tr><th>可控感</th><td data-label="具體內容">能自己決定距離</td><td data-label="不足的表現">攻擊、防禦</td><td data-label="優先度">中高</td></tr><tr><th>遊戲</th><td data-label="具體內容">每日狩獵式互動</td><td data-label="不足的表現">夜間爆衝、過度理毛</td><td data-label="優先度">中</td></tr></tbody></table><p class="cmp-note">最常被忽略的是<strong>躲藏處</strong>。一隻沒有退路的貓，只能選擇戰鬥或逃跑。</p></div>
 <h2>二、坪數對應配置：小宅也能做</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-space-six-needs-2.webp" alt="貓咪的聽力超級靈敏，比人類靈敏好幾倍｜寵物空間規劃" title="貓咪的聽力超級靈敏，比人類靈敏好幾倍" loading="lazy"><figcaption>貓咪的聽力超級靈敏，比人類靈敏好幾倍</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-space-six-needs-3.webp" alt="貓咪天生喜歡「登高望遠｜寵物空間規劃" title="貓咪天生喜歡「登高望遠" loading="lazy"><figcaption>貓咪天生喜歡「登高望遠</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-space-six-needs-4.webp" alt="貓咪是出了名的潔癖｜寵物空間規劃" title="貓咪是出了名的潔癖" loading="lazy"><figcaption>貓咪是出了名的潔癖</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>不同空間的配置重點<span>不是比大，是比結構</span></caption><thead><tr><th>空間</th><th>必要配置</th><th>可省</th><th>關鍵做法</th></tr></thead><tbody><tr><th>5 坪以下套房</th><td>垂直跳台、躲藏箱、砂盆區</td><td>大型貓窩</td><td>牆面層板、床下空間</td></tr><tr><th>5–10 坪</th><td>兩處高點、兩處躲藏</td><td>多組玩具</td><td>窗邊吊床</td></tr><tr><th>10–20 坪</th><td>動線繞行、資源分散</td><td>複雜跳台</td><td>走廊設中繼點</td></tr><tr><th>20 坪以上</th><td>分區、貓專屬房間</td><td>—</td><td>避免空曠無遮蔽</td></tr><tr><th>多貓家庭</th><td>資源加倍、分散</td><td>共用砂盆</td><td>每個區域獨立資源</td></tr></tbody></table><p class="cmp-note">小宅的黃金組合：<strong>窗邊吊床＋一個紙箱＋牆上兩塊層板</strong>。成本低，效果直接。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>不同空間的配置重點<span>不是比大，是比結構</span></caption><thead><tr><th>空間</th><th>必要配置</th><th>可省</th><th>關鍵做法</th></tr></thead><tbody><tr><th>5 坪以下套房</th><td data-label="必要配置">垂直跳台、躲藏箱、砂盆區</td><td data-label="可省">大型貓窩</td><td data-label="關鍵做法">牆面層板、床下空間</td></tr><tr><th>5–10 坪</th><td data-label="必要配置">兩處高點、兩處躲藏</td><td data-label="可省">多組玩具</td><td data-label="關鍵做法">窗邊吊床</td></tr><tr><th>10–20 坪</th><td data-label="必要配置">動線繞行、資源分散</td><td data-label="可省">複雜跳台</td><td data-label="關鍵做法">走廊設中繼點</td></tr><tr><th>20 坪以上</th><td data-label="必要配置">分區、貓專屬房間</td><td data-label="可省">—</td><td data-label="關鍵做法">避免空曠無遮蔽</td></tr><tr><th>多貓家庭</th><td data-label="必要配置">資源加倍、分散</td><td data-label="可省">共用砂盆</td><td data-label="關鍵做法">每個區域獨立資源</td></tr></tbody></table><p class="cmp-note">小宅的黃金組合：<strong>窗邊吊床＋一個紙箱＋牆上兩塊層板</strong>。成本低，效果直接。</p></div>
 <h2>三、垂直空間怎麼做才穩</h2>
 <ol>
 <li><strong>連續性</strong>：層板之間要有跳躍路徑，不要孤立的一塊。</li>

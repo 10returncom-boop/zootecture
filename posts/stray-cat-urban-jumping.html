@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -450,9 +464,9 @@ main.container article{min-width:0;max-width:100%}
 </ul>
 <p>老巷弄剛好提供了這些條件：高低不一的牆垣、外推的鐵窗、廢棄的花台。對人來說是違建與雜亂，對貓來說是現成的公寓大樓。</p>
 <h2>牠們的身體，是一套為跳躍設計的系統</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓的跳躍構造與退化訊號<span>每一項都能在日常觀察裡看到</span></caption><thead><tr><th>構造</th><th>作用</th><th>退化或受傷時的訊號</th></tr></thead><tbody><tr><th>後腿肌肉</th><td>像彈簧，起跳前收縮蓄能</td><td>跳不上平常的高度、起跳猶豫</td></tr><tr><th>脊椎與關節</th><td>多節、柔軟，可在空中調整姿態</td><td>落地姿勢歪、起身變慢</td></tr><tr><th>內耳前庭</th><td>體內的陀螺儀，偵測重力與方位</td><td>頭歪、走路不穩、眼球抖動</td></tr><tr><th>尾巴</th><td>平衡舵，修正身體傾斜</td><td>跳躍時明顯歪斜、不敢轉向</td></tr><tr><th>爪子與肉墊</th><td>抓握牆面、緩衝落地</td><td>抓不住、落地時痛叫</td></tr></tbody></table><p class="cmp-note">觀察重點：<strong>健康成貓垂直可跳自身體長的好幾倍</strong>。如果牠突然不敢跳、跳完跛腳，那不是變懶，是身體在說話。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓的跳躍構造與退化訊號<span>每一項都能在日常觀察裡看到</span></caption><thead><tr><th>構造</th><th>作用</th><th>退化或受傷時的訊號</th></tr></thead><tbody><tr><th>後腿肌肉</th><td data-label="作用">像彈簧，起跳前收縮蓄能</td><td data-label="退化或受傷時的訊號">跳不上平常的高度、起跳猶豫</td></tr><tr><th>脊椎與關節</th><td data-label="作用">多節、柔軟，可在空中調整姿態</td><td data-label="退化或受傷時的訊號">落地姿勢歪、起身變慢</td></tr><tr><th>內耳前庭</th><td data-label="作用">體內的陀螺儀，偵測重力與方位</td><td data-label="退化或受傷時的訊號">頭歪、走路不穩、眼球抖動</td></tr><tr><th>尾巴</th><td data-label="作用">平衡舵，修正身體傾斜</td><td data-label="退化或受傷時的訊號">跳躍時明顯歪斜、不敢轉向</td></tr><tr><th>爪子與肉墊</th><td data-label="作用">抓握牆面、緩衝落地</td><td data-label="退化或受傷時的訊號">抓不住、落地時痛叫</td></tr></tbody></table><p class="cmp-note">觀察重點：<strong>健康成貓垂直可跳自身體長的好幾倍</strong>。如果牠突然不敢跳、跳完跛腳，那不是變懶，是身體在說話。</p></div>
 <h2>三個最常見的迷思</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>迷思與事實對照<span>這幾句你可能都聽過</span></caption><thead><tr><th>迷思</th><th>事實</th><th>為什麼重要</th></tr></thead><tbody><tr><th>貓有九條命，摔不死</th><td class="warn">貓有空中翻正反射，會嘗試四腳落地，但不是無敵</td><td>高度太低來不及翻身、高處撞硬地面，都可能造成嚴重傷害</td></tr><tr><th>不愛跳就是變懶</th><td class="warn">可能是關節、肌肉或平衡系統的問題</td><td>及早發現可以及早處理</td></tr><tr><th>貓在高處一定安全</th><td>高處同樣有打滑、跳躍失誤的風險</td><td>街貓還要面對車輛、寒暑與食物不足</td></tr></tbody></table><p class="cmp-note">給飼主的延伸提醒：<strong>陽台不是「牠很聰明不會跳」</strong>。貓會踩欄桿借力，側面防護等於沒有防護。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>迷思與事實對照<span>這幾句你可能都聽過</span></caption><thead><tr><th>迷思</th><th>事實</th><th>為什麼重要</th></tr></thead><tbody><tr><th>貓有九條命，摔不死</th><td class="warn" data-label="事實">貓有空中翻正反射，會嘗試四腳落地，但不是無敵</td><td data-label="為什麼重要">高度太低來不及翻身、高處撞硬地面，都可能造成嚴重傷害</td></tr><tr><th>不愛跳就是變懶</th><td class="warn" data-label="事實">可能是關節、肌肉或平衡系統的問題</td><td data-label="為什麼重要">及早發現可以及早處理</td></tr><tr><th>貓在高處一定安全</th><td data-label="事實">高處同樣有打滑、跳躍失誤的風險</td><td data-label="為什麼重要">街貓還要面對車輛、寒暑與食物不足</td></tr></tbody></table><p class="cmp-note">給飼主的延伸提醒：<strong>陽台不是「牠很聰明不會跳」</strong>。貓會踩欄桿借力，側面防護等於沒有防護。</p></div>
 <h2>巷子裡的貓，怎麼看才不失禮</h2>
 <p>城市是人住的，但也留了很多縫給其他生物。老牆的補丁、窗邊的角落，可以躲雨躲太陽；高低不一的牆頭，就是牠們的通道。</p>
 <p>觀察街貓，有三個原則：</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,11 +455,11 @@ main.container article{min-width:0;max-width:100%}
 <p>「我是不是根本不適合養？」</p>
 <p>這些念頭很常見，尤其在半夜查資料的時候。它有個名字：寵物育兒冒名頂替症。</p>
 <h2>一、六個典型想法</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>飼主自我懷疑的典型想法<span>看見它，就能鬆一點</span></caption><thead><tr><th>想法</th><th>背後的期待</th><th>現實</th><th>調整</th></tr></thead><tbody><tr><th>「我做得不夠」</th><td>完美照護</td><td>沒有完美</td><td>設定「夠好」標準</td></tr><tr><th>「別人都比我好」</th><td>比較</td><td>網路只顯示好的</td><td>減少比較來源</td></tr><tr><th>「我不配養牠」</th><td>自責</td><td>牠在你家過得不錯</td><td>看具體證據</td></tr><tr><th>「一出問題就是我的錯」</th><td>控制感</td><td>有些事無法控制</td><td>區分可控制項</td></tr><tr><th>「我應該知道」</th><td>全能</td><td>知識需要累積</td><td>允許學習</td></tr><tr><th>「問人會被罵」</th><td>怕評價</td><td>多數人願意幫</td><td>找對的社群</td></tr></tbody></table><p class="cmp-note">這些想法<strong>不是事實，是焦慮的語言</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>飼主自我懷疑的典型想法<span>看見它，就能鬆一點</span></caption><thead><tr><th>想法</th><th>背後的期待</th><th>現實</th><th>調整</th></tr></thead><tbody><tr><th>「我做得不夠」</th><td data-label="背後的期待">完美照護</td><td data-label="現實">沒有完美</td><td data-label="調整">設定「夠好」標準</td></tr><tr><th>「別人都比我好」</th><td data-label="背後的期待">比較</td><td data-label="現實">網路只顯示好的</td><td data-label="調整">減少比較來源</td></tr><tr><th>「我不配養牠」</th><td data-label="背後的期待">自責</td><td data-label="現實">牠在你家過得不錯</td><td data-label="調整">看具體證據</td></tr><tr><th>「一出問題就是我的錯」</th><td data-label="背後的期待">控制感</td><td data-label="現實">有些事無法控制</td><td data-label="調整">區分可控制項</td></tr><tr><th>「我應該知道」</th><td data-label="背後的期待">全能</td><td data-label="現實">知識需要累積</td><td data-label="調整">允許學習</td></tr><tr><th>「問人會被罵」</th><td data-label="背後的期待">怕評價</td><td data-label="現實">多數人願意幫</td><td data-label="調整">找對的社群</td></tr></tbody></table><p class="cmp-note">這些想法<strong>不是事實，是焦慮的語言</strong>。</p></div>
 <h2>二、三個自我檢測問題</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-owner-imposter-syndrome-2.webp" alt="黃金最後一哩路 / 寵物育兒冒名頂替症候群    PetLogic｜萌寵日常" title="黃金最後一哩路 / 寵物育兒冒名頂替症候群    PetLogic" loading="lazy"><figcaption>黃金最後一哩路 / 寵物育兒冒名頂替症候群    PetLogic</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>三題自我檢測<span>答「是」越多，越需要調整節奏</span></caption><thead><tr><th>問題</th><th>是的意思</th><th>可以先做</th></tr></thead><tbody><tr><th>我每天花超過一小時查照護資訊嗎？</th><td>資訊焦慮</td><td>固定查詢時段</td></tr><tr><th>我會因為一點小狀況自責很久嗎？</th><td>標準過高</td><td>寫下已完成的事</td></tr><tr><th>我不敢跟人說我遇到的困難嗎？</th><td>怕被評價</td><td>找一位可信任的人</td></tr><tr><th>我睡不好、吃不好超過兩週嗎？</th><td>需要支持</td><td>優先處理睡眠</td></tr></tbody></table><p class="cmp-note">若多項成立，<strong>先降低資訊量，再談其他</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三題自我檢測<span>答「是」越多，越需要調整節奏</span></caption><thead><tr><th>問題</th><th>是的意思</th><th>可以先做</th></tr></thead><tbody><tr><th>我每天花超過一小時查照護資訊嗎？</th><td data-label="是的意思">資訊焦慮</td><td data-label="可以先做">固定查詢時段</td></tr><tr><th>我會因為一點小狀況自責很久嗎？</th><td data-label="是的意思">標準過高</td><td data-label="可以先做">寫下已完成的事</td></tr><tr><th>我不敢跟人說我遇到的困難嗎？</th><td data-label="是的意思">怕被評價</td><td data-label="可以先做">找一位可信任的人</td></tr><tr><th>我睡不好、吃不好超過兩週嗎？</th><td data-label="是的意思">需要支持</td><td data-label="可以先做">優先處理睡眠</td></tr></tbody></table><p class="cmp-note">若多項成立，<strong>先降低資訊量，再談其他</strong>。</p></div>
 <h2>三、把焦慮換成行動</h2>
 <ol>
 <li><strong>寫下三件今天做到的事</strong>：具體、微小都可以。</li>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,12 +454,12 @@ main.container article{min-width:0;max-width:100%}
 <p>快遞箱一放下，牠先鑽進去，然後開始咬邊角。</p>
 <p>很多飼主以為只是玩，但咬紙箱其實混了三種需求：狩獵、口腔、情緒。</p>
 <h2>一、三種主要原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>咬紙箱的三種原因<span>看時機分辨</span></caption><thead><tr><th>原因</th><th>時機</th><th>行為特徵</th><th>方向</th></tr></thead><tbody><tr><th>狩獵遊戲</th><td>玩耍時、興奮</td><td>撲咬、後腿踢、撕紙</td><td>給替代玩具</td></tr><tr><th>口腔需求</th><td>換牙期（4–7 月齡）</td><td>什麼都咬、頻率高</td><td>提供安全咬物</td></tr><tr><th>壓力釋放</th><td>環境變動後</td><td>反覆咬同一處、過度理毛</td><td>處理壓力源</td></tr><tr><th>無聊</th><td>長時間獨處</td><td>破壞集中在無人時</td><td>增加豐富化</td></tr><tr><th>纖維好奇</th><td>偶發</td><td>咀嚼、吐出</td><td>觀察即可</td></tr></tbody></table><p class="cmp-note">若只有玩耍時出現，通常無需擔心。<strong>若伴隨理毛過度或食慾變化，要留意。</strong></p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>咬紙箱的三種原因<span>看時機分辨</span></caption><thead><tr><th>原因</th><th>時機</th><th>行為特徵</th><th>方向</th></tr></thead><tbody><tr><th>狩獵遊戲</th><td data-label="時機">玩耍時、興奮</td><td data-label="行為特徵">撲咬、後腿踢、撕紙</td><td data-label="方向">給替代玩具</td></tr><tr><th>口腔需求</th><td data-label="時機">換牙期（4–7 月齡）</td><td data-label="行為特徵">什麼都咬、頻率高</td><td data-label="方向">提供安全咬物</td></tr><tr><th>壓力釋放</th><td data-label="時機">環境變動後</td><td data-label="行為特徵">反覆咬同一處、過度理毛</td><td data-label="方向">處理壓力源</td></tr><tr><th>無聊</th><td data-label="時機">長時間獨處</td><td data-label="行為特徵">破壞集中在無人時</td><td data-label="方向">增加豐富化</td></tr><tr><th>纖維好奇</th><td data-label="時機">偶發</td><td data-label="行為特徵">咀嚼、吐出</td><td data-label="方向">觀察即可</td></tr></tbody></table><p class="cmp-note">若只有玩耍時出現，通常無需擔心。<strong>若伴隨理毛過度或食慾變化，要留意。</strong></p></div>
 <h2>二、對應做法</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-cardboard-biting-2.webp" alt="貓咪天生就是伏擊型捕獵者，哪怕是被馴化的家貓，體內的捕獵基因也從未消失，而紙箱剛好完美契合了它們的捕獵模擬需求。｜貓咪物語" title="貓咪天生就是伏擊型捕獵者，哪怕是被馴化的家貓，體內的捕獵基因也從未消失，而紙箱剛好完美契合了它們的捕獵模擬需求。" loading="lazy"><figcaption>貓咪天生就是伏擊型捕獵者，哪怕是被馴化的家貓，體內的捕獵基因也從未消失，而紙箱剛好完美契合了它們的捕獵模擬需求。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-cardboard-biting-3.webp" alt="紙箱的皺褶、空洞，加上啃咬時發出的「沙沙」聲，會模擬野外小獵物（比如老鼠）的藏身環境和移動聲音，讓貓咪產生強烈的獵捕欲望｜貓咪物語" title="紙箱的皺褶、空洞，加上啃咬時發出的「沙沙」聲，會模擬野外小獵物（比如老鼠）的藏身環境和移動聲音，讓貓咪產生強烈的獵捕欲望" loading="lazy"><figcaption>紙箱的皺褶、空洞，加上啃咬時發出的「沙沙」聲，會模擬野外小獵物（比如老鼠）的藏身環境和移動聲音，讓貓咪產生強烈的獵捕欲望</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>不同原因的處理<span>不是禁止，是替代</span></caption><thead><tr><th>原因</th><th>做法</th><th>不要做</th><th>見效</th></tr></thead><tbody><tr><th>狩獵</th><td>每日兩段狩獵式遊戲</td><td>用手逗</td><td>1 週</td></tr><tr><th>換牙</th><td>貓草、安全咬膠、軟玩具</td><td>給紙箱碎片</td><td>數週</td></tr><tr><th>壓力</th><td>增加躲藏處、固定作息</td><td>處罰</td><td>2–4 週</td></tr><tr><th>無聊</th><td>輪替玩具、藏食</td><td>堆一堆玩具</td><td>1–2 週</td></tr><tr><th>安全</th><td>移除膠帶、釘書針</td><td>留破箱任牠咬</td><td>立即</td></tr></tbody></table><p class="cmp-note">紙箱可以留，但要<strong>移除膠帶與標籤</strong>，並定期更換。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>不同原因的處理<span>不是禁止，是替代</span></caption><thead><tr><th>原因</th><th>做法</th><th>不要做</th><th>見效</th></tr></thead><tbody><tr><th>狩獵</th><td data-label="做法">每日兩段狩獵式遊戲</td><td data-label="不要做">用手逗</td><td data-label="見效">1 週</td></tr><tr><th>換牙</th><td data-label="做法">貓草、安全咬膠、軟玩具</td><td data-label="不要做">給紙箱碎片</td><td data-label="見效">數週</td></tr><tr><th>壓力</th><td data-label="做法">增加躲藏處、固定作息</td><td data-label="不要做">處罰</td><td data-label="見效">2–4 週</td></tr><tr><th>無聊</th><td data-label="做法">輪替玩具、藏食</td><td data-label="不要做">堆一堆玩具</td><td data-label="見效">1–2 週</td></tr><tr><th>安全</th><td data-label="做法">移除膠帶、釘書針</td><td data-label="不要做">留破箱任牠咬</td><td data-label="見效">立即</td></tr></tbody></table><p class="cmp-note">紙箱可以留，但要<strong>移除膠帶與標籤</strong>，並定期更換。</p></div>
 <h2>三、紙箱的三個好處</h2>
 <ol>
 <li><strong>安全感</strong>：封閉空間降低壓力。</li>

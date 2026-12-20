@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,9 +454,9 @@ main.container article{min-width:0;max-width:100%}
 <p>「家裡每天都掃不完的毛。」</p>
 <p>掉毛是貓的日常，但「掉得多」與「掉得不對」是兩件事。</p>
 <h2>一、五個判斷指標</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>正常與異常掉毛的判斷<span>看分布與皮膚</span></caption><thead><tr><th>指標</th><th>正常</th><th>需要留意</th><th>觀察方式</th></tr></thead><tbody><tr><th>分布</th><td>全身均勻</td><td>局部塊狀</td><td>每週翻毛檢查</td></tr><tr><th>皮膚</th><td>乾淨、無紅</td><td>泛紅、皮屑</td><td>撥開看底層</td></tr><tr><th>行為</th><td>偶爾理毛</td><td>持續舔同一處</td><td>觀察時長</td></tr><tr><th>季節</th><td>春秋明顯</td><td>全年大量</td><td>記錄月份</td></tr><tr><th>伴隨</th><td>精神食慾正常</td><td>體重下降、躲藏</td><td>每週量體重</td></tr></tbody></table><p class="cmp-note">最關鍵的是<strong>分布</strong>。塊狀掉毛通常不是換毛。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>正常與異常掉毛的判斷<span>看分布與皮膚</span></caption><thead><tr><th>指標</th><th>正常</th><th>需要留意</th><th>觀察方式</th></tr></thead><tbody><tr><th>分布</th><td data-label="正常">全身均勻</td><td data-label="需要留意">局部塊狀</td><td data-label="觀察方式">每週翻毛檢查</td></tr><tr><th>皮膚</th><td data-label="正常">乾淨、無紅</td><td data-label="需要留意">泛紅、皮屑</td><td data-label="觀察方式">撥開看底層</td></tr><tr><th>行為</th><td data-label="正常">偶爾理毛</td><td data-label="需要留意">持續舔同一處</td><td data-label="觀察方式">觀察時長</td></tr><tr><th>季節</th><td data-label="正常">春秋明顯</td><td data-label="需要留意">全年大量</td><td data-label="觀察方式">記錄月份</td></tr><tr><th>伴隨</th><td data-label="正常">精神食慾正常</td><td data-label="需要留意">體重下降、躲藏</td><td data-label="觀察方式">每週量體重</td></tr></tbody></table><p class="cmp-note">最關鍵的是<strong>分布</strong>。塊狀掉毛通常不是換毛。</p></div>
 <h2>二、居家照護五件事</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>減少掉毛的五個做法<span>從源頭與環境</span></caption><thead><tr><th>做法</th><th>頻率</th><th>效果</th><th>備註</th></tr></thead><tbody><tr><th>每日梳毛</th><td>每天 5–10 分</td><td class="good">最有效</td><td>換毛季加倍</td></tr><tr><th>增加飲水</th><td>持續</td><td>中</td><td>多點水碗</td></tr><tr><th>環境除毛</th><td>每天</td><td>中</td><td>先吸再拖</td></tr><tr><th>主食穩定</th><td>持續</td><td>中高</td><td>不頻繁換</td></tr><tr><th>除濕通風</th><td>持續</td><td>中</td><td>50–60%</td></tr></tbody></table><p class="cmp-note">梳毛是最直接的方法，因為它把廢毛在落地前帶走。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>減少掉毛的五個做法<span>從源頭與環境</span></caption><thead><tr><th>做法</th><th>頻率</th><th>效果</th><th>備註</th></tr></thead><tbody><tr><th>每日梳毛</th><td data-label="頻率">每天 5–10 分</td><td class="good" data-label="效果">最有效</td><td data-label="備註">換毛季加倍</td></tr><tr><th>增加飲水</th><td data-label="頻率">持續</td><td data-label="效果">中</td><td data-label="備註">多點水碗</td></tr><tr><th>環境除毛</th><td data-label="頻率">每天</td><td data-label="效果">中</td><td data-label="備註">先吸再拖</td></tr><tr><th>主食穩定</th><td data-label="頻率">持續</td><td data-label="效果">中高</td><td data-label="備註">不頻繁換</td></tr><tr><th>除濕通風</th><td data-label="頻率">持續</td><td data-label="效果">中</td><td data-label="備註">50–60%</td></tr></tbody></table><p class="cmp-note">梳毛是最直接的方法，因為它把廢毛在落地前帶走。</p></div>
 <h2>三、三個常見誤解</h2>
 <p><strong>「剃光就不掉」</strong>：短期看起來少，但失去保護功能。</p>
 <p><strong>「一直換飼料」</strong>：頻繁更換反而增加波動。</p>

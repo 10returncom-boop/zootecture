@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,14 +456,14 @@ main.container article{min-width:0;max-width:100%}
 <p>而且牠們真正讓人崩潰的地方，從來不是眼睛，是體力。</p>
 <p>這篇先講眼睛，再講你真正該知道的照護現實。</p>
 <h2>一、眼睛顏色怎麼來的</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>哈士奇常見眼色與機率<span>藍眼只是其中一種</span></caption><thead><tr><th>眼色</th><th>常見程度</th><th>說明</th><th>備註</th></tr></thead><tbody><tr><th>棕色</th><td>最常見</td><td>一般犬隻主流</td><td>—</td></tr><tr><th>藍色</th><td>常見</td><td>與色素分布有關</td><td>不是品種必要條件</td></tr><tr><th>綠色／琥珀</th><td>少見</td><td>色素組合不同</td><td>幼犬期變化大</td></tr><tr><th>異色瞳</th><td>不算罕見</td><td>左右不同色</td><td>多為天生</td></tr><tr><th>同眼雙色</th><td>少見</td><td>一隻眼內兩種色</td><td>多為遺傳</td></tr></tbody></table><p class="cmp-note">「陰陽眼」不是靈異，是色素分布的差異。<strong>幼犬的眼睛顏色會變</strong>，三個月前後才比較定型。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>哈士奇常見眼色與機率<span>藍眼只是其中一種</span></caption><thead><tr><th>眼色</th><th>常見程度</th><th>說明</th><th>備註</th></tr></thead><tbody><tr><th>棕色</th><td data-label="常見程度">最常見</td><td data-label="說明">一般犬隻主流</td><td data-label="備註">—</td></tr><tr><th>藍色</th><td data-label="常見程度">常見</td><td data-label="說明">與色素分布有關</td><td data-label="備註">不是品種必要條件</td></tr><tr><th>綠色／琥珀</th><td data-label="常見程度">少見</td><td data-label="說明">色素組合不同</td><td data-label="備註">幼犬期變化大</td></tr><tr><th>異色瞳</th><td data-label="常見程度">不算罕見</td><td data-label="說明">左右不同色</td><td data-label="備註">多為天生</td></tr><tr><th>同眼雙色</th><td data-label="常見程度">少見</td><td data-label="說明">一隻眼內兩種色</td><td data-label="備註">多為遺傳</td></tr></tbody></table><p class="cmp-note">「陰陽眼」不是靈異，是色素分布的差異。<strong>幼犬的眼睛顏色會變</strong>，三個月前後才比較定型。</p></div>
 <h2>二、藍眼與聽力的關聯</h2>
 <p>在某些犬種中，極端的花色（例如大量白色配上藍眼）與先天性聽力問題有統計上的關聯。哈士奇整體風險不算高，但如果一隻幼犬是「全白＋藍眼」，建議做聽力評估。</p>
 <p>實務上，家長可以用簡單方式觀察：叫名字有沒有反應、睡覺時是否容易被驚醒、對突發聲音是否一致。若不對稱，再請獸醫檢查。</p>
 <h2>三、毛色與眼睛的搭配</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/husky-eye-color-facts-2.webp" alt="哈士奇的眼睛顏色非常多元：棕色、藍色、綠色，甚至一隻藍、一隻棕的「異色瞳」都很常見｜狗狗日記" title="哈士奇的眼睛顏色非常多元：棕色、藍色、綠色，甚至一隻藍、一隻棕的「異色瞳」都很常見" loading="lazy"><figcaption>哈士奇的眼睛顏色非常多元：棕色、藍色、綠色，甚至一隻藍、一隻棕的「異色瞳」都很常見</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>毛色與常見眼色組合<span>同一隻狗，配色會影響整體感</span></caption><thead><tr><th>毛色</th><th>常見眼色</th><th>外觀印象</th><th>照顧重點</th></tr></thead><tbody><tr><th>黑白</th><td>藍、棕、異色</td><td>經典、銳利</td><td>雙層毛、換毛量大</td></tr><tr><th>灰白</th><td>棕、藍</td><td>Wolf 感、野性</td><td>毛量厚，需常梳</td></tr><tr><th>紅白</th><td>棕、琥珀</td><td>柔和</td><td>毛色易褪，注意日曬</td></tr><tr><th>純白</th><td>藍、棕</td><td>少見、搶眼</td><td class="warn">建議評估聽力</td></tr><tr><th>黑灰</th><td>棕</td><td>沉穩</td><td>吸熱，夏天注意</td></tr></tbody></table><p class="cmp-note">不要為了「藍眼」特別挑選。眼色不影響健康，<strong>但極端育種可能帶來其他問題</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>毛色與常見眼色組合<span>同一隻狗，配色會影響整體感</span></caption><thead><tr><th>毛色</th><th>常見眼色</th><th>外觀印象</th><th>照顧重點</th></tr></thead><tbody><tr><th>黑白</th><td data-label="常見眼色">藍、棕、異色</td><td data-label="外觀印象">經典、銳利</td><td data-label="照顧重點">雙層毛、換毛量大</td></tr><tr><th>灰白</th><td data-label="常見眼色">棕、藍</td><td data-label="外觀印象">Wolf 感、野性</td><td data-label="照顧重點">毛量厚，需常梳</td></tr><tr><th>紅白</th><td data-label="常見眼色">棕、琥珀</td><td data-label="外觀印象">柔和</td><td data-label="照顧重點">毛色易褪，注意日曬</td></tr><tr><th>純白</th><td data-label="常見眼色">藍、棕</td><td data-label="外觀印象">少見、搶眼</td><td class="warn" data-label="照顧重點">建議評估聽力</td></tr><tr><th>黑灰</th><td data-label="常見眼色">棕</td><td data-label="外觀印象">沉穩</td><td data-label="照顧重點">吸熱，夏天注意</td></tr></tbody></table><p class="cmp-note">不要為了「藍眼」特別挑選。眼色不影響健康，<strong>但極端育種可能帶來其他問題</strong>。</p></div>
 <h2>四、真正該在意的事：牠的體力</h2>
 <p>哈士奇是為長距離拉雪橇而生的犬種。台灣的公寓生活對牠是很大的落差。</p>
 <ul>

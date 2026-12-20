@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>問題出在大家把英短當成「一種長相」，其實牠是<strong>一整套比例</strong>。圓臉只是最後的結果，前面還有骨架、被毛、耳朵、尾巴、腳掌在撐。</p>
 <p>這篇把十個外觀線索拆開來講，也做了一張現場檢查表。下次不管是看照片、去貓舍、還是中途之家認養，你都能自己判斷，不用靠留言區投票。</p>
 <h2>一、先看整體：五短不是形容詞，是骨架</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>英短十個外觀線索現場檢查表<span>按順序看，比單看一張臉可靠得多</span></caption><thead><tr><th>檢查部位</th><th>英短的標準長相</th><th>常見誤判</th><th>現場怎麼看</th></tr></thead><tbody><tr><th>身形</th><td>短身、厚實、胸寬</td><td>把胖當成壯</td><td>摸肋骨外側要有肌肉厚度，不是軟脂肪</td></tr><tr><th>四肢</th><td>短而粗、骨量重</td><td>細長腿也說是英短</td><td>看前腳站立時的寬度，腳距偏寬</td></tr><tr><th>尾巴</th><td>粗實、尾端圓鈍</td><td>細長尖尾</td><td>尾巴根部要比手指粗，尾尖不尖</td></tr><tr><th>耳朵</th><td>偏小、耳尖圓、兩耳距寬</td><td>大立耳</td><td>兩耳內側距離接近一個耳朵寬度</td></tr><tr><th>頭型</th><td>寬圓、臉頰飽滿</td><td>只看臉圓就判定</td><td>正面看是圓，側面看額頭到鼻樑有弧度</td></tr><tr><th>眼睛</th><td>大而圓、間距開</td><td>只看顏色不看形狀</td><td>藍猫多為古銅、金橙；形狀偏正圓</td></tr><tr><th>被毛</th><td>雙層、短而密</td><td>以為短毛就很薄</td><td>手逆向撥開，底層有厚絨毛</td></tr><tr><th>毛觸感</th><td>像彈性絨布</td><td>誤以為是長毛混種</td><td>按下去會回彈，不塌陷</td></tr><tr><th>腳掌</th><td>圓厚、肉墊飽滿</td><td>忽略腳</td><td>腳掌張開呈圓盤狀，不是尖窄</td></tr><tr><th>成熟速度</th><td>3–5 歲才完全定型</td><td>一歲就論定長相</td><td>兩歲前還有變化空間</td></tr></tbody></table><p class="cmp-note">最容易搞錯的是第一項：<strong>壯與胖是兩件事</strong>。英短是骨粗、肌肉厚，摸起來結實；單純餵胖的貓是腰腹鬆軟、四肢仍細。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>英短十個外觀線索現場檢查表<span>按順序看，比單看一張臉可靠得多</span></caption><thead><tr><th>檢查部位</th><th>英短的標準長相</th><th>常見誤判</th><th>現場怎麼看</th></tr></thead><tbody><tr><th>身形</th><td data-label="英短的標準長相">短身、厚實、胸寬</td><td data-label="常見誤判">把胖當成壯</td><td data-label="現場怎麼看">摸肋骨外側要有肌肉厚度，不是軟脂肪</td></tr><tr><th>四肢</th><td data-label="英短的標準長相">短而粗、骨量重</td><td data-label="常見誤判">細長腿也說是英短</td><td data-label="現場怎麼看">看前腳站立時的寬度，腳距偏寬</td></tr><tr><th>尾巴</th><td data-label="英短的標準長相">粗實、尾端圓鈍</td><td data-label="常見誤判">細長尖尾</td><td data-label="現場怎麼看">尾巴根部要比手指粗，尾尖不尖</td></tr><tr><th>耳朵</th><td data-label="英短的標準長相">偏小、耳尖圓、兩耳距寬</td><td data-label="常見誤判">大立耳</td><td data-label="現場怎麼看">兩耳內側距離接近一個耳朵寬度</td></tr><tr><th>頭型</th><td data-label="英短的標準長相">寬圓、臉頰飽滿</td><td data-label="常見誤判">只看臉圓就判定</td><td data-label="現場怎麼看">正面看是圓，側面看額頭到鼻樑有弧度</td></tr><tr><th>眼睛</th><td data-label="英短的標準長相">大而圓、間距開</td><td data-label="常見誤判">只看顏色不看形狀</td><td data-label="現場怎麼看">藍猫多為古銅、金橙；形狀偏正圓</td></tr><tr><th>被毛</th><td data-label="英短的標準長相">雙層、短而密</td><td data-label="常見誤判">以為短毛就很薄</td><td data-label="現場怎麼看">手逆向撥開，底層有厚絨毛</td></tr><tr><th>毛觸感</th><td data-label="英短的標準長相">像彈性絨布</td><td data-label="常見誤判">誤以為是長毛混種</td><td data-label="現場怎麼看">按下去會回彈，不塌陷</td></tr><tr><th>腳掌</th><td data-label="英短的標準長相">圓厚、肉墊飽滿</td><td data-label="常見誤判">忽略腳</td><td data-label="現場怎麼看">腳掌張開呈圓盤狀，不是尖窄</td></tr><tr><th>成熟速度</th><td data-label="英短的標準長相">3–5 歲才完全定型</td><td data-label="常見誤判">一歲就論定長相</td><td data-label="現場怎麼看">兩歲前還有變化空間</td></tr></tbody></table><p class="cmp-note">最容易搞錯的是第一項：<strong>壯與胖是兩件事</strong>。英短是骨粗、肌肉厚，摸起來結實；單純餵胖的貓是腰腹鬆軟、四肢仍細。</p></div>
 <p>所謂「五短」，指的是短毛、短身、短尾、短四肢、短耳。這五個短湊在一起，才會出現那種「一整塊」的厚實感。少一個，整體輪廓就會偏掉。</p>
 <h2>二、被毛：短毛卻有兩層，這是很多人漏掉的點</h2>
 <p>英短叫短毛貓，但牠的毛不是薄薄一層。外層毛比較粗、有彈性，底層是細密的絨毛，兩層疊起來才有那種按下去會回彈的手感。</p>
@@ -464,7 +478,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>七、中段對照：英短、蘇格蘭立耳、圓臉米克斯怎麼分</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-10-appearance-traits-2.webp" alt="頭部寬大圓潤、臉頰肌肉豐厚，就是大家熟知的大餅臉，也是英短最容易被認出來的地方｜貓咪物語" title="頭部寬大圓潤、臉頰肌肉豐厚，就是大家熟知的大餅臉，也是英短最容易被認出來的地方" loading="lazy"><figcaption>頭部寬大圓潤、臉頰肌肉豐厚，就是大家熟知的大餅臉，也是英短最容易被認出來的地方</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>三種圓臉貓的差異對照<span>外型接近，但骨架與耳朵是分水嶺</span></caption><thead><tr><th>項目</th><th>英國短毛貓</th><th>蘇格蘭立耳貓</th><th>圓臉米克斯</th></tr></thead><tbody><tr><th>整體骨架</th><td>厚、寬、骨量重</td><td>中等偏厚，體型略小</td><td>變異大，常偏輕</td></tr><tr><th>耳朵</th><td>小、圓、距寬</td><td>中等、直立、耳尖略尖</td><td>多半偏大偏尖</td></tr><tr><th>臉型</th><td>寬圓、頰肉厚</td><td>圓但較短、吻部窄</td><td>圓度不足，常呈倒三角</td></tr><tr><th>尾巴</th><td>粗實、尾端圓</td><td>中等，尾端略尖</td><td>細長常見</td></tr><tr><th>被毛</th><td>雙層、回彈感強</td><td>短毛偏軟</td><td>單層或薄</td></tr><tr><th>成熟期</th><td>3–5 歲</td><td>約 2–3 歲</td><td>約 1 歲</td></tr></tbody></table><p class="cmp-note">如果在貓舍看到「英短」，但耳朵大、四肢細、尾巴尖，先別急著下訂。要資料、看父母，比看小貓可愛度實際。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三種圓臉貓的差異對照<span>外型接近，但骨架與耳朵是分水嶺</span></caption><thead><tr><th>項目</th><th>英國短毛貓</th><th>蘇格蘭立耳貓</th><th>圓臉米克斯</th></tr></thead><tbody><tr><th>整體骨架</th><td data-label="英國短毛貓">厚、寬、骨量重</td><td data-label="蘇格蘭立耳貓">中等偏厚，體型略小</td><td data-label="圓臉米克斯">變異大，常偏輕</td></tr><tr><th>耳朵</th><td data-label="英國短毛貓">小、圓、距寬</td><td data-label="蘇格蘭立耳貓">中等、直立、耳尖略尖</td><td data-label="圓臉米克斯">多半偏大偏尖</td></tr><tr><th>臉型</th><td data-label="英國短毛貓">寬圓、頰肉厚</td><td data-label="蘇格蘭立耳貓">圓但較短、吻部窄</td><td data-label="圓臉米克斯">圓度不足，常呈倒三角</td></tr><tr><th>尾巴</th><td data-label="英國短毛貓">粗實、尾端圓</td><td data-label="蘇格蘭立耳貓">中等，尾端略尖</td><td data-label="圓臉米克斯">細長常見</td></tr><tr><th>被毛</th><td data-label="英國短毛貓">雙層、回彈感強</td><td data-label="蘇格蘭立耳貓">短毛偏軟</td><td data-label="圓臉米克斯">單層或薄</td></tr><tr><th>成熟期</th><td data-label="英國短毛貓">3–5 歲</td><td data-label="蘇格蘭立耳貓">約 2–3 歲</td><td data-label="圓臉米克斯">約 1 歲</td></tr></tbody></table><p class="cmp-note">如果在貓舍看到「英短」，但耳朵大、四肢細、尾巴尖，先別急著下訂。要資料、看父母，比看小貓可愛度實際。</p></div>
 <h2>八、發育慢：一歲的英短還在長</h2>
 <p>英短的成熟期很長，三到五歲才完全定型。一歲左右看起來還有點「少年感」，臉沒那麼膨、身體沒那麼厚，都是正常的。</p>
 <p>這件事有兩個實務意義。第一，別用一歲的照片去評斷一隻貓「不夠英短」。第二，如果打算養，要接受牠的體型會在兩三年內慢慢變化，包含體重上升。</p>

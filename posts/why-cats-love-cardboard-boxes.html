@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>紙箱同時滿足三件事：有牆、有溫度、有退路。</p>
 <h2>一、貓選睡覺地點的三個條件</h2>
 <p>行為學上，貓選擇休息點會優先評估「風險」與「成本」，再談舒適。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓評估睡窩的四個維度<span>牠在意的事跟你想的不一樣</span></caption><thead><tr><th>維度</th><th>貓的需求</th><th>紙箱表現</th><th>多數貓窩表現</th></tr></thead><tbody><tr><th>包覆感</th><td>三面有牆</td><td class="good">高</td><td>中（多半開放）</td></tr><tr><th>退路</th><td>只有一個入口</td><td class="good">單一開口</td><td>常有多面開口</td></tr><tr><th>保溫</th><td>紙板反射體熱</td><td class="good">高</td><td>依材質</td></tr><tr><th>氣味</th><td>自己的味道</td><td>吸味、可抓</td><td>新品有染料味</td></tr><tr><th>可破壞</th><td>能抓、能咬</td><td class="good">可以</td><td>多半不行</td></tr></tbody></table><p class="cmp-note">「退路只有一個」是關鍵。<strong>開口越多，貓越沒有安全感</strong>，這也是很多造型貓窩被冷落的原因。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓評估睡窩的四個維度<span>牠在意的事跟你想的不一樣</span></caption><thead><tr><th>維度</th><th>貓的需求</th><th>紙箱表現</th><th>多數貓窩表現</th></tr></thead><tbody><tr><th>包覆感</th><td data-label="貓的需求">三面有牆</td><td class="good" data-label="紙箱表現">高</td><td data-label="多數貓窩表現">中（多半開放）</td></tr><tr><th>退路</th><td data-label="貓的需求">只有一個入口</td><td class="good" data-label="紙箱表現">單一開口</td><td data-label="多數貓窩表現">常有多面開口</td></tr><tr><th>保溫</th><td data-label="貓的需求">紙板反射體熱</td><td class="good" data-label="紙箱表現">高</td><td data-label="多數貓窩表現">依材質</td></tr><tr><th>氣味</th><td data-label="貓的需求">自己的味道</td><td data-label="紙箱表現">吸味、可抓</td><td data-label="多數貓窩表現">新品有染料味</td></tr><tr><th>可破壞</th><td data-label="貓的需求">能抓、能咬</td><td class="good" data-label="紙箱表現">可以</td><td data-label="多數貓窩表現">多半不行</td></tr></tbody></table><p class="cmp-note">「退路只有一個」是關鍵。<strong>開口越多，貓越沒有安全感</strong>，這也是很多造型貓窩被冷落的原因。</p></div>
 <h2>二、溫度：紙箱其實是個保溫盒</h2>
 <p>瓦楞紙是中空的，中間那層空氣是天然隔熱層。貓的正常體溫比人高，牠們偏好 30–36 度的微環境。紙箱能把自己的體熱留住，比布料貓窩更有效。</p>
 <p>所以冬天牠更愛紙箱，夏天則會改睡磁磚或洗手台。這不是任性，是找恆溫區。</p>
@@ -450,7 +464,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/why-cats-love-cardboard-boxes-2.webp" alt="你買的千元貓床牠不睡，快遞紙箱牠搶著躺｜貓咪物語" title="你買的千元貓床牠不睡，快遞紙箱牠搶著躺" loading="lazy"><figcaption>你買的千元貓床牠不睡，快遞紙箱牠搶著躺</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/why-cats-love-cardboard-boxes-3.webp" alt="貓咪需要「邊界」才能感到安全。｜貓咪物語" title="貓咪需要「邊界」才能感到安全。" loading="lazy"><figcaption>貓咪需要「邊界」才能感到安全。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>依睡姿挑貓窩<span>先看牠怎麼睡，再買</span></caption><thead><tr><th>常見睡姿</th><th>代表需求</th><th>適合款式</th><th>避免</th></tr></thead><tbody><tr><th>蜷成球</th><td>保溫、包覆</td><td>洞穴型、半罩型</td><td>平鋪墊子</td></tr><tr><th>側躺伸展</th><td>涼爽、空間</td><td>平面大墊、涼感墊</td><td>小洞穴</td></tr><tr><th>趴在高處</th><td>監看、掌控</td><td>窗邊吊床、跳台頂</td><td>地面窩</td></tr><tr><th>貼著人睡</th><td>氣味、依附</td><td>可放床邊的小窩</td><td>獨立貓房</td></tr><tr><th>露肚子朝天</th><td>高度信任</td><td>任何開放平面</td><td>密閉箱</td></tr></tbody></table><p class="cmp-note">買之前先觀察三天睡姿，<strong>比看商品照有效十倍</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>依睡姿挑貓窩<span>先看牠怎麼睡，再買</span></caption><thead><tr><th>常見睡姿</th><th>代表需求</th><th>適合款式</th><th>避免</th></tr></thead><tbody><tr><th>蜷成球</th><td data-label="代表需求">保溫、包覆</td><td data-label="適合款式">洞穴型、半罩型</td><td data-label="避免">平鋪墊子</td></tr><tr><th>側躺伸展</th><td data-label="代表需求">涼爽、空間</td><td data-label="適合款式">平面大墊、涼感墊</td><td data-label="避免">小洞穴</td></tr><tr><th>趴在高處</th><td data-label="代表需求">監看、掌控</td><td data-label="適合款式">窗邊吊床、跳台頂</td><td data-label="避免">地面窩</td></tr><tr><th>貼著人睡</th><td data-label="代表需求">氣味、依附</td><td data-label="適合款式">可放床邊的小窩</td><td data-label="避免">獨立貓房</td></tr><tr><th>露肚子朝天</th><td data-label="代表需求">高度信任</td><td data-label="適合款式">任何開放平面</td><td data-label="避免">密閉箱</td></tr></tbody></table><p class="cmp-note">買之前先觀察三天睡姿，<strong>比看商品照有效十倍</strong>。</p></div>
 <h2>四、自己做一個牠真的會用的紙箱</h2>
 <ol>
 <li><strong>選箱</strong>：牠能站起來轉身的大小，約體長的 1.5 倍。</li>

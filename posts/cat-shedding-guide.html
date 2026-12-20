@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -443,7 +457,7 @@ main.container article{min-width:0;max-width:100%}
 <p>先讓你安心一下：貓掉毛是正常的，而且量比你想像的大。一隻健康的貓，一天可以掉上百根毛，換季時更誇張。</p>
 <p>但「掉毛」確實有兩種，處理方式完全不同——一種你只要梳，另一種你要帶牠去檢查。</p>
 <h2>先分類：生理性換毛 vs 異常落毛</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>兩種掉毛的對照表<span>出現右欄兩項以上，建議安排檢查</span></caption><thead><tr><th>觀察維度</th><th>正常換毛</th><th>需要留意的異常</th></tr></thead><tbody><tr><th>時機</th><td>春秋兩季明顯、氣溫變化時</td><td class="warn">全年持續、突然加劇</td></tr><tr><th>分布</th><td>全身均勻，皮膚看不到</td><td class="warn">局部成塊、出現禿區</td></tr><tr><th>皮膚狀態</th><td>乾淨、粉嫩、沒有皮屑</td><td class="warn">紅、脫屑、結痂、有傷口</td></tr><tr><th>毛質</th><td>有光澤、摸起來滑順</td><td class="warn">粗糙、油膩、打結</td></tr><tr><th>行為</th><td>正常，偶爾理毛</td><td class="warn">瘋狂舔、抓、咬同一部位</td></tr><tr><th>整體狀態</th><td>吃喝玩睡都正常</td><td class="warn">食慾、體重、精神改變</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「掉」不是問題，「掉在哪、皮膚長怎樣」才是</strong>。均勻掉落是換毛，成塊掉落是訊號。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>兩種掉毛的對照表<span>出現右欄兩項以上，建議安排檢查</span></caption><thead><tr><th>觀察維度</th><th>正常換毛</th><th>需要留意的異常</th></tr></thead><tbody><tr><th>時機</th><td data-label="正常換毛">春秋兩季明顯、氣溫變化時</td><td class="warn" data-label="需要留意的異常">全年持續、突然加劇</td></tr><tr><th>分布</th><td data-label="正常換毛">全身均勻，皮膚看不到</td><td class="warn" data-label="需要留意的異常">局部成塊、出現禿區</td></tr><tr><th>皮膚狀態</th><td data-label="正常換毛">乾淨、粉嫩、沒有皮屑</td><td class="warn" data-label="需要留意的異常">紅、脫屑、結痂、有傷口</td></tr><tr><th>毛質</th><td data-label="正常換毛">有光澤、摸起來滑順</td><td class="warn" data-label="需要留意的異常">粗糙、油膩、打結</td></tr><tr><th>行為</th><td data-label="正常換毛">正常，偶爾理毛</td><td class="warn" data-label="需要留意的異常">瘋狂舔、抓、咬同一部位</td></tr><tr><th>整體狀態</th><td data-label="正常換毛">吃喝玩睡都正常</td><td class="warn" data-label="需要留意的異常">食慾、體重、精神改變</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「掉」不是問題，「掉在哪、皮膚長怎樣」才是</strong>。均勻掉落是換毛，成塊掉落是訊號。</p></div>
 <h2>換毛為什麼會這麼誇張？</h2>
 <p>貓的毛量與光照時間有關。台灣的氣候沒有明顯四季，但室內開燈、開冷氣，會讓貓的生理時鐘有點混亂，結果就是<strong>全年都在換毛，只是春秋特別兇</strong>。</p>
 <p>長毛貓、雙層毛的品種（例如某些英短、波斯）掉得更明顯，因為底層絨毛會整片鬆脫。</p>
@@ -461,7 +475,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-shedding-guide-2.webp" alt="出現皮膚紅、脫毛成塊、精神變差，建議安排檢查，不要自行擦藥｜寵物健康" title="出現皮膚紅、脫毛成塊、精神變差，建議安排檢查，不要自行擦藥" loading="lazy"><figcaption>出現皮膚紅、脫毛成塊、精神變差，建議安排檢查，不要自行擦藥</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-shedding-guide-3.webp" alt="梳毛是把浮毛先收集起來。短毛貓一週 2–3 次，長毛貓建議每天｜寵物健康" title="梳毛是把浮毛先收集起來。短毛貓一週 2–3 次，長毛貓建議每天" loading="lazy"><figcaption>梳毛是把浮毛先收集起來。短毛貓一週 2–3 次，長毛貓建議每天</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>除毛工具比較表<span>工具不在多，在對</span></caption><thead><tr><th>工具</th><th>效果</th><th>適合</th><th>注意事項</th></tr></thead><tbody><tr><th>橡膠除毛手套</th><td>★★★</td><td>短毛貓、怕梳子的貓</td><td class="good">溫和、好清洗，接受度高</td></tr><tr><th>針梳</th><td>★★★★</td><td>長毛貓日常</td><td>不要用力刮皮膚</td></tr><tr><th>除毛梳（刮刀型）</th><td>★★★★★</td><td>換毛季、雙層毛</td><td class="warn">一週一次就好，過度使用會傷毛</td></tr><tr><th>吸塵器＋黏毛滾筒</th><td>★★★★</td><td>環境清潔</td><td>先吸再滾，效率最高</td></tr><tr><th>剃毛</th><td>★★</td><td>醫療或特殊需求</td><td class="warn">不建議為了「少掉毛」而剃</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>剃毛不會讓貓掉得比較少</strong>。它只是把長毛變短毛，還可能影響體溫調節與心理狀態。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>除毛工具比較表<span>工具不在多，在對</span></caption><thead><tr><th>工具</th><th>效果</th><th>適合</th><th>注意事項</th></tr></thead><tbody><tr><th>橡膠除毛手套</th><td data-label="效果">★★★</td><td data-label="適合">短毛貓、怕梳子的貓</td><td class="good" data-label="注意事項">溫和、好清洗，接受度高</td></tr><tr><th>針梳</th><td data-label="效果">★★★★</td><td data-label="適合">長毛貓日常</td><td data-label="注意事項">不要用力刮皮膚</td></tr><tr><th>除毛梳（刮刀型）</th><td data-label="效果">★★★★★</td><td data-label="適合">換毛季、雙層毛</td><td class="warn" data-label="注意事項">一週一次就好，過度使用會傷毛</td></tr><tr><th>吸塵器＋黏毛滾筒</th><td data-label="效果">★★★★</td><td data-label="適合">環境清潔</td><td data-label="注意事項">先吸再滾，效率最高</td></tr><tr><th>剃毛</th><td data-label="效果">★★</td><td data-label="適合">醫療或特殊需求</td><td class="warn" data-label="注意事項">不建議為了「少掉毛」而剃</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>剃毛不會讓貓掉得比較少</strong>。它只是把長毛變短毛，還可能影響體溫調節與心理狀態。</p></div>
 <h2>飲食與環境：從源頭減少</h2>
 <ul>
 <li><strong>蛋白質要夠</strong>：毛的主要成分是蛋白質，飲食不足時毛質會變差。</li>

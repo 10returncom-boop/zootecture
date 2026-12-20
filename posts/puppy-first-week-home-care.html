@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,11 +456,11 @@ main.container article{min-width:0;max-width:100%}
 <p>其實大多數狀況不是病，是<strong>應激</strong>。牠離開媽媽、離開兄弟姐妹、離開熟悉的氣味，來到一個全部陌生的地方。身體的抵抗力會在這幾天掉到最低點。</p>
 <p>第一週的任務只有一個：讓牠平安落地。不是訓練、不是社交、不是變乖。</p>
 <h2>一、先看七天日程：什麼時候做什麼</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>幼犬到家七天安穩著陸表<span>每天只新增一件事，不要一次全上</span></caption><thead><tr><th>時間</th><th>主要任務</th><th>餵食</th><th>要記錄的事</th></tr></thead><tbody><tr><th>第 1 天</th><td>只認識一個小空間</td><td>沿用原飼料，少量多餐</td><td>有沒有喝水、第一次排泄</td></tr><tr><th>第 2 天</th><td>建立睡覺角落</td><td>四餐，時間固定</td><td>夜間哭叫次數</td></tr><tr><th>第 3 天</th><td>開始短暫獨處練習</td><td>同前，不加零食</td><td>糞便成形度</td></tr><tr><th>第 4 天</th><td>認識家中主要動線</td><td>同前</td><td>精神與活動力</td></tr><tr><th>第 5 天</th><td>加入 5 分鐘互動遊戲</td><td>同前</td><td>對人的反應</td></tr><tr><th>第 6 天</th><td>簡單名字呼喚</td><td>同前</td><td>是否開始主動靠近</td></tr><tr><th>第 7 天</th><td>回顧與安排檢查</td><td>評估是否維持</td><td>體重、食量、排便</td></tr></tbody></table><p class="cmp-note">這張表的核心原則是<strong>一天只加一件事</strong>。新手最常犯的錯，是第一天就把所有東西一次到位。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>幼犬到家七天安穩著陸表<span>每天只新增一件事，不要一次全上</span></caption><thead><tr><th>時間</th><th>主要任務</th><th>餵食</th><th>要記錄的事</th></tr></thead><tbody><tr><th>第 1 天</th><td data-label="主要任務">只認識一個小空間</td><td data-label="餵食">沿用原飼料，少量多餐</td><td data-label="要記錄的事">有沒有喝水、第一次排泄</td></tr><tr><th>第 2 天</th><td data-label="主要任務">建立睡覺角落</td><td data-label="餵食">四餐，時間固定</td><td data-label="要記錄的事">夜間哭叫次數</td></tr><tr><th>第 3 天</th><td data-label="主要任務">開始短暫獨處練習</td><td data-label="餵食">同前，不加零食</td><td data-label="要記錄的事">糞便成形度</td></tr><tr><th>第 4 天</th><td data-label="主要任務">認識家中主要動線</td><td data-label="餵食">同前</td><td data-label="要記錄的事">精神與活動力</td></tr><tr><th>第 5 天</th><td data-label="主要任務">加入 5 分鐘互動遊戲</td><td data-label="餵食">同前</td><td data-label="要記錄的事">對人的反應</td></tr><tr><th>第 6 天</th><td data-label="主要任務">簡單名字呼喚</td><td data-label="餵食">同前</td><td data-label="要記錄的事">是否開始主動靠近</td></tr><tr><th>第 7 天</th><td data-label="主要任務">回顧與安排檢查</td><td data-label="餵食">評估是否維持</td><td data-label="要記錄的事">體重、食量、排便</td></tr></tbody></table><p class="cmp-note">這張表的核心原則是<strong>一天只加一件事</strong>。新手最常犯的錯，是第一天就把所有東西一次到位。</p></div>
 <h2>二、五件千萬不能做的事</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/puppy-first-week-home-care-2.webp" alt="剛到家一週不要洗澡，體溫失衡與壓力會讓抵抗力瞬間下降｜寵物教育" title="剛到家一週不要洗澡，體溫失衡與壓力會讓抵抗力瞬間下降" loading="lazy"><figcaption>剛到家一週不要洗澡，體溫失衡與壓力會讓抵抗力瞬間下降</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>第一週的五個禁止動作與替代方案<span>不是謹慎過頭，是避免連鎖反應</span></caption><thead><tr><th>禁止動作</th><th>為什麼</th><th>可能後果</th><th>替代做法</th></tr></thead><tbody><tr><th>立刻洗澡</th><td>體溫失衡＋壓力</td><td class="warn">感冒、拉稀、誘發感染</td><td>溫濕毛巾局部擦拭</td></tr><tr><th>馬上換新飼料</th><td>腸胃未適應</td><td>軟便、嘔吐</td><td>沿用原飼料，七天漸進換</td></tr><tr><th>帶出門散步</th><td>疫苗未完整、環境陌生</td><td>感染風險、恐懼記憶</td><td>在家或陽台短暫活動</td></tr><tr><th>頻繁抱玩</th><td>過度刺激、睡眠不足</td><td>亢奮後崩潰、抵抗力下降</td><td>玩 10 分鐘就讓牠睡</td></tr><tr><th>一次見太多人</th><td>資訊量超載</td><td>躲藏、發抖、拒食</td><td>一次一人，安靜接近</td></tr></tbody></table><p class="cmp-note">最容易被打破的是第一項。很多人覺得「牠很髒」，但<strong>髒一週不會怎樣，生病會</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>第一週的五個禁止動作與替代方案<span>不是謹慎過頭，是避免連鎖反應</span></caption><thead><tr><th>禁止動作</th><th>為什麼</th><th>可能後果</th><th>替代做法</th></tr></thead><tbody><tr><th>立刻洗澡</th><td data-label="為什麼">體溫失衡＋壓力</td><td class="warn" data-label="可能後果">感冒、拉稀、誘發感染</td><td data-label="替代做法">溫濕毛巾局部擦拭</td></tr><tr><th>馬上換新飼料</th><td data-label="為什麼">腸胃未適應</td><td data-label="可能後果">軟便、嘔吐</td><td data-label="替代做法">沿用原飼料，七天漸進換</td></tr><tr><th>帶出門散步</th><td data-label="為什麼">疫苗未完整、環境陌生</td><td data-label="可能後果">感染風險、恐懼記憶</td><td data-label="替代做法">在家或陽台短暫活動</td></tr><tr><th>頻繁抱玩</th><td data-label="為什麼">過度刺激、睡眠不足</td><td data-label="可能後果">亢奮後崩潰、抵抗力下降</td><td data-label="替代做法">玩 10 分鐘就讓牠睡</td></tr><tr><th>一次見太多人</th><td data-label="為什麼">資訊量超載</td><td data-label="可能後果">躲藏、發抖、拒食</td><td data-label="替代做法">一次一人，安靜接近</td></tr></tbody></table><p class="cmp-note">最容易被打破的是第一項。很多人覺得「牠很髒」，但<strong>髒一週不會怎樣，生病會</strong>。</p></div>
 <h2>三、餵食：沿用原飼料，少量多餐</h2>
 <p>幼犬的胃很小，一天四餐比兩餐好。更重要的是「不要換」。牠原本吃什麼，就繼續吃什麼，至少撐過第一週。</p>
 <p>如果不知道原本吃什麼，先問原飼主或繁殖者，拿一些回來。真的拿不到，也要用七天換食法慢慢轉，不要在第一天就換品牌。</p>

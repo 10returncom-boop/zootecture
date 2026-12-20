@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -444,7 +458,7 @@ main.container article{min-width:0;max-width:100%}
 <p>先講一個最常被搞錯的觀念：<strong>臭味不是「味道」，是「物質」</strong>。尿裡的尿酸結晶會附著在材質表面與縫隙裡，它不是氣體，噴香味蓋不掉，普通清潔劑也分解不了。這就是為什麼你拖了十次，味道還在那裡。</p>
 <p>下面從「用什麼」開始，一路講到「多久做一次」。</p>
 <h2>一、清潔劑：選對成分，比用力刷重要十倍</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>六種清潔成分比較表<span>以「有貓有狗的家庭」為前提評估</span></caption><thead><tr><th>成分</th><th>主要用途</th><th>對毛孩風險</th><th>適用表面</th><th>使用禁忌</th></tr></thead><tbody><tr><th>酵素清潔劑</th><td>分解尿液、嘔吐物、糞便的蛋白質</td><td class="good">低（正確使用下）</td><td>SPC 地板、木紋磚、窩墊、布沙發</td><td>噴完立刻擦掉，等於沒用</td></tr><tr><th>中性清潔液</th><td>日常拖地、擦牆面與櫃體</td><td class="good">低</td><td>幾乎所有硬表面</td><td>對陳年尿垢效果有限</td></tr><tr><th>小蘇打</th><td>吸附潮濕異味、乾式除臭</td><td class="good">低（勿大量吸入）</td><td>地毯、墊子、貓砂盆底</td><td>用完要吸乾淨，別留在表面</td></tr><tr><th>檸檬酸（稀釋）</th><td>除水垢、尿垢、地漏異味</td><td>中（需沖淨）</td><td>磁磚、洗爪池、排水孔</td><td>不可與漂白水混用</td></tr><tr><th>漂白水</th><td>強力去污、漂白</td><td class="warn">高</td><td>不建議用於寵物活動區</td><td>與尿液、酸類作用會產生刺激氣體</td></tr><tr><th>酚類、精油、樟腦</th><td>芳香、除臭</td><td class="warn">高（貓尤其敏感）</td><td>不建議使用</td><td>貓的代謝能力不同，累積風險高</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>不要混用清潔劑</strong>。漂白水加酸類會產生有毒氣體，這件事每年都在發生。一次只用一種，用完沖淨再用下一種。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>六種清潔成分比較表<span>以「有貓有狗的家庭」為前提評估</span></caption><thead><tr><th>成分</th><th>主要用途</th><th>對毛孩風險</th><th>適用表面</th><th>使用禁忌</th></tr></thead><tbody><tr><th>酵素清潔劑</th><td data-label="主要用途">分解尿液、嘔吐物、糞便的蛋白質</td><td class="good" data-label="對毛孩風險">低（正確使用下）</td><td data-label="適用表面">SPC 地板、木紋磚、窩墊、布沙發</td><td data-label="使用禁忌">噴完立刻擦掉，等於沒用</td></tr><tr><th>中性清潔液</th><td data-label="主要用途">日常拖地、擦牆面與櫃體</td><td class="good" data-label="對毛孩風險">低</td><td data-label="適用表面">幾乎所有硬表面</td><td data-label="使用禁忌">對陳年尿垢效果有限</td></tr><tr><th>小蘇打</th><td data-label="主要用途">吸附潮濕異味、乾式除臭</td><td class="good" data-label="對毛孩風險">低（勿大量吸入）</td><td data-label="適用表面">地毯、墊子、貓砂盆底</td><td data-label="使用禁忌">用完要吸乾淨，別留在表面</td></tr><tr><th>檸檬酸（稀釋）</th><td data-label="主要用途">除水垢、尿垢、地漏異味</td><td data-label="對毛孩風險">中（需沖淨）</td><td data-label="適用表面">磁磚、洗爪池、排水孔</td><td data-label="使用禁忌">不可與漂白水混用</td></tr><tr><th>漂白水</th><td data-label="主要用途">強力去污、漂白</td><td class="warn" data-label="對毛孩風險">高</td><td data-label="適用表面">不建議用於寵物活動區</td><td data-label="使用禁忌">與尿液、酸類作用會產生刺激氣體</td></tr><tr><th>酚類、精油、樟腦</th><td data-label="主要用途">芳香、除臭</td><td class="warn" data-label="對毛孩風險">高（貓尤其敏感）</td><td data-label="適用表面">不建議使用</td><td data-label="使用禁忌">貓的代謝能力不同，累積風險高</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>不要混用清潔劑</strong>。漂白水加酸類會產生有毒氣體，這件事每年都在發生。一次只用一種，用完沖淨再用下一種。</p></div>
 <h3>酵素清潔劑怎麼用才有效</h3>
 <p>三個字：<strong>給時間</strong>。酵素是活性的，它需要濕潤的環境才能分解蛋白質。噴完之後靜置 10–20 分鐘（依產品標示），讓它工作，再擦掉。</p>
 <p>很多人噴一下、三秒後就擦乾淨，然後說「這個牌子沒效」。不是沒效，是沒讓它上工。</p>
@@ -484,7 +498,7 @@ main.container article{min-width:0;max-width:100%}
 <li>洗完一定要完全乾。半乾的窩墊放回籠子，就是在培養黴菌。</li>
 </ul>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>清潔頻率與工時規劃表<span>依這個節奏走，就不會變成「永遠在打掃」</span></caption><thead><tr><th>頻率</th><th>項目</th><th>工具</th><th>大約時間</th><th>備註</th></tr></thead><tbody><tr><th>每日</th><td>撿貓砂、撿糞、除浮毛、擦食水碗</td><td>砂鏟、除毛拖、專用布</td><td class="good">5–10 分鐘</td><td>食盆布與擦尿布要分開</td></tr><tr><th>每 2–3 天</th><td>全屋吸塵、濕拖地面</td><td>HEPA 吸塵器、中性清潔液</td><td>20–30 分鐘</td><td>先乾後濕，順序不要顛倒</td></tr><tr><th>每週</th><td>窩墊毯子清洗、砂盆與狗廁所深度清潔、洗爪池除垢</td><td>洗衣機、酵素、檸檬酸</td><td>40–60 分鐘</td><td>洗完務必完全乾燥</td></tr><tr><th>每月</th><td>櫃縫、沙發底、床底、牆腳矽膠檢查</td><td>扁吸頭、除濕機</td><td>1–2 小時</td><td>這是最容易被忘記的一層</td></tr><tr><th>每季</th><td>地毯深層清潔、貓跳台布面拆洗</td><td>蒸氣機（限耐熱材質）</td><td>2–3 小時</td><td>不可用於新鮮尿漬</td></tr></tbody></table><p class="cmp-note">工時迷思：<strong>「一次做很久」比不上「常常做一點」</strong>。每天五分鐘的撿砂與除毛，可以省下每月一次的大掃除。清潔是節奏問題，不是毅力問題。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>清潔頻率與工時規劃表<span>依這個節奏走，就不會變成「永遠在打掃」</span></caption><thead><tr><th>頻率</th><th>項目</th><th>工具</th><th>大約時間</th><th>備註</th></tr></thead><tbody><tr><th>每日</th><td data-label="項目">撿貓砂、撿糞、除浮毛、擦食水碗</td><td data-label="工具">砂鏟、除毛拖、專用布</td><td class="good" data-label="大約時間">5–10 分鐘</td><td data-label="備註">食盆布與擦尿布要分開</td></tr><tr><th>每 2–3 天</th><td data-label="項目">全屋吸塵、濕拖地面</td><td data-label="工具">HEPA 吸塵器、中性清潔液</td><td data-label="大約時間">20–30 分鐘</td><td data-label="備註">先乾後濕，順序不要顛倒</td></tr><tr><th>每週</th><td data-label="項目">窩墊毯子清洗、砂盆與狗廁所深度清潔、洗爪池除垢</td><td data-label="工具">洗衣機、酵素、檸檬酸</td><td data-label="大約時間">40–60 分鐘</td><td data-label="備註">洗完務必完全乾燥</td></tr><tr><th>每月</th><td data-label="項目">櫃縫、沙發底、床底、牆腳矽膠檢查</td><td data-label="工具">扁吸頭、除濕機</td><td data-label="大約時間">1–2 小時</td><td data-label="備註">這是最容易被忘記的一層</td></tr><tr><th>每季</th><td data-label="項目">地毯深層清潔、貓跳台布面拆洗</td><td data-label="工具">蒸氣機（限耐熱材質）</td><td data-label="大約時間">2–3 小時</td><td data-label="備註">不可用於新鮮尿漬</td></tr></tbody></table><p class="cmp-note">工時迷思：<strong>「一次做很久」比不上「常常做一點」</strong>。每天五分鐘的撿砂與除毛，可以省下每月一次的大掃除。清潔是節奏問題，不是毅力問題。</p></div>
 <h2>三、工具清單：五樣就夠，不用買一整櫃</h2>
 <p><strong>基礎版（必備）</strong></p>
 <ul>

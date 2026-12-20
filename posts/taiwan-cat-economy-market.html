@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>台灣的貓咪登記數，十年間從四萬多隻成長到十七萬多隻，增幅超過三倍。同期犬隻的成長明顯較慢。也就是說，<strong>貓派不是流行，是結構改變</strong>。</p>
 <p>這篇不谈可愛，談結構：為什麼是貓、錢花在哪、還有哪些賽道沒被填滿。</p>
 <h2>一、為什麼是貓：四個結構性原因</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓派崛起的四個動能<span>不是貓變可愛，是生活型態變了</span></caption><thead><tr><th>動能</th><th>具體情況</th><th>對市場的影響</th></tr></thead><tbody><tr><th>居住型態</th><td>小宅、租屋、套房比例高</td><td>貓的空間需求小，接受度高</td></tr><tr><th>時間成本</th><td>工時長、加班多</td><td>貓可獨處，散步需求低</td></tr><tr><th>聲音與鄰裡</th><td>公寓隔音差</td><td>貓叫聲相對少，糾紛低</td></tr><tr><th>情感需求</th><td>單身、晚婚、獨居增加</td><td>陪伴需求轉向低維護寵物</td></tr></tbody></table><p class="cmp-note">這四項短期都不會反轉。<strong>貓的成長不是一波流行，是被生活條件推上去的</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓派崛起的四個動能<span>不是貓變可愛，是生活型態變了</span></caption><thead><tr><th>動能</th><th>具體情況</th><th>對市場的影響</th></tr></thead><tbody><tr><th>居住型態</th><td data-label="具體情況">小宅、租屋、套房比例高</td><td data-label="對市場的影響">貓的空間需求小，接受度高</td></tr><tr><th>時間成本</th><td data-label="具體情況">工時長、加班多</td><td data-label="對市場的影響">貓可獨處，散步需求低</td></tr><tr><th>聲音與鄰裡</th><td data-label="具體情況">公寓隔音差</td><td data-label="對市場的影響">貓叫聲相對少，糾紛低</td></tr><tr><th>情感需求</th><td data-label="具體情況">單身、晚婚、獨居增加</td><td data-label="對市場的影響">陪伴需求轉向低維護寵物</td></tr></tbody></table><p class="cmp-note">這四項短期都不會反轉。<strong>貓的成長不是一波流行，是被生活條件推上去的</strong>。</p></div>
 <h2>二、錢花在哪：消費結構的變化</h2>
 <p>養貓的支出結構跟養狗不同。狗的重點在醫療與大型用品，貓的重點在<strong>耗材</strong>：砂、罐頭、玩具、貓抓板。</p>
 <p>耗材的特性是重複購買、單價低、頻率高。這讓貓市場的現金流比狗市場穩定，也讓訂閱制、定期配送這類模式特別適合。</p>
@@ -451,7 +465,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/taiwan-cat-economy-market-4.webp" alt="台灣都會區住宅坪數逐年縮小，公寓、大樓、電梯大樓嚴格限制大型犬、中大型犬飼養，且遛狗、噪音、鄰居爭議問題多｜萌寵日常" title="台灣都會區住宅坪數逐年縮小，公寓、大樓、電梯大樓嚴格限制大型犬、中大型犬飼養，且遛狗、噪音、鄰居爭議問題多" loading="lazy"><figcaption>台灣都會區住宅坪數逐年縮小，公寓、大樓、電梯大樓嚴格限制大型犬、中大型犬飼養，且遛狗、噪音、鄰居爭議問題多</figcaption></figure>
 
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>狗市場與貓市場的消費結構對比<span>同樣是寵物，商業模式不一樣</span></caption><thead><tr><th>項目</th><th>狗市場</th><th>貓市場</th><th>經營意涵</th></tr></thead><tbody><tr><th>主力支出</th><td>醫療、訓練、美容</td><td>貓砂、濕食、玩具</td><td>貓重複購，狗重服務</td></tr><tr><th>購買頻率</th><td>中低</td><td class="good">高</td><td>適合訂閱與回購</td></tr><tr><th>決策重點</th><td>效果與專業</td><td>接受度與安全性</td><td>貓用品更看「貓願不願意用」</td></tr><tr><th>客單價</th><td>較高</td><td>較低但頻繁</td><td>要靠回購率取勝</td></tr><tr><th>內容需求</th><td>訓練與健康</td><td>行為解讀與環境布置</td><td>貓的內容更偏「讀懂」</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是最後一項。<strong>貓的購買決策者是貓，不是人</strong>。貓不用，再好的產品都賣不動。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>狗市場與貓市場的消費結構對比<span>同樣是寵物，商業模式不一樣</span></caption><thead><tr><th>項目</th><th>狗市場</th><th>貓市場</th><th>經營意涵</th></tr></thead><tbody><tr><th>主力支出</th><td data-label="狗市場">醫療、訓練、美容</td><td data-label="貓市場">貓砂、濕食、玩具</td><td data-label="經營意涵">貓重複購，狗重服務</td></tr><tr><th>購買頻率</th><td data-label="狗市場">中低</td><td class="good" data-label="貓市場">高</td><td data-label="經營意涵">適合訂閱與回購</td></tr><tr><th>決策重點</th><td data-label="狗市場">效果與專業</td><td data-label="貓市場">接受度與安全性</td><td data-label="經營意涵">貓用品更看「貓願不願意用」</td></tr><tr><th>客單價</th><td data-label="狗市場">較高</td><td data-label="貓市場">較低但頻繁</td><td data-label="經營意涵">要靠回購率取勝</td></tr><tr><th>內容需求</th><td data-label="狗市場">訓練與健康</td><td data-label="貓市場">行為解讀與環境布置</td><td data-label="經營意涵">貓的內容更偏「讀懂」</td></tr></tbody></table><p class="cmp-note">最容易被忽略的是最後一項。<strong>貓的購買決策者是貓，不是人</strong>。貓不用，再好的產品都賣不動。</p></div>
 <h2>三、五個還在成長的賽道</h2>
 <ol>
 <li><strong>貓砂與除臭</strong>：高頻耗材，品牌忠誠度低，容易切入。</li>

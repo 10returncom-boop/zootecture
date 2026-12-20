@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -443,7 +457,7 @@ main.container article{min-width:0;max-width:100%}
 <p>問題不是你不夠勤勞，是<strong>你沒有一套「分區」的邏輯</strong>。把所有寵物用品集中在一櫃，看起來整齊，實際上每天都用得到、每天都要翻。</p>
 <p>真正好用的收納，是按「使用場景」分，而不是按「品項」分。</p>
 <h2>一、先分四區，再談收納</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四大收納模組對照表<span>按動線分區，比按品項分類實用得多</span></caption><thead><tr><th>模組</th><th>放什麼</th><th>適合位置</th><th>主要風險</th><th>關鍵設計</th></tr></thead><tbody><tr><th>食水區</th><td>主食、罐頭、零食、碗、刷具</td><td>餵食櫃旁</td><td>受潮、氧化、招蟲</td><td>密封、標開封日</td></tr><tr><th>外出玄關</th><td>牽繩、胸背、撿便袋、外出籠</td><td>玄關櫃</td><td>臨時找不到、忘記帶</td><td>掛桿＋抽屜</td></tr><tr><th>護理保養</th><td>梳具、指甲剪、洗劑、毛巾</td><td>浴室或洗爪區旁</td><td>潮濕、刀刃碰撞</td><td>分隔托盤、通風</td></tr><tr><th>藥品醫療</th><td>口服常備品、外用常備品、耗材、體溫計</td><td>遠離活動範圍</td><td class="warn">誤食、過期</td><td class="warn">獨立上鎖</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>藥品與零食、補充錠千萬不能同層</strong>。毛孩分不出來，你也不一定分得出來。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四大收納模組對照表<span>按動線分區，比按品項分類實用得多</span></caption><thead><tr><th>模組</th><th>放什麼</th><th>適合位置</th><th>主要風險</th><th>關鍵設計</th></tr></thead><tbody><tr><th>食水區</th><td data-label="放什麼">主食、罐頭、零食、碗、刷具</td><td data-label="適合位置">餵食櫃旁</td><td data-label="主要風險">受潮、氧化、招蟲</td><td data-label="關鍵設計">密封、標開封日</td></tr><tr><th>外出玄關</th><td data-label="放什麼">牽繩、胸背、撿便袋、外出籠</td><td data-label="適合位置">玄關櫃</td><td data-label="主要風險">臨時找不到、忘記帶</td><td data-label="關鍵設計">掛桿＋抽屜</td></tr><tr><th>護理保養</th><td data-label="放什麼">梳具、指甲剪、洗劑、毛巾</td><td data-label="適合位置">浴室或洗爪區旁</td><td data-label="主要風險">潮濕、刀刃碰撞</td><td data-label="關鍵設計">分隔托盤、通風</td></tr><tr><th>藥品醫療</th><td data-label="放什麼">口服常備品、外用常備品、耗材、體溫計</td><td data-label="適合位置">遠離活動範圍</td><td class="warn" data-label="主要風險">誤食、過期</td><td class="warn" data-label="關鍵設計">獨立上鎖</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>藥品與零食、補充錠千萬不能同層</strong>。毛孩分不出來，你也不一定分得出來。</p></div>
 <h2>二、飼料與零食：防潮、防氧化、防蟲</h2>
 <p>飼料裡的油脂接觸空氣與濕氣後會氧化，聞起來有一股油耗味。這不只是變難吃，還會造成腸胃不適與皮膚狀況。</p>
 <ul>
@@ -482,7 +496,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-supply-storage-system-2.webp" alt="玩具是口水與皮屑累積大戶，全部丟一籃，髒的乾淨的混在一起｜寵物空間規劃" title="玩具是口水與皮屑累積大戶，全部丟一籃，髒的乾淨的混在一起" loading="lazy"><figcaption>玩具是口水與皮屑累積大戶，全部丟一籃，髒的乾淨的混在一起</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-supply-storage-system-3.webp" alt="收納不只是整齊，它同時是一套安全管理系統｜寵物空間規劃" title="收納不只是整齊，它同時是一套安全管理系統" loading="lazy"><figcaption>收納不只是整齊，它同時是一套安全管理系統</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>六種收納容器的實用度比較<span>以「有貓有狗」為前提</span></caption><thead><tr><th>容器</th><th>密封</th><th>耐咬</th><th>好清</th><th>建議</th></tr></thead><tbody><tr><th>食品級密封桶</th><td>★★★★★</td><td>★★★★</td><td>★★★★</td><td class="good">飼料首選，附矽膠圈</td></tr><tr><th>透明 PP 收納盒</th><td>★★★</td><td>★★★</td><td>★★★★★</td><td class="good">看得到內容物，最好用</td></tr><tr><th>硬質塑膠籃</th><td>★</td><td>★★★★</td><td>★★★★</td><td>適合玩具、毛巾</td></tr><tr><th>不鏽鋼櫃</th><td>★★★★</td><td>★★★★★</td><td>★★★★</td><td>耐尿、耐用，成本較高</td></tr><tr><th>布籃、布收納袋</th><td>★</td><td class="warn">★</td><td>★★</td><td class="warn">容易被咬破、藏汙</td></tr><tr><th>草編籃、未上漆木盒</th><td>★</td><td class="warn">★</td><td class="warn">★</td><td class="warn">吸濕、招蟲、發霉</td></tr></tbody></table><p class="cmp-note">一句話原則：<strong>能用「硬殼＋可水洗」就別用「布＋編織」</strong>。前者用五年，後者用一季。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>六種收納容器的實用度比較<span>以「有貓有狗」為前提</span></caption><thead><tr><th>容器</th><th>密封</th><th>耐咬</th><th>好清</th><th>建議</th></tr></thead><tbody><tr><th>食品級密封桶</th><td data-label="密封">★★★★★</td><td data-label="耐咬">★★★★</td><td data-label="好清">★★★★</td><td class="good" data-label="建議">飼料首選，附矽膠圈</td></tr><tr><th>透明 PP 收納盒</th><td data-label="密封">★★★</td><td data-label="耐咬">★★★</td><td data-label="好清">★★★★★</td><td class="good" data-label="建議">看得到內容物，最好用</td></tr><tr><th>硬質塑膠籃</th><td data-label="密封">★</td><td data-label="耐咬">★★★★</td><td data-label="好清">★★★★</td><td data-label="建議">適合玩具、毛巾</td></tr><tr><th>不鏽鋼櫃</th><td data-label="密封">★★★★</td><td data-label="耐咬">★★★★★</td><td data-label="好清">★★★★</td><td data-label="建議">耐尿、耐用，成本較高</td></tr><tr><th>布籃、布收納袋</th><td data-label="密封">★</td><td class="warn" data-label="耐咬">★</td><td data-label="好清">★★</td><td class="warn" data-label="建議">容易被咬破、藏汙</td></tr><tr><th>草編籃、未上漆木盒</th><td data-label="密封">★</td><td class="warn" data-label="耐咬">★</td><td class="warn" data-label="好清">★</td><td class="warn" data-label="建議">吸濕、招蟲、發霉</td></tr></tbody></table><p class="cmp-note">一句話原則：<strong>能用「硬殼＋可水洗」就別用「布＋編織」</strong>。前者用五年，後者用一季。</p></div>
 <h2>七、標籤與維護節奏</h2>
 <p>標籤不是強迫症，是省時間。</p>
 <ul>

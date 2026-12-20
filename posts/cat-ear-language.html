@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,11 +455,11 @@ main.container article{min-width:0;max-width:100%}
 <p>不一定。飛機耳只是其中一種角度，而且要看搭配的身體訊號。</p>
 <p>貓的耳朵是獨立可動的，能分別轉向不同聲源。所以耳朵的資訊量，比你想的多。</p>
 <h2>一、耳朵的十種角度與意義</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓耳朵角度對照<span>看耳朵，也要看整體</span></caption><thead><tr><th>角度</th><th>常見情緒</th><th>搭配訊號</th><th>建議反應</th></tr></thead><tbody><tr><th>直立朝前</th><td>放鬆、好奇</td><td>身體鬆、尾巴平</td><td class="good">可互動</td></tr><tr><th>微微前傾</th><td>專注、準備</td><td>瞳孔放大</td><td>觀察</td></tr><tr><th>一前一後</th><td>分心、評估</td><td>頭微側</td><td>給空間</td></tr><tr><th>向外側平貼</th><td>不耐、警告</td><td>尾巴甩動</td><td class="warn">停止互動</td></tr><tr><th>完全後貼</th><td>恐懼、防禦</td><td>身體壓低</td><td class="warn">立刻退開</td></tr><tr><th>快速轉向</th><td>追蹤聲音</td><td>身體不動</td><td>正常</td></tr><tr><th>下垂放鬆</th><td>想睡、放空</td><td>眼睛半閉</td><td>不要打擾</td></tr><tr><th>抖動</th><td>不適、耳道困擾</td><td>甩頭、抓耳</td><td>留意檢查</td></tr><tr><th>左右不同</th><td>可能在定位</td><td>瞳孔變化</td><td>觀察是否持續</td></tr><tr><th>貼頭＋低身</th><td>極度恐懼</td><td>尾夾、縮小</td><td class="warn">離開、降低刺激</td></tr></tbody></table><p class="cmp-note">真正危險的是<strong>「後貼＋身體壓低＋尾巴夾緊」</strong>，這是防禦姿態，不是撒嬌。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓耳朵角度對照<span>看耳朵，也要看整體</span></caption><thead><tr><th>角度</th><th>常見情緒</th><th>搭配訊號</th><th>建議反應</th></tr></thead><tbody><tr><th>直立朝前</th><td data-label="常見情緒">放鬆、好奇</td><td data-label="搭配訊號">身體鬆、尾巴平</td><td class="good" data-label="建議反應">可互動</td></tr><tr><th>微微前傾</th><td data-label="常見情緒">專注、準備</td><td data-label="搭配訊號">瞳孔放大</td><td data-label="建議反應">觀察</td></tr><tr><th>一前一後</th><td data-label="常見情緒">分心、評估</td><td data-label="搭配訊號">頭微側</td><td data-label="建議反應">給空間</td></tr><tr><th>向外側平貼</th><td data-label="常見情緒">不耐、警告</td><td data-label="搭配訊號">尾巴甩動</td><td class="warn" data-label="建議反應">停止互動</td></tr><tr><th>完全後貼</th><td data-label="常見情緒">恐懼、防禦</td><td data-label="搭配訊號">身體壓低</td><td class="warn" data-label="建議反應">立刻退開</td></tr><tr><th>快速轉向</th><td data-label="常見情緒">追蹤聲音</td><td data-label="搭配訊號">身體不動</td><td data-label="建議反應">正常</td></tr><tr><th>下垂放鬆</th><td data-label="常見情緒">想睡、放空</td><td data-label="搭配訊號">眼睛半閉</td><td data-label="建議反應">不要打擾</td></tr><tr><th>抖動</th><td data-label="常見情緒">不適、耳道困擾</td><td data-label="搭配訊號">甩頭、抓耳</td><td data-label="建議反應">留意檢查</td></tr><tr><th>左右不同</th><td data-label="常見情緒">可能在定位</td><td data-label="搭配訊號">瞳孔變化</td><td data-label="建議反應">觀察是否持續</td></tr><tr><th>貼頭＋低身</th><td data-label="常見情緒">極度恐懼</td><td data-label="搭配訊號">尾夾、縮小</td><td class="warn" data-label="建議反應">離開、降低刺激</td></tr></tbody></table><p class="cmp-note">真正危險的是<strong>「後貼＋身體壓低＋尾巴夾緊」</strong>，這是防禦姿態，不是撒嬌。</p></div>
 <h2>二、三種常見誤判</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-ear-language-2.webp" alt="【貓咪聽覺過載與飛機耳真相：一場關於「噪音」與「情緒」的聲學對照表｜寵物教育" title="【貓咪聽覺過載與飛機耳真相：一場關於「噪音」與「情緒」的聲學對照表" loading="lazy"><figcaption>【貓咪聽覺過載與飛機耳真相：一場關於「噪音」與「情緒」的聲學對照表</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>耳朵訊號的誤判與正解<span>單看耳朵會出錯</span></caption><thead><tr><th>你以為</th><th>實際可能是</th><th>怎麼確認</th><th>正確做法</th></tr></thead><tbody><tr><th>飛機耳＝生氣</th><td>可能只是聽到後方聲音</td><td>看身體是否緊繃</td><td>先停手觀察</td></tr><tr><th>耳朵下垂＝乖</th><td>可能是不適或想睡</td><td>看眼睛與呼吸</td><td>不要一直摸</td></tr><tr><th>抖耳＝開心</th><td>可能是耳道不舒服</td><td>看頻率與是否抓耳</td><td>持續就檢查</td></tr><tr><th>貼耳＝撒嬌</th><td>多半是恐懼</td><td>看尾巴與身體高度</td><td class="warn">退開</td></tr></tbody></table><p class="cmp-note">原則：<strong>耳朵是「加權訊號」，不是結論</strong>。要看整體。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>耳朵訊號的誤判與正解<span>單看耳朵會出錯</span></caption><thead><tr><th>你以為</th><th>實際可能是</th><th>怎麼確認</th><th>正確做法</th></tr></thead><tbody><tr><th>飛機耳＝生氣</th><td data-label="實際可能是">可能只是聽到後方聲音</td><td data-label="怎麼確認">看身體是否緊繃</td><td data-label="正確做法">先停手觀察</td></tr><tr><th>耳朵下垂＝乖</th><td data-label="實際可能是">可能是不適或想睡</td><td data-label="怎麼確認">看眼睛與呼吸</td><td data-label="正確做法">不要一直摸</td></tr><tr><th>抖耳＝開心</th><td data-label="實際可能是">可能是耳道不舒服</td><td data-label="怎麼確認">看頻率與是否抓耳</td><td data-label="正確做法">持續就檢查</td></tr><tr><th>貼耳＝撒嬌</th><td data-label="實際可能是">多半是恐懼</td><td data-label="怎麼確認">看尾巴與身體高度</td><td class="warn" data-label="正確做法">退開</td></tr></tbody></table><p class="cmp-note">原則：<strong>耳朵是「加權訊號」，不是結論</strong>。要看整體。</p></div>
 <h2>三、怎麼讀一整套訊號</h2>
 <p>先看身體高度：壓低＝不安；挺直＝自信。</p>
 <p>再看尾巴：平舉＝放鬆；快速甩＝煩躁；夾緊＝恐懼。</p>

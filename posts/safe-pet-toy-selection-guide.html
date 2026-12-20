@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>問題不在你運氣差，而在<strong>玩具其實有規格</strong>，就像鞋子有尺寸。你不會買三歲小孩的鞋給高中生穿，但我們卻常買同一款玩具給吉娃娃和黃金獵犬。</p>
 <p>這篇分成兩塊：狗按咬合力分級，貓按狩獵流程挑。中間夾一張貓狗挑選重點對照表，最後給你可直接照做的安全檢查與淘汰標準。</p>
 <h2>一、狗玩具：先量咬合力，再談可愛</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>狗玩具咬合力分級對照表<span>買錯級別，不是浪費錢就是有風險</span></caption><thead><tr><th>級別</th><th>對象</th><th>適合材質</th><th>要避開</th><th>淘汰訊號</th></tr></thead><tbody><tr><th>溫和型</th><td>小型犬、老年犬、換牙期</td><td>軟橡膠、薄帆布、短繩結</td><td>硬尼龍骨</td><td>布面起毛球、縫線鬆</td></tr><tr><th>中度型</th><td>中型犬、一般成犬</td><td>加厚 TPE、實心橡膠環、漏食球</td><td>薄塑膠發聲玩具</td><td>表面出現咬痕裂紋</td></tr><tr><th>重度型</th><td>大型犬、高精力犬</td><td>加厚耐咬橡膠、尼龍啃骨</td><td class="warn">薄帆布、普通棉繩</td><td>邊角被啃出缺口</td></tr></tbody></table><p class="cmp-note">最常出事的組合是<strong>高破壞力犬＋繩結玩具</strong>。繩結被咬散後，棉線像義大利麵一樣被吞下，是腸道阻塞的常見原因。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>狗玩具咬合力分級對照表<span>買錯級別，不是浪費錢就是有風險</span></caption><thead><tr><th>級別</th><th>對象</th><th>適合材質</th><th>要避開</th><th>淘汰訊號</th></tr></thead><tbody><tr><th>溫和型</th><td data-label="對象">小型犬、老年犬、換牙期</td><td data-label="適合材質">軟橡膠、薄帆布、短繩結</td><td data-label="要避開">硬尼龍骨</td><td data-label="淘汰訊號">布面起毛球、縫線鬆</td></tr><tr><th>中度型</th><td data-label="對象">中型犬、一般成犬</td><td data-label="適合材質">加厚 TPE、實心橡膠環、漏食球</td><td data-label="要避開">薄塑膠發聲玩具</td><td data-label="淘汰訊號">表面出現咬痕裂紋</td></tr><tr><th>重度型</th><td data-label="對象">大型犬、高精力犬</td><td data-label="適合材質">加厚耐咬橡膠、尼龍啃骨</td><td class="warn" data-label="要避開">薄帆布、普通棉繩</td><td data-label="淘汰訊號">邊角被啃出缺口</td></tr></tbody></table><p class="cmp-note">最常出事的組合是<strong>高破壞力犬＋繩結玩具</strong>。繩結被咬散後，棉線像義大利麵一樣被吞下，是腸道阻塞的常見原因。</p></div>
 <p>怎麼判斷你家狗屬於哪一級？看牠過去咬壞玩具的速度。溫和型大概能撐幾週，中度型幾天到兩週，重度型常常一次就報廢。用歷史紀錄分級，比看體重準。</p>
 <p>還有一個常被忽略的變數：<strong>無聊程度</strong>。同一隻狗，在你出門十小時的日子，破壞力會升級。玩具的耐咬等級要抓最壞情況，不是最好情況。</p>
 <h2>二、貓玩具：牠要的不是玩具，是一場小型狩獵</h2>
@@ -458,7 +472,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/safe-pet-toy-selection-guide-2.webp" alt="帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走｜萌寵日常" title="帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走" loading="lazy"><figcaption>帶羽毛、小鈴鐺的玩具建議有人陪同，零件鬆動要立刻收走</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/safe-pet-toy-selection-guide-3.webp" alt="狗狗啃咬是天性，破壞力差距很大，挑選核心是依咬合力分類｜萌寵日常" title="狗狗啃咬是天性，破壞力差距很大，挑選核心是依咬合力分類" loading="lazy"><figcaption>狗狗啃咬是天性，破壞力差距很大，挑選核心是依咬合力分類</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓狗玩具挑選重點對照<span>同一個貨架，兩種完全不同的邏輯</span></caption><thead><tr><th>項目</th><th>貓玩具</th><th>狗玩具</th><th>實務提醒</th></tr></thead><tbody><tr><th>核心目的</th><td>完成狩獵流程</td><td>啃咬紓壓、消耗精力</td><td>別用狗邏輯買貓玩具</td></tr><tr><th>尺寸基準</th><td>大於頭部，避免吞入</td><td>大於口腔，無法整口含入</td><td>寧大勿小</td></tr><tr><th>材質重點</th><td>輕、可飄動、無尖角</td><td>耐咬、材質安全、不產生尖片</td><td>貓重動態，狗重強度</td></tr><tr><th>互動方式</th><td>人貓互動為主</td><td>獨處啃咬＋人狗拉扯</td><td>貓需要你，狗需要耐操</td></tr><tr><th>更換頻率</th><td>高，靠輪換維持新鮮</td><td>中，靠淘汰制把關</td><td>兩種都要定期檢</td></tr><tr><th>最大風險</th><td>線繩、羽毛誤食</td><td>碎片吞入、牙齒磨損</td><td>都與「吞下去」有關</td></tr></tbody></table><p class="cmp-note">買玩具前問自己一句：<strong>這東西被咬碎之後，碎片長什麼樣子？</strong>如果是尖片或長線，就不適合單獨留給牠。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓狗玩具挑選重點對照<span>同一個貨架，兩種完全不同的邏輯</span></caption><thead><tr><th>項目</th><th>貓玩具</th><th>狗玩具</th><th>實務提醒</th></tr></thead><tbody><tr><th>核心目的</th><td data-label="貓玩具">完成狩獵流程</td><td data-label="狗玩具">啃咬紓壓、消耗精力</td><td data-label="實務提醒">別用狗邏輯買貓玩具</td></tr><tr><th>尺寸基準</th><td data-label="貓玩具">大於頭部，避免吞入</td><td data-label="狗玩具">大於口腔，無法整口含入</td><td data-label="實務提醒">寧大勿小</td></tr><tr><th>材質重點</th><td data-label="貓玩具">輕、可飄動、無尖角</td><td data-label="狗玩具">耐咬、材質安全、不產生尖片</td><td data-label="實務提醒">貓重動態，狗重強度</td></tr><tr><th>互動方式</th><td data-label="貓玩具">人貓互動為主</td><td data-label="狗玩具">獨處啃咬＋人狗拉扯</td><td data-label="實務提醒">貓需要你，狗需要耐操</td></tr><tr><th>更換頻率</th><td data-label="貓玩具">高，靠輪換維持新鮮</td><td data-label="狗玩具">中，靠淘汰制把關</td><td data-label="實務提醒">兩種都要定期檢</td></tr><tr><th>最大風險</th><td data-label="貓玩具">線繩、羽毛誤食</td><td data-label="狗玩具">碎片吞入、牙齒磨損</td><td data-label="實務提醒">都與「吞下去」有關</td></tr></tbody></table><p class="cmp-note">買玩具前問自己一句：<strong>這東西被咬碎之後，碎片長什麼樣子？</strong>如果是尖片或長線，就不適合單獨留給牠。</p></div>
 <h2>四、買之前的四項安全檢查</h2>
 <ol>
 <li><strong>尺寸</strong>：能不能一口整個含進去？能，就太小。</li>

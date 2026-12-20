@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>你愣在原地，心裡毛毛的，忍不住想：「牠到底看到什麼？」</p>
 <p>先說結論：<strong>以動物行為與獸醫的角度，這種狀況幾乎都能用感官、本能或身體狀況解釋，不需要往靈異方向想。</strong>貓的視覺、聽覺、嗅覺都跟我們不同等級，牠在反應的，往往是我們根本收不到的訊號。</p>
 <p>但也不是全部都不用管。同樣是「盯著空氣」，有一種是健康的獵人本能，另一種是身體真的出狀況。差別在哪裡，下面用兩張表講清楚。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓盯著空氣的四種常見原因<span>先看這一張，八成以上的狀況都在裡面</span></caption><thead><tr><th>原因</th><th>你會看到的畫面</th><th>通常持續多久</th><th>當下怎麼做</th><th>需要送醫嗎</th></tr></thead><tbody><tr><th>看到微小物體</th><td>盯著牆面或天花板某個固定點，頭會微微跟著移動</td><td>幾秒到幾分鐘</td><td>開燈確認有沒有小蟲、灰塵、光影</td><td>不用</td></tr><tr><th>聽到我們聽不到的聲音</th><td>耳朵轉向某側、頭歪一下、突然定格</td><td>短暫，聲音停了就結束</td><td>安靜觀察，別出聲打斷</td><td>不用</td></tr><tr><th>獵捕本能發作</th><td>低伏、瞳孔放大、屁股左右擺、撲一下</td><td>3–10 分鐘，會自己收工</td><td>拿逗貓棒讓牠真的「抓到」</td><td>不用</td></tr><tr><th>身體或神經狀況</th><td>一天多次、長時間哈氣、亂衝、伴隨抽搐或眼球亂抖</td><td>反覆出現、越來越頻繁</td><td>錄影記錄，盡快安排檢查</td><td class="warn">要，越快越好</td></tr></tbody></table><p class="cmp-note">判讀關鍵：<strong>看牠「收不收得回來」</strong>。正常狩獵幾分鐘就結束，轉頭去吃飯、去睡覺；收不回來、一直處在警戒狀態，就要留意。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓盯著空氣的四種常見原因<span>先看這一張，八成以上的狀況都在裡面</span></caption><thead><tr><th>原因</th><th>你會看到的畫面</th><th>通常持續多久</th><th>當下怎麼做</th><th>需要送醫嗎</th></tr></thead><tbody><tr><th>看到微小物體</th><td data-label="你會看到的畫面">盯著牆面或天花板某個固定點，頭會微微跟著移動</td><td data-label="通常持續多久">幾秒到幾分鐘</td><td data-label="當下怎麼做">開燈確認有沒有小蟲、灰塵、光影</td><td data-label="需要送醫嗎">不用</td></tr><tr><th>聽到我們聽不到的聲音</th><td data-label="你會看到的畫面">耳朵轉向某側、頭歪一下、突然定格</td><td data-label="通常持續多久">短暫，聲音停了就結束</td><td data-label="當下怎麼做">安靜觀察，別出聲打斷</td><td data-label="需要送醫嗎">不用</td></tr><tr><th>獵捕本能發作</th><td data-label="你會看到的畫面">低伏、瞳孔放大、屁股左右擺、撲一下</td><td data-label="通常持續多久">3–10 分鐘，會自己收工</td><td data-label="當下怎麼做">拿逗貓棒讓牠真的「抓到」</td><td data-label="需要送醫嗎">不用</td></tr><tr><th>身體或神經狀況</th><td data-label="你會看到的畫面">一天多次、長時間哈氣、亂衝、伴隨抽搐或眼球亂抖</td><td data-label="通常持續多久">反覆出現、越來越頻繁</td><td data-label="當下怎麼做">錄影記錄，盡快安排檢查</td><td class="warn" data-label="需要送醫嗎">要，越快越好</td></tr></tbody></table><p class="cmp-note">判讀關鍵：<strong>看牠「收不收得回來」</strong>。正常狩獵幾分鐘就結束，轉頭去吃飯、去睡覺；收不回來、一直處在警戒狀態，就要留意。</p></div>
 <h2>貓的感官，本來就跟我們不在同一個等級</h2>
 <h3>視覺：牠看得見我們看不到的小東西</h3>
 <p>人眼容易忽略的東西，貓看得一清二楚。飄在空中的灰塵、幾乎透明的小飛蟲、蜘蛛、光線折射的影子、牆上緩慢移動的暗影——對牠來說都是「有事發生」。</p>
@@ -458,7 +472,7 @@ main.container article{min-width:0;max-width:100%}
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-staring-at-nothing-2.webp" alt="正常狀況下是獵捕本能發作：身體低伏、專注一個點，過一會就自己放棄｜貓咪物語" title="正常狀況下是獵捕本能發作：身體低伏、專注一個點，過一會就自己放棄" loading="lazy"><figcaption>正常狀況下是獵捕本能發作：身體低伏、專注一個點，過一會就自己放棄</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-staring-at-nothing-3.webp" alt="警戒中的貓防禦性高，用聲音或遠處的玩具引開，比伸手去抱安全得多｜貓咪物語" title="警戒中的貓防禦性高，用聲音或遠處的玩具引開，比伸手去抱安全得多" loading="lazy"><figcaption>警戒中的貓防禦性高，用聲音或遠處的玩具引開，比伸手去抱安全得多</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>正常獵捕本能與異常狀況對照表<span>左邊安心、右邊留意；出現右欄兩項以上，建議安排檢查</span></caption><thead><tr><th>觀察維度</th><th>正常：獵捕本能</th><th>需留意：身體或神經狀況</th></tr></thead><tbody><tr><th>發生頻率</th><td>偶爾，一天頂多一兩次</td><td class="warn">一天好幾次，密集出現</td></tr><tr><th>持續時間</th><td>幾分鐘內自己結束</td><td class="warn">拖很久，怎麼叫都回不來</td></tr><tr><th>身體姿態</th><td>低伏、屁股擺動、準備撲擊</td><td class="warn">僵硬、頭歪、眼球不自主抖動</td></tr><tr><th>叫得回來嗎</th><td>叫名字、搖零食袋會有反應</td><td class="warn">完全沒反應，像沒聽到</td></tr><tr><th>之後的行為</th><td>照常吃飯、睡覺、上廁所</td><td class="warn">食慾、睡眠、如廁明顯亂掉</td></tr><tr><th>伴隨症狀</th><td>沒有</td><td class="warn">抽搐、走路不穩、瞳孔大小不一</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>不確定就錄影</strong>。手機錄 30 秒，帶去給獸醫看，比你在診間口述「牠會盯著牆角」有用十倍。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>正常獵捕本能與異常狀況對照表<span>左邊安心、右邊留意；出現右欄兩項以上，建議安排檢查</span></caption><thead><tr><th>觀察維度</th><th>正常：獵捕本能</th><th>需留意：身體或神經狀況</th></tr></thead><tbody><tr><th>發生頻率</th><td data-label="正常：獵捕本能">偶爾，一天頂多一兩次</td><td class="warn" data-label="需留意：身體或神經狀況">一天好幾次，密集出現</td></tr><tr><th>持續時間</th><td data-label="正常：獵捕本能">幾分鐘內自己結束</td><td class="warn" data-label="需留意：身體或神經狀況">拖很久，怎麼叫都回不來</td></tr><tr><th>身體姿態</th><td data-label="正常：獵捕本能">低伏、屁股擺動、準備撲擊</td><td class="warn" data-label="需留意：身體或神經狀況">僵硬、頭歪、眼球不自主抖動</td></tr><tr><th>叫得回來嗎</th><td data-label="正常：獵捕本能">叫名字、搖零食袋會有反應</td><td class="warn" data-label="需留意：身體或神經狀況">完全沒反應，像沒聽到</td></tr><tr><th>之後的行為</th><td data-label="正常：獵捕本能">照常吃飯、睡覺、上廁所</td><td class="warn" data-label="需留意：身體或神經狀況">食慾、睡眠、如廁明顯亂掉</td></tr><tr><th>伴隨症狀</th><td data-label="正常：獵捕本能">沒有</td><td class="warn" data-label="需留意：身體或神經狀況">抽搐、走路不穩、瞳孔大小不一</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>不確定就錄影</strong>。手機錄 30 秒，帶去給獸醫看，比你在診間口述「牠會盯著牆角」有用十倍。</p></div>
 <h2>當下你該做的三件事</h2>
 <h3>一、不要突然大聲、不要伸手去抓</h3>
 <p>貓現在處在高度警戒狀態，感官全開、反應速度極快。你突然出聲或伸手，牠很可能在零點幾秒內轉身巴你一下——不是牠兇，是反射。</p>

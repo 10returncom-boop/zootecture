@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,13 +455,13 @@ main.container article{min-width:0;max-width:100%}
 <p>你已經連續一週沒睡好。</p>
 <p>貓不是故意折磨你，牠的生理時鐘本來就偏向晨昏。問題是<strong>節奏沒對上</strong>。</p>
 <h2>一、三種暴衝類型</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>夜間暴衝的三種類型<span>對策不同</span></caption><thead><tr><th>類型</th><th>時間</th><th>特徵</th><th>原因</th></tr></thead><tbody><tr><th>狩獵型</th><td>深夜或清晨</td><td>狂奔、撲咬、跳上跳下</td><td>能量未消耗</td></tr><tr><th>注意力型</th><td>你剛躺下</td><td>叫、踩你、撥東西</td><td>要互動</td></tr><tr><th>焦慮型</th><td>不固定</td><td>嚎叫、來回走</td><td>環境或分離壓力</td></tr><tr><th>生理型</th><td>清晨固定</td><td>討食、抓門</td><td>餵食時間太早</td></tr><tr><th>環境型</th><td>偶發</td><td>對聲音反應</td><td>噪音、窗外動物</td></tr></tbody></table><p class="cmp-note">先分辨類型。用錯方法，越調越糟。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>夜間暴衝的三種類型<span>對策不同</span></caption><thead><tr><th>類型</th><th>時間</th><th>特徵</th><th>原因</th></tr></thead><tbody><tr><th>狩獵型</th><td data-label="時間">深夜或清晨</td><td data-label="特徵">狂奔、撲咬、跳上跳下</td><td data-label="原因">能量未消耗</td></tr><tr><th>注意力型</th><td data-label="時間">你剛躺下</td><td data-label="特徵">叫、踩你、撥東西</td><td data-label="原因">要互動</td></tr><tr><th>焦慮型</th><td data-label="時間">不固定</td><td data-label="特徵">嚎叫、來回走</td><td data-label="原因">環境或分離壓力</td></tr><tr><th>生理型</th><td data-label="時間">清晨固定</td><td data-label="特徵">討食、抓門</td><td data-label="原因">餵食時間太早</td></tr><tr><th>環境型</th><td data-label="時間">偶發</td><td data-label="特徵">對聲音反應</td><td data-label="原因">噪音、窗外動物</td></tr></tbody></table><p class="cmp-note">先分辨類型。用錯方法，越調越糟。</p></div>
 <h2>二、三週調整計畫</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-night-zoomies-sleep-2.webp" alt="你以為貓咪牠中邪，其實牠只是貓力過剩｜貓咪教育" title="你以為貓咪牠中邪，其實牠只是貓力過剩" loading="lazy"><figcaption>你以為貓咪牠中邪，其實牠只是貓力過剩</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-night-zoomies-sleep-3.webp" alt="幫助貓在白天放電。貓咪每天需要至少2-3次「狩獵遊戲」，每次10-15分鐘。用逗貓棒模擬獵物（老鼠、鳥、蟲），讓貓追、跳、撲、抓。玩到貓喘氣、躺下、不想動為止｜貓咪教育" title="幫助貓在白天放電。貓咪每天需要至少2-3次「狩獵遊戲」，每次10-15分鐘。用逗貓棒模擬獵物（老鼠、鳥、蟲），讓貓追、跳、撲、抓。玩到貓喘氣、躺下、不想動為止" loading="lazy"><figcaption>幫助貓在白天放電。貓咪每天需要至少2-3次「狩獵遊戲」，每次10-15分鐘。用逗貓棒模擬獵物（老鼠、鳥、蟲），讓貓追、跳、撲、抓。玩到貓喘氣、躺下、不想動為止</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-night-zoomies-sleep-4.webp" alt="。貓咪的天性是「狩獵→捕獲→進食→理毛→睡覺」。把晚餐時間移到睡前1-2小時，先跟貓玩（狩獵），再給飯（進食）。貓吃飽後會進入理毛和睡眠模式，半夜暴衝的機率大幅降低。｜貓咪教育" title="。貓咪的天性是「狩獵→捕獲→進食→理毛→睡覺」。把晚餐時間移到睡前1-2小時，先跟貓玩（狩獵），再給飯（進食）。貓吃飽後會進入理毛和睡眠模式，半夜暴衝的機率大幅降低。" loading="lazy"><figcaption>。貓咪的天性是「狩獵→捕獲→進食→理毛→睡覺」。把晚餐時間移到睡前1-2小時，先跟貓玩（狩獵），再給飯（進食）。貓吃飽後會進入理毛和睡眠模式，半夜暴衝的機率大幅降低。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>三週作息調整<span>重點在睡前</span></caption><thead><tr><th>週次</th><th>做法</th><th>目標</th><th>觀察</th></tr></thead><tbody><tr><th>第 1 週</th><td>睡前 30 分鐘狩獵遊戲＋餵食</td><td>模擬狩獵成功</td><td>入睡時間</td></tr><tr><th>第 2 週</th><td>白天增加藏食與嗅聞</td><td>白天消耗</td><td>夜間頻率</td></tr><tr><th>第 3 週</th><td>固定開燈與關燈時間</td><td>作息穩定</td><td>是否自動就位</td></tr><tr><th>持續</th><td>不理會夜間討食</td><td>打破因果</td><td>叫聲減少</td></tr></tbody></table><p class="cmp-note">關鍵順序：<strong>玩 → 吃 → 睡</strong>。這符合貓的狩獵循環。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三週作息調整<span>重點在睡前</span></caption><thead><tr><th>週次</th><th>做法</th><th>目標</th><th>觀察</th></tr></thead><tbody><tr><th>第 1 週</th><td data-label="做法">睡前 30 分鐘狩獵遊戲＋餵食</td><td data-label="目標">模擬狩獵成功</td><td data-label="觀察">入睡時間</td></tr><tr><th>第 2 週</th><td data-label="做法">白天增加藏食與嗅聞</td><td data-label="目標">白天消耗</td><td data-label="觀察">夜間頻率</td></tr><tr><th>第 3 週</th><td data-label="做法">固定開燈與關燈時間</td><td data-label="目標">作息穩定</td><td data-label="觀察">是否自動就位</td></tr><tr><th>持續</th><td data-label="做法">不理會夜間討食</td><td data-label="目標">打破因果</td><td data-label="觀察">叫聲減少</td></tr></tbody></table><p class="cmp-note">關鍵順序：<strong>玩 → 吃 → 睡</strong>。這符合貓的狩獵循環。</p></div>
 <h2>三、不要做的三件事</h2>
 <p><strong>不要半夜起來陪玩</strong>：會強化行為。</p>
 <p><strong>不要處罰或噴水</strong>：增加焦慮，無效。</p>

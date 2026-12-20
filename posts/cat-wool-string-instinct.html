@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -449,13 +463,13 @@ main.container article{min-width:0;max-width:100%}
 </ul>
 <p>這也是為什麼「愈細愈軟」愈危險：愈像獵物，愈容易被吞下去。</p>
 <h2>二、安全分級：哪些線可以玩</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>線狀物的安全分級<span>看材質與使用方式</span></caption><thead><tr><th>類型</th><th>風險</th><th>使用方式</th><th>建議</th></tr></thead><tbody><tr><th>短段棉線（<10 公分）</th><td>低</td><td>縫在玩具上</td><td class="good">可</td></tr><tr><th>粗棉繩（貓抓柱）</th><td>低</td><td>固定纏繞</td><td class="good">可</td></tr><tr><th>緞帶</th><td>中</td><td>需全程陪同</td><td>玩完立刻收</td></tr><tr><th>毛線球</th><td class="warn">高</td><td>不建議</td><td>易被整段吞下</td></tr><tr><th>縫線／釣魚線</th><td class="warn">極高</td><td>禁止</td><td>細、利、難發現</td></tr><tr><th>耳機線、充電線</th><td class="warn">高</td><td>收納</td><td>加保護套</td></tr></tbody></table><p class="cmp-note">判斷原則：<strong>只要「整段可能被吞下去」，就不要讓牠單獨玩</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>線狀物的安全分級<span>看材質與使用方式</span></caption><thead><tr><th>類型</th><th>風險</th><th>使用方式</th><th>建議</th></tr></thead><tbody><tr><th>短段棉線（<10 公分）</th><td data-label="風險">低</td><td data-label="使用方式">縫在玩具上</td><td class="good" data-label="建議">可</td></tr><tr><th>粗棉繩（貓抓柱）</th><td data-label="風險">低</td><td data-label="使用方式">固定纏繞</td><td class="good" data-label="建議">可</td></tr><tr><th>緞帶</th><td data-label="風險">中</td><td data-label="使用方式">需全程陪同</td><td data-label="建議">玩完立刻收</td></tr><tr><th>毛線球</th><td class="warn" data-label="風險">高</td><td data-label="使用方式">不建議</td><td data-label="建議">易被整段吞下</td></tr><tr><th>縫線／釣魚線</th><td class="warn" data-label="風險">極高</td><td data-label="使用方式">禁止</td><td data-label="建議">細、利、難發現</td></tr><tr><th>耳機線、充電線</th><td class="warn" data-label="風險">高</td><td data-label="使用方式">收納</td><td data-label="建議">加保護套</td></tr></tbody></table><p class="cmp-note">判斷原則：<strong>只要「整段可能被吞下去」，就不要讓牠單獨玩</strong>。</p></div>
 <h2>三、替代方案：滿足本能但不冒險</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-wool-string-instinct-2.webp" alt="貓咪的祖先都是野生捕獵高手，靠抓老鼠、小鳥這類小獵物為生，而毛線軟軟的長得像小獵物｜貓咪物語" title="貓咪的祖先都是野生捕獵高手，靠抓老鼠、小鳥這類小獵物為生，而毛線軟軟的長得像小獵物" loading="lazy"><figcaption>貓咪的祖先都是野生捕獵高手，靠抓老鼠、小鳥這類小獵物為生，而毛線軟軟的長得像小獵物</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-wool-string-instinct-3.webp" alt="不是所有貓咪都喜歡玩毛線哦！有些貓咪可能因為性格、年齡的原因，對毛線一點興趣都沒有，這真的很正常，大家千萬別強迫牠們玩｜貓咪物語" title="不是所有貓咪都喜歡玩毛線哦！有些貓咪可能因為性格、年齡的原因，對毛線一點興趣都沒有，這真的很正常，大家千萬別強迫牠們玩" loading="lazy"><figcaption>不是所有貓咪都喜歡玩毛線哦！有些貓咪可能因為性格、年齡的原因，對毛線一點興趣都沒有，這真的很正常，大家千萬別強迫牠們玩</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-wool-string-instinct-4.webp" alt="看到毛線就失控？貓與線狀物的狩獵本能與安全界線｜貓咪物語" title="看到毛線就失控？貓與線狀物的狩獵本能與安全界線" loading="lazy"><figcaption></figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>線狀玩具的替代選擇<span>同樣的刺激，較低的風險</span></caption><thead><tr><th>需求</th><th>危險做法</th><th>替代做法</th><th>效果</th></tr></thead><tbody><tr><th>追逐擺動</th><td>毛線</td><td>逗貓棒（短繩＋羽毛）</td><td class="good">一樣好玩</td></tr><tr><th>咬的阻力</th><td>緞帶</td><td>貓草玩具、布條玩具</td><td>安全</td></tr><tr><th>拖行狩獵</th><td>長線</td><td>地上拖行的絨毛玩具</td><td>接近</td></tr><tr><th>自己玩</th><td>線球</td><td>軌道球、電動玩具</td><td>可獨處</td></tr><tr><th>啃咬需求</th><td>電線</td><td>貓草、咬咬玩具</td><td>轉移</td></tr></tbody></table><p class="cmp-note">最實用的一招：<strong>玩完就把逗貓棒收進櫃子</strong>。玩具的稀有性會提高興趣，也避免意外。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>線狀玩具的替代選擇<span>同樣的刺激，較低的風險</span></caption><thead><tr><th>需求</th><th>危險做法</th><th>替代做法</th><th>效果</th></tr></thead><tbody><tr><th>追逐擺動</th><td data-label="危險做法">毛線</td><td data-label="替代做法">逗貓棒（短繩＋羽毛）</td><td class="good" data-label="效果">一樣好玩</td></tr><tr><th>咬的阻力</th><td data-label="危險做法">緞帶</td><td data-label="替代做法">貓草玩具、布條玩具</td><td data-label="效果">安全</td></tr><tr><th>拖行狩獵</th><td data-label="危險做法">長線</td><td data-label="替代做法">地上拖行的絨毛玩具</td><td data-label="效果">接近</td></tr><tr><th>自己玩</th><td data-label="危險做法">線球</td><td data-label="替代做法">軌道球、電動玩具</td><td data-label="效果">可獨處</td></tr><tr><th>啃咬需求</th><td data-label="危險做法">電線</td><td data-label="替代做法">貓草、咬咬玩具</td><td data-label="效果">轉移</td></tr></tbody></table><p class="cmp-note">最實用的一招：<strong>玩完就把逗貓棒收進櫃子</strong>。玩具的稀有性會提高興趣，也避免意外。</p></div>
 <h2>四、如果吞下去了：三個觀察點</h2>
 <ol>
 <li><strong>口腔</strong>：有些線會卡在舌下或上顎，看到線頭不要硬拉。</li>

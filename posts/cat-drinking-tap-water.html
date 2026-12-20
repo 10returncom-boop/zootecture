@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -450,11 +464,11 @@ main.container article{min-width:0;max-width:100%}
 <h3>三、姿勢問題：鬍鬚被碗邊壓著不舒服</h3>
 <p>這一點最常被忽略。很多貓的鬍鬚非常敏感，用淺碗喝水時，鬍鬚會一直頂到碗壁，那種壓迫感會讓牠不想把頭低下去。</p>
 <p>水龍頭的高度剛好、又是側面出水，牠不必把臉埋進容器裡——對鬍鬚敏感的貓，這是最舒服的喝法。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓不喝碗裡水的六個原因速查<span>先找出是哪一種，再對症下藥</span></caption><thead><tr><th>原因</th><th>你會觀察到</th><th>對應解法</th><th>見效速度</th></tr></thead><tbody><tr><th>偏好流動水</th><td>只在有水聲、有水花時過來</td><td>改用循環飲水機</td><td class="good">1–3 天</td></tr><tr><th>鬍鬚被壓迫</th><td>低頭時猶豫、喝兩口就抬頭</td><td>換寬淺碗、碗口大於臉寬</td><td class="good">當天</td></tr><tr><th>水有味道</th><td>剛換水會喝，放半天就不碰</td><td>每天換水、每天刷碗</td><td class="good">當天</td></tr><tr><th>位置不對</th><td>碗放在砂盆或飼料旁就不喝</td><td>水碗遠離砂盆與食盆</td><td>1–2 天</td></tr><tr><th>碗的材質</th><td>塑膠碗特別容易拒喝</td><td>換陶瓷或不鏽鋼</td><td>1–2 天</td></tr><tr><th>身體狀況</th><td>突然大量喝水或完全不喝</td><td class="warn">安排檢查</td><td>—</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「一直都很挑」跟「突然變得很挑」是兩件事</strong>。前者是喜好，後者要留意身體。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓不喝碗裡水的六個原因速查<span>先找出是哪一種，再對症下藥</span></caption><thead><tr><th>原因</th><th>你會觀察到</th><th>對應解法</th><th>見效速度</th></tr></thead><tbody><tr><th>偏好流動水</th><td data-label="你會觀察到">只在有水聲、有水花時過來</td><td data-label="對應解法">改用循環飲水機</td><td class="good" data-label="見效速度">1–3 天</td></tr><tr><th>鬍鬚被壓迫</th><td data-label="你會觀察到">低頭時猶豫、喝兩口就抬頭</td><td data-label="對應解法">換寬淺碗、碗口大於臉寬</td><td class="good" data-label="見效速度">當天</td></tr><tr><th>水有味道</th><td data-label="你會觀察到">剛換水會喝，放半天就不碰</td><td data-label="對應解法">每天換水、每天刷碗</td><td class="good" data-label="見效速度">當天</td></tr><tr><th>位置不對</th><td data-label="你會觀察到">碗放在砂盆或飼料旁就不喝</td><td data-label="對應解法">水碗遠離砂盆與食盆</td><td data-label="見效速度">1–2 天</td></tr><tr><th>碗的材質</th><td data-label="你會觀察到">塑膠碗特別容易拒喝</td><td data-label="對應解法">換陶瓷或不鏽鋼</td><td data-label="見效速度">1–2 天</td></tr><tr><th>身體狀況</th><td data-label="你會觀察到">突然大量喝水或完全不喝</td><td class="warn" data-label="對應解法">安排檢查</td><td data-label="見效速度">—</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>「一直都很挑」跟「突然變得很挑」是兩件事</strong>。前者是喜好，後者要留意身體。</p></div>
 <h2>五種補水方案，怎麼選？</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-drinking-tap-water-2.webp" alt="循環流水最貼近貓的天性，但濾芯與水槽的清潔頻率才是關鍵｜貓咪物語" title="循環流水最貼近貓的天性，但濾芯與水槽的清潔頻率才是關鍵" loading="lazy"><figcaption>循環流水最貼近貓的天性，但濾芯與水槽的清潔頻率才是關鍵</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種補水方案比較表<span>依貓的偏好與你的清潔習慣選擇</span></caption><thead><tr><th>方案</th><th>對貓的吸引力</th><th>清潔負擔</th><th>成本</th><th>適合對象</th></tr></thead><tbody><tr><th>寬淺陶瓷碗</th><td>★★★</td><td class="good">低（每天刷）</td><td class="good">低</td><td>鬍鬚敏感、不愛機器的貓</td></tr><tr><th>多點供水（2–3 碗）</th><td>★★★★</td><td>中</td><td class="good">低</td><td>常忘記換水、家中多貓</td></tr><tr><th>循環飲水機</th><td>★★★★★</td><td class="warn">中高（濾芯＋水槽）</td><td>中</td><td>明確偏好活水的貓</td></tr><tr><th>水龍頭現開</th><td>★★★★★</td><td>零</td><td>零</td><td>只能偶爾當獎勵</td></tr><tr><th>濕食加水</th><td>★★★★</td><td class="good">低</td><td>中</td><td>喝水量明顯不足的貓</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>飲水機不是買了就好</strong>。沒有定期清洗的水槽與濾芯，比一個每天刷的乾淨水碗還不如。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五種補水方案比較表<span>依貓的偏好與你的清潔習慣選擇</span></caption><thead><tr><th>方案</th><th>對貓的吸引力</th><th>清潔負擔</th><th>成本</th><th>適合對象</th></tr></thead><tbody><tr><th>寬淺陶瓷碗</th><td data-label="對貓的吸引力">★★★</td><td class="good" data-label="清潔負擔">低（每天刷）</td><td class="good" data-label="成本">低</td><td data-label="適合對象">鬍鬚敏感、不愛機器的貓</td></tr><tr><th>多點供水（2–3 碗）</th><td data-label="對貓的吸引力">★★★★</td><td data-label="清潔負擔">中</td><td class="good" data-label="成本">低</td><td data-label="適合對象">常忘記換水、家中多貓</td></tr><tr><th>循環飲水機</th><td data-label="對貓的吸引力">★★★★★</td><td class="warn" data-label="清潔負擔">中高（濾芯＋水槽）</td><td data-label="成本">中</td><td data-label="適合對象">明確偏好活水的貓</td></tr><tr><th>水龍頭現開</th><td data-label="對貓的吸引力">★★★★★</td><td data-label="清潔負擔">零</td><td data-label="成本">零</td><td data-label="適合對象">只能偶爾當獎勵</td></tr><tr><th>濕食加水</th><td data-label="對貓的吸引力">★★★★</td><td class="good" data-label="清潔負擔">低</td><td data-label="成本">中</td><td data-label="適合對象">喝水量明顯不足的貓</td></tr></tbody></table><p class="cmp-note">最重要的一條：<strong>飲水機不是買了就好</strong>。沒有定期清洗的水槽與濾芯，比一個每天刷的乾淨水碗還不如。</p></div>
 <h2>飲水機的真相：好用，但很容易變成細菌培養皿</h2>
 <p>飲水機的優點很明確：流水、有聲音、水量多、貓願意靠近。但它有一個致命的缺點——<strong>難洗</strong>。</p>
 <p>馬達、濾棉、水槽接縫，都是容易累積黏膜與水垢的地方。很多人買了之後只補水、不拆洗，一兩個月後那個水槽的狀態，比放半天的水碗還糟。</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,12 +455,12 @@ main.container article{min-width:0;max-width:100%}
 <p>但在中國北方，牠是有歷史紀錄的古老長毛貓，常被形容為「獅子頭、狐狸尾」。</p>
 <p>這篇把牠的特徵與照護現實整理出來，讓你在被照片吸引之前，先知道全部。</p>
 <h2>一、外觀特徵</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>山東獅子貓的外觀重點<span>以長毛與體格為主</span></caption><thead><tr><th>部位</th><th>特徵</th><th>常見變化</th><th>辨識度</th></tr></thead><tbody><tr><th>被毛</th><td>長、蓬鬆、頸部有圍脖</td><td>白、黑白、橘白</td><td>高</td></tr><tr><th>眼睛</th><td>常見異色瞳（藍＋黃）</td><td>也有同色</td><td class="good">高</td></tr><tr><th>體型</th><td>中大型、骨架粗</td><td>公貓明顯較大</td><td>中</td></tr><tr><th>尾巴</th><td>蓬鬆如拂塵</td><td>—</td><td>高</td></tr><tr><th>臉型</th><td>圓中帶方、吻部明顯</td><td>—</td><td>中</td></tr><tr><th>耳朵</th><td>中等、略圓</td><td>—</td><td>低</td></tr></tbody></table><p class="cmp-note">異色瞳在白色個體較常見，<strong>但並非每隻都有</strong>。購買前要看實際照片與影片。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>山東獅子貓的外觀重點<span>以長毛與體格為主</span></caption><thead><tr><th>部位</th><th>特徵</th><th>常見變化</th><th>辨識度</th></tr></thead><tbody><tr><th>被毛</th><td data-label="特徵">長、蓬鬆、頸部有圍脖</td><td data-label="常見變化">白、黑白、橘白</td><td data-label="辨識度">高</td></tr><tr><th>眼睛</th><td data-label="特徵">常見異色瞳（藍＋黃）</td><td data-label="常見變化">也有同色</td><td class="good" data-label="辨識度">高</td></tr><tr><th>體型</th><td data-label="特徵">中大型、骨架粗</td><td data-label="常見變化">公貓明顯較大</td><td data-label="辨識度">中</td></tr><tr><th>尾巴</th><td data-label="特徵">蓬鬆如拂塵</td><td data-label="常見變化">—</td><td data-label="辨識度">高</td></tr><tr><th>臉型</th><td data-label="特徵">圓中帶方、吻部明顯</td><td data-label="常見變化">—</td><td data-label="辨識度">中</td></tr><tr><th>耳朵</th><td data-label="特徵">中等、略圓</td><td data-label="常見變化">—</td><td data-label="辨識度">低</td></tr></tbody></table><p class="cmp-note">異色瞳在白色個體較常見，<strong>但並非每隻都有</strong>。購買前要看實際照片與影片。</p></div>
 <h2>二、照護負擔</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/shandong-lion-cat-guide-2.webp" alt="純白長毛 + 異瞳的組合，在過去被視為「宮廷貢品」，是本土貓咪裡的「顏值天花板」｜貓咪物語" title="純白長毛 + 異瞳的組合，在過去被視為「宮廷貢品」，是本土貓咪裡的「顏值天花板」" loading="lazy"><figcaption>純白長毛 + 異瞳的組合，在過去被視為「宮廷貢品」，是本土貓咪裡的「顏值天花板」</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/shandong-lion-cat-guide-3.webp" alt="緬因貓成年後體重通常超過 6kg，而獅子貓大多維持在 4-5kg，骨架差異會非常明顯。｜貓咪物語" title="緬因貓成年後體重通常超過 6kg，而獅子貓大多維持在 4-5kg，骨架差異會非常明顯。" loading="lazy"><figcaption>緬因貓成年後體重通常超過 6kg，而獅子貓大多維持在 4-5kg，骨架差異會非常明顯。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>長毛品種的照護負擔<span>比短毛多三件事</span></caption><thead><tr><th>項目</th><th>頻率</th><th>時間</th><th>注意</th></tr></thead><tbody><tr><th>梳毛</th><td>每天</td><td>10 分鐘</td><td>腋下、腹部易打結</td></tr><tr><th>洗澡</th><td>1–3 個月</td><td>40 分鐘</td><td class="warn">務必吹乾</td></tr><tr><th>排毛</th><td>每週</td><td>—</td><td>長毛貓毛球較多</td></tr><tr><th>砂盆</th><td>每日清</td><td>—</td><td>長毛易沾砂</td></tr><tr><th>眼周清潔</th><td>每週</td><td>—</td><td>淚痕較明顯</td></tr><tr><th>環境除濕</th><td>持續</td><td>—</td><td>台灣濕度高</td></tr></tbody></table><p class="cmp-note">台灣的關鍵是<strong>吹乾與除濕</strong>。底毛沒乾，皮膚問題很快出現。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>長毛品種的照護負擔<span>比短毛多三件事</span></caption><thead><tr><th>項目</th><th>頻率</th><th>時間</th><th>注意</th></tr></thead><tbody><tr><th>梳毛</th><td data-label="頻率">每天</td><td data-label="時間">10 分鐘</td><td data-label="注意">腋下、腹部易打結</td></tr><tr><th>洗澡</th><td data-label="頻率">1–3 個月</td><td data-label="時間">40 分鐘</td><td class="warn" data-label="注意">務必吹乾</td></tr><tr><th>排毛</th><td data-label="頻率">每週</td><td data-label="時間">—</td><td data-label="注意">長毛貓毛球較多</td></tr><tr><th>砂盆</th><td data-label="頻率">每日清</td><td data-label="時間">—</td><td data-label="注意">長毛易沾砂</td></tr><tr><th>眼周清潔</th><td data-label="頻率">每週</td><td data-label="時間">—</td><td data-label="注意">淚痕較明顯</td></tr><tr><th>環境除濕</th><td data-label="頻率">持續</td><td data-label="時間">—</td><td data-label="注意">台灣濕度高</td></tr></tbody></table><p class="cmp-note">台灣的關鍵是<strong>吹乾與除濕</strong>。底毛沒乾，皮膚問題很快出現。</p></div>
 <h2>三、在台灣飼養的實際考量</h2>
 <p><strong>來源透明度</strong>：此品種在台灣數量少，來源與血統資訊常不完整。建議要求看父母、看活動影片、看檢查紀錄。</p>
 <p><strong>氣候適應</strong>：長毛在台灣夏天是負擔，需要冷氣與勤梳。不要剃光，被毛有隔熱功能。</p>

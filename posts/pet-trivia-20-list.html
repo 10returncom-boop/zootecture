@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,7 +454,7 @@ main.container article{min-width:0;max-width:100%}
 <p>有些知識很冷，但一知道就會改變你怎麼看牠。</p>
 <p>這篇挑 20 個，分成身體、行為、感官三類。</p>
 <h2>一、身體類冷知識</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>身體類八則<span>構造決定行為</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>實用意義</th></tr></thead><tbody><tr><th>鼻紋</th><td>貓狗的鼻紋像指紋，個體不同</td><td>可作為辨識參考</td></tr><tr><th>鬍鬚</th><td>埋在毛囊深處，敏感度極高</td><td>不要修剪</td></tr><tr><th>鎖骨</th><td>貓的鎖骨退化，能鑽過頭部寬度的縫</td><td>防護要看縫隙</td></tr><tr><th>汗腺</th><td>狗主要靠腳掌散熱</td><td>夏天注意地面溫度</td></tr><tr><th>尾巴</th><td>貓尾有平衡功能</td><td>不要拉扯</td></tr><tr><th>牙齒</th><td>貓終生有乳牙與恆牙兩套</td><td>幼貓換牙會想咬</td></tr><tr><th>耳朵肌肉</th><td>貓可獨立轉動兩耳</td><td>聲音定位精準</td></tr><tr><th>體溫</th><td>貓正常體溫略高於人</td><td>摸起來偏溫是正常</td></tr></tbody></table><p class="cmp-note">看起來只是有趣，其實每一項都對應一個照護細節。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>身體類八則<span>構造決定行為</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>實用意義</th></tr></thead><tbody><tr><th>鼻紋</th><td data-label="冷知識">貓狗的鼻紋像指紋，個體不同</td><td data-label="實用意義">可作為辨識參考</td></tr><tr><th>鬍鬚</th><td data-label="冷知識">埋在毛囊深處，敏感度極高</td><td data-label="實用意義">不要修剪</td></tr><tr><th>鎖骨</th><td data-label="冷知識">貓的鎖骨退化，能鑽過頭部寬度的縫</td><td data-label="實用意義">防護要看縫隙</td></tr><tr><th>汗腺</th><td data-label="冷知識">狗主要靠腳掌散熱</td><td data-label="實用意義">夏天注意地面溫度</td></tr><tr><th>尾巴</th><td data-label="冷知識">貓尾有平衡功能</td><td data-label="實用意義">不要拉扯</td></tr><tr><th>牙齒</th><td data-label="冷知識">貓終生有乳牙與恆牙兩套</td><td data-label="實用意義">幼貓換牙會想咬</td></tr><tr><th>耳朵肌肉</th><td data-label="冷知識">貓可獨立轉動兩耳</td><td data-label="實用意義">聲音定位精準</td></tr><tr><th>體溫</th><td data-label="冷知識">貓正常體溫略高於人</td><td data-label="實用意義">摸起來偏溫是正常</td></tr></tbody></table><p class="cmp-note">看起來只是有趣，其實每一項都對應一個照護細節。</p></div>
 <h2>二、行為與感官類</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-trivia-20-list-2.webp" alt="貓咪天生沒有甜味受體，吃零食是愛油脂與蛋白質，並不是喜歡甜味。｜萌寵日常" title="貓咪天生沒有甜味受體，吃零食是愛油脂與蛋白質，並不是喜歡甜味。" loading="lazy"><figcaption>貓咪天生沒有甜味受體，吃零食是愛油脂與蛋白質，並不是喜歡甜味。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-trivia-20-list-3.webp" alt="貓咪淺眠比例極高，隨時保持警戒，是沙漠野生貓的演化本能。｜萌寵日常" title="貓咪淺眠比例極高，隨時保持警戒，是沙漠野生貓的演化本能。" loading="lazy"><figcaption>貓咪淺眠比例極高，隨時保持警戒，是沙漠野生貓的演化本能。</figcaption></figure>
@@ -448,7 +462,7 @@ main.container article{min-width:0;max-width:100%}
 
 
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>行為與感官十二則<span>讀懂牠們的日常</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>你可能誤會</th></tr></thead><tbody><tr><th>睡眠</th><td>貓一天睡 12–16 小時</td><td>不是懶</td></tr><tr><th>做夢</th><td>狗會抽動、發出聲音</td><td>不是生病</td></tr><tr><th>呼嚕</th><td>不只用於開心</td><td>也可能是不適</td></tr><tr><th>蹭人</th><td>是氣味標記</td><td>不是單純撒嬌</td></tr><tr><th>聞屁股</th><td>交換個體資訊</td><td>不是沒禮貌</td></tr><tr><th>踩奶</th><td>幼貓本能殘留</td><td>不是故意弄痛你</td></tr><tr><th>歪頭</th><td>調整聲音定位</td><td>也可能需留意</td></tr><tr><th>吃草</th><td>可能與腸胃不適有關</td><td>不是必然正常</td></tr><tr><th>喝流水</th><td>本能偏好流動水</td><td>不是挑</td></tr><tr><th>睡箱</th><td>安全感與保溫</td><td>不是不愛你買的床</td></tr><tr><th>舔毛</th><td>清潔＋調節情緒</td><td>過度要注意</td></tr><tr><th>打哈欠</th><td>也可能在緩解緊張</td><td>不是只有想睡</td></tr></tbody></table><p class="cmp-note">最實用的一則是<strong>呼嚕不只用於開心</strong>。要看整體狀態。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>行為與感官十二則<span>讀懂牠們的日常</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>你可能誤會</th></tr></thead><tbody><tr><th>睡眠</th><td data-label="冷知識">貓一天睡 12–16 小時</td><td data-label="你可能誤會">不是懶</td></tr><tr><th>做夢</th><td data-label="冷知識">狗會抽動、發出聲音</td><td data-label="你可能誤會">不是生病</td></tr><tr><th>呼嚕</th><td data-label="冷知識">不只用於開心</td><td data-label="你可能誤會">也可能是不適</td></tr><tr><th>蹭人</th><td data-label="冷知識">是氣味標記</td><td data-label="你可能誤會">不是單純撒嬌</td></tr><tr><th>聞屁股</th><td data-label="冷知識">交換個體資訊</td><td data-label="你可能誤會">不是沒禮貌</td></tr><tr><th>踩奶</th><td data-label="冷知識">幼貓本能殘留</td><td data-label="你可能誤會">不是故意弄痛你</td></tr><tr><th>歪頭</th><td data-label="冷知識">調整聲音定位</td><td data-label="你可能誤會">也可能需留意</td></tr><tr><th>吃草</th><td data-label="冷知識">可能與腸胃不適有關</td><td data-label="你可能誤會">不是必然正常</td></tr><tr><th>喝流水</th><td data-label="冷知識">本能偏好流動水</td><td data-label="你可能誤會">不是挑</td></tr><tr><th>睡箱</th><td data-label="冷知識">安全感與保溫</td><td data-label="你可能誤會">不是不愛你買的床</td></tr><tr><th>舔毛</th><td data-label="冷知識">清潔＋調節情緒</td><td data-label="你可能誤會">過度要注意</td></tr><tr><th>打哈欠</th><td data-label="冷知識">也可能在緩解緊張</td><td data-label="你可能誤會">不是只有想睡</td></tr></tbody></table><p class="cmp-note">最實用的一則是<strong>呼嚕不只用於開心</strong>。要看整體狀態。</p></div>
 <h2>三、三個可以馬上用的知識</h2>
 <ol>
 <li><strong>地面溫度</strong>：夏天遛狗前用手背貼地五秒，燙手就不走。</li>

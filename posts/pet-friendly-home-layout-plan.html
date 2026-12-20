@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -444,7 +458,7 @@ main.container article{min-width:0;max-width:100%}
 <p>這篇不講漂亮的話，直接講七個配置。先從最根本的開始：貓和狗，根本是兩種不同的動物。</p>
 <h2>第一課：貓跟狗，空間邏輯完全相反</h2>
 <p>同樣是養寵，貓和狗對「家」的需求幾乎是鏡射關係。搞錯這一點，後面所有配置都會歪。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>貓與狗的空間需求對照表<span>同一個客廳，要同時滿足兩種完全不同的動物</span></caption><thead><tr><th>維度</th><th>狗狗</th><th>貓咪</th><th>共居時的衝突點</th></tr></thead><tbody><tr><th>活動方向</th><td>水平：跑、繞圈、跟著人移動</td><td>垂直：跳高、爬牆、居高臨下</td><td>狗的動線會打斷貓的躲藏路徑</td></tr><tr><th>安全感來源</th><td>靠近家人、視線可及</td><td>高處、暗處、可退避的空間</td><td>狗想靠近，貓想拉開距離</td></tr><tr><th>休息區位置</th><td>客廳、餐廳旁，熱鬧處</td><td>安靜角落、櫃上、窗邊</td><td>狗的休息區常擋住貓的動線</td></tr><tr><th>資源配置</th><td>集中：一個水碗、一個窩就夠</td><td>分散：食、水、廁、磨爪要分開</td><td>貓砂盆被狗當零食櫃</td></tr><tr><th>地面需求</th><td>止滑、無高低差</td><td>可緩衝落地、有抓地力</td><td>亮面磚對兩者都不友善</td></tr><tr><th>最大地雷</th><td>長時間單獨關籠、關房</td><td>砂盆放在吵雜、無退路的位置</td><td>用「一間寵物房」解決所有問題</td></tr></tbody></table><p class="cmp-note">一句話總結：<strong>狗要「在一起」，貓要「有得退」</strong>。共居設計的核心，是讓牠們能自由選擇距離，而不是被迫共處一室。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>貓與狗的空間需求對照表<span>同一個客廳，要同時滿足兩種完全不同的動物</span></caption><thead><tr><th>維度</th><th>狗狗</th><th>貓咪</th><th>共居時的衝突點</th></tr></thead><tbody><tr><th>活動方向</th><td data-label="狗狗">水平：跑、繞圈、跟著人移動</td><td data-label="貓咪">垂直：跳高、爬牆、居高臨下</td><td data-label="共居時的衝突點">狗的動線會打斷貓的躲藏路徑</td></tr><tr><th>安全感來源</th><td data-label="狗狗">靠近家人、視線可及</td><td data-label="貓咪">高處、暗處、可退避的空間</td><td data-label="共居時的衝突點">狗想靠近，貓想拉開距離</td></tr><tr><th>休息區位置</th><td data-label="狗狗">客廳、餐廳旁，熱鬧處</td><td data-label="貓咪">安靜角落、櫃上、窗邊</td><td data-label="共居時的衝突點">狗的休息區常擋住貓的動線</td></tr><tr><th>資源配置</th><td data-label="狗狗">集中：一個水碗、一個窩就夠</td><td data-label="貓咪">分散：食、水、廁、磨爪要分開</td><td data-label="共居時的衝突點">貓砂盆被狗當零食櫃</td></tr><tr><th>地面需求</th><td data-label="狗狗">止滑、無高低差</td><td data-label="貓咪">可緩衝落地、有抓地力</td><td data-label="共居時的衝突點">亮面磚對兩者都不友善</td></tr><tr><th>最大地雷</th><td data-label="狗狗">長時間單獨關籠、關房</td><td data-label="貓咪">砂盆放在吵雜、無退路的位置</td><td data-label="共居時的衝突點">用「一間寵物房」解決所有問題</td></tr></tbody></table><p class="cmp-note">一句話總結：<strong>狗要「在一起」，貓要「有得退」</strong>。共居設計的核心，是讓牠們能自由選擇距離，而不是被迫共處一室。</p></div>
 <h2>關鍵一：狗狗的動線要順，不要有斷點</h2>
 <p>狗是水平活動的動物，牠們每天在家裡走的路線其實很固定：睡窩 → 水碗 → 門口 → 你身邊。這條路線如果被傢俱、地毯、門檻切斷，牠就會繞路，繞路就會撞到東西、被罵、變得焦躁。</p>
 <p>實務上做到三件事就夠：</p>
@@ -462,7 +476,7 @@ main.container article{min-width:0;max-width:100%}
 <p>地面是毛孩每天接觸面積最大、時間最長的地方。材質選錯，後面清潔、跌倒、異味全部跟著來。下面這張表是實務上最常被問的五種材質比較。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-friendly-home-layout-plan-3.webp" alt="寵物裝潢的終點是共融，不是妥協：靠材質、動線、區位的微調，而不是堆滿用品｜寵物空間規劃" title="寵物裝潢的終點是共融，不是妥協：靠材質、動線、區位的微調，而不是堆滿用品" loading="lazy"><figcaption>寵物裝潢的終點是共融，不是妥協：靠材質、動線、區位的微調，而不是堆滿用品</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種常見地面材質比較<span>以「有養貓狗」為前提評分，滿分五顆星</span></caption><thead><tr><th>材質</th><th>防滑</th><th>耐尿耐污</th><th>耐爪刮</th><th>老犬友善</th><th>整體建議</th></tr></thead><tbody><tr><th>SPC 石塑地板</th><td>★★★★（選紋路款）</td><td>★★★★★</td><td>★★★★</td><td>★★★★</td><td class="good">首選，台灣養狗家庭最常見</td></tr><tr><th>粗面木紋磚</th><td>★★★★</td><td>★★★★</td><td>★★★★★</td><td>★★★</td><td class="good">次選，耐磨度高、好清理</td></tr><tr><th>拋光石英磚</th><td>★</td><td>★★★★</td><td>★★★★★</td><td class="warn">★</td><td class="warn">避免，滑倒風險最高</td></tr><tr><th>實木地板</th><td>★★★</td><td>★</td><td>★★</td><td>★★★</td><td class="warn">不建議，尿液滲縫發臭、爪痕難修</td></tr><tr><th>長毛地毯</th><td>★★★</td><td>★</td><td>★</td><td>★★</td><td class="warn">只在有人陪伴時短暫使用</td></tr></tbody></table><p class="cmp-note">加分細節：<strong>所有牆腳、板材收邊縫，一律打防霉矽膠封死</strong>。這一條幾百塊的事，可以省下未來三年清不掉的味道。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五種常見地面材質比較<span>以「有養貓狗」為前提評分，滿分五顆星</span></caption><thead><tr><th>材質</th><th>防滑</th><th>耐尿耐污</th><th>耐爪刮</th><th>老犬友善</th><th>整體建議</th></tr></thead><tbody><tr><th>SPC 石塑地板</th><td data-label="防滑">★★★★（選紋路款）</td><td data-label="耐尿耐污">★★★★★</td><td data-label="耐爪刮">★★★★</td><td data-label="老犬友善">★★★★</td><td class="good" data-label="整體建議">首選，台灣養狗家庭最常見</td></tr><tr><th>粗面木紋磚</th><td data-label="防滑">★★★★</td><td data-label="耐尿耐污">★★★★</td><td data-label="耐爪刮">★★★★★</td><td data-label="老犬友善">★★★</td><td class="good" data-label="整體建議">次選，耐磨度高、好清理</td></tr><tr><th>拋光石英磚</th><td data-label="防滑">★</td><td data-label="耐尿耐污">★★★★</td><td data-label="耐爪刮">★★★★★</td><td class="warn" data-label="老犬友善">★</td><td class="warn" data-label="整體建議">避免，滑倒風險最高</td></tr><tr><th>實木地板</th><td data-label="防滑">★★★</td><td data-label="耐尿耐污">★</td><td data-label="耐爪刮">★★</td><td data-label="老犬友善">★★★</td><td class="warn" data-label="整體建議">不建議，尿液滲縫發臭、爪痕難修</td></tr><tr><th>長毛地毯</th><td data-label="防滑">★★★</td><td data-label="耐尿耐污">★</td><td data-label="耐爪刮">★</td><td data-label="老犬友善">★★</td><td class="warn" data-label="整體建議">只在有人陪伴時短暫使用</td></tr></tbody></table><p class="cmp-note">加分細節：<strong>所有牆腳、板材收邊縫，一律打防霉矽膠封死</strong>。這一條幾百塊的事，可以省下未來三年清不掉的味道。</p></div>
 <h2>關鍵四：牆面、門與櫃體的三個小改動</h2>
 <p>這三件事在裝潢圖上看不出來，但入住後每天都會感受到。</p>
 <ol>

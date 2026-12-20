@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>你坐在地上，看著手背那條紅線，心裡冒出一個問題：<strong>牠平常那麼黏我，為什麼這件事就是不行？</strong></p>
 <p>答案很簡單，也很不浪漫——牠不是不愛你，是牠從來沒有被教會「被碰＝會發生好事」。對狗來說，腳掌、肚子、嘴巴、耳朵都是需要保護的位置，被抓住、被翻開、被固定，等於失去逃跑的能力。牠的反射動作當然是先閃、再叫、最後才咬。</p>
 <p>好消息是，這件事完全是可以練的。而且不需要壓制、不需要零食硬塞、不需要每次搞得像在摔角。下面這套流程，是歐美訓練師常用的身體減敏與接觸習慣化做法，台灣很多行為訓練課程也在用，差別只在於：<strong>你要把節奏放得比想像中更慢</strong>。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四階段訓練總覽表<span>先看全貌，再往下讀細節；每一階段都建議停三到五天再往下走</span></caption><thead><tr><th>階段</th><th>你要做的動作</th><th>一次的長度</th><th>達標訊號</th><th>卡住怎麼辦</th></tr></thead><tbody><tr><th>一・靠近</th><td>手往腳的方向移動，停在五公分外，不碰</td><td>10 次以內</td><td>不縮腿、不僵住、呼吸平穩</td><td>距離再拉遠，改成 10 公分</td></tr><tr><th>二・輕碰</th><td>指尖點一下腳背，零點五秒內收手</td><td>5–8 次</td><td>碰完還會回頭等零食</td><td>退回階段一，練三天</td></tr><tr><th>三・輕握</th><td>手掌圈住腳掌，數到三放開</td><td>3–5 次</td><td>願意被握 3 秒以上不扭動</td><td>縮短到一秒，只求「有握到」</td></tr><tr><th>四・模擬操作</th><td>摸趾縫、讓指甲剪出聲、剪一小片</td><td>1–2 次／天</td><td>聽到喀聲不會立刻抽腿</td><td>工具先放桌上，只練聲音</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>不是看牠有沒有忍耐，是看牠有沒有放鬆</strong>。身體僵直、舔嘴、突然打哈欠，都是「已經到頂」的訊號，不是「快成功了」。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四階段訓練總覽表<span>先看全貌，再往下讀細節；每一階段都建議停三到五天再往下走</span></caption><thead><tr><th>階段</th><th>你要做的動作</th><th>一次的長度</th><th>達標訊號</th><th>卡住怎麼辦</th></tr></thead><tbody><tr><th>一・靠近</th><td data-label="你要做的動作">手往腳的方向移動，停在五公分外，不碰</td><td data-label="一次的長度">10 次以內</td><td data-label="達標訊號">不縮腿、不僵住、呼吸平穩</td><td data-label="卡住怎麼辦">距離再拉遠，改成 10 公分</td></tr><tr><th>二・輕碰</th><td data-label="你要做的動作">指尖點一下腳背，零點五秒內收手</td><td data-label="一次的長度">5–8 次</td><td data-label="達標訊號">碰完還會回頭等零食</td><td data-label="卡住怎麼辦">退回階段一，練三天</td></tr><tr><th>三・輕握</th><td data-label="你要做的動作">手掌圈住腳掌，數到三放開</td><td data-label="一次的長度">3–5 次</td><td data-label="達標訊號">願意被握 3 秒以上不扭動</td><td data-label="卡住怎麼辦">縮短到一秒，只求「有握到」</td></tr><tr><th>四・模擬操作</th><td data-label="你要做的動作">摸趾縫、讓指甲剪出聲、剪一小片</td><td data-label="一次的長度">1–2 次／天</td><td data-label="達標訊號">聽到喀聲不會立刻抽腿</td><td data-label="卡住怎麼辦">工具先放桌上，只練聲音</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>不是看牠有沒有忍耐，是看牠有沒有放鬆</strong>。身體僵直、舔嘴、突然打哈欠，都是「已經到頂」的訊號，不是「快成功了」。</p></div>
 <h2>為什麼牠一碰就翻臉？三個真正的原因</h2>
 <h3>一、安全感：腳踩在地上，才有底氣</h3>
 <p>狗的身體被抬起來、腳被握住的時候，重心會跑掉。這種「站不穩、逃不掉」的感覺，對牠來說就是威脅。所以很多狗不是怕指甲剪，是怕「腳被抓住」的那一瞬間——你把牠的腳一抓，牠的世界就開始傾斜。</p>
@@ -486,7 +500,7 @@ main.container article{min-width:0;max-width:100%}
 <p>市面上常見的做法不只一種，但適用對象差很多。下面這張表是我實際帶狗與觀察飼主操作後整理出來的判斷依據，不是網路抄來的通則。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/dog-paw-tolerance-training-3.webp" alt="一天練三次、一次一分鐘，比一次硬撐十分鐘有效得多｜寵物教育" title="一天練三次、一次一分鐘，比一次硬撐十分鐘有效得多" loading="lazy"><figcaption>一天練三次、一次一分鐘，比一次硬撐十分鐘有效得多</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>五種接觸訓練做法比較<span>依「抗拒程度」與「可投入時間」選擇，不必全部都用</span></caption><thead><tr><th>做法</th><th>適合對象</th><th>優勢</th><th>限制</th><th>建議頻率</th></tr></thead><tbody><tr><th>徒手減敏</th><td>中低抗拒、願意吃零食的狗</td><td class="good">最直接，學到的就是真實情境</td><td>見效較慢，需要穩定練習</td><td>每天 2–3 次，每次 1 分鐘</td></tr><tr><th>目標棒媒介</th><td>手一靠近就逃、對人有陰影</td><td class="good">先切開「人手」的壓力源</td><td>要多花一週過渡回徒手</td><td>每天 1–2 次，每次 2 分鐘</td></tr><tr><th>舔食墊搭配</th><td>緊張但不至於逃跑的狗</td><td class="good">舔舐本身有安撫作用</td><td>熱量要控制，肥胖犬不適合</td><td>每週 3–4 次</td></tr><tr><th>分次剪指甲</th><td>極度抗拒、一剪就翻臉</td><td class="good">降低單次壓力，成功率最高</td><td>耗時，可能拖兩三週</td><td>每 2–3 天剪 1–2 隻腳</td></tr><tr><th>交給美容師</th><td>已經有專業信任關係的狗</td><td class="good">省時，工具與技術到位</td><td class="warn">若現場硬壓，恐懼會加深</td><td>每 4–6 週一次</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>先在家練到「可以短暫握腳」，再送美容</strong>。完全沒練就送去，等於把最難的一段交給陌生人，運氣好一次過關，運氣不好就是一輩子的陰影。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五種接觸訓練做法比較<span>依「抗拒程度」與「可投入時間」選擇，不必全部都用</span></caption><thead><tr><th>做法</th><th>適合對象</th><th>優勢</th><th>限制</th><th>建議頻率</th></tr></thead><tbody><tr><th>徒手減敏</th><td data-label="適合對象">中低抗拒、願意吃零食的狗</td><td class="good" data-label="優勢">最直接，學到的就是真實情境</td><td data-label="限制">見效較慢，需要穩定練習</td><td data-label="建議頻率">每天 2–3 次，每次 1 分鐘</td></tr><tr><th>目標棒媒介</th><td data-label="適合對象">手一靠近就逃、對人有陰影</td><td class="good" data-label="優勢">先切開「人手」的壓力源</td><td data-label="限制">要多花一週過渡回徒手</td><td data-label="建議頻率">每天 1–2 次，每次 2 分鐘</td></tr><tr><th>舔食墊搭配</th><td data-label="適合對象">緊張但不至於逃跑的狗</td><td class="good" data-label="優勢">舔舐本身有安撫作用</td><td data-label="限制">熱量要控制，肥胖犬不適合</td><td data-label="建議頻率">每週 3–4 次</td></tr><tr><th>分次剪指甲</th><td data-label="適合對象">極度抗拒、一剪就翻臉</td><td class="good" data-label="優勢">降低單次壓力，成功率最高</td><td data-label="限制">耗時，可能拖兩三週</td><td data-label="建議頻率">每 2–3 天剪 1–2 隻腳</td></tr><tr><th>交給美容師</th><td data-label="適合對象">已經有專業信任關係的狗</td><td class="good" data-label="優勢">省時，工具與技術到位</td><td class="warn" data-label="限制">若現場硬壓，恐懼會加深</td><td data-label="建議頻率">每 4–6 週一次</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>先在家練到「可以短暫握腳」，再送美容</strong>。完全沒練就送去，等於把最難的一段交給陌生人，運氣好一次過關，運氣不好就是一輩子的陰影。</p></div>
 <h2>手一靠近就逃的狗：先用目標棒</h2>
 <p>有些狗對「人手」本身就有陰影，這種情況直接練手碰腳，成功率很低。可以改用一支目標棒（吸管、湯匙柄、筷子都可以）：</p>
 <ol>

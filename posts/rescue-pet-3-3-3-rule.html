@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,9 +455,9 @@ main.container article{min-width:0;max-width:100%}
 <p>牠躲在沙發下不出來、不吃飯、看到人就哈氣。你在網路上看到的「三天就撒嬌」完全沒發生。</p>
 <p>這不是失敗，是正常的。<strong>3-3-3 法則</strong>就是在講這件事。</p>
 <h2>一、三個階段：3 天、3 週、3 個月</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>3-3-3 法則三階段<span>每個階段的重點不同</span></caption><thead><tr><th>階段</th><th>常見表現</th><th>飼主該做</th><th>不要做</th></tr></thead><tbody><tr><th>前 3 天</th><td>躲藏、拒食、僵住</td><td>縮小空間、安靜、固定作息</td><td>抱出來、邀朋友來看</td></tr><tr><th>3 週</th><td>開始探索、測試界線</td><td>建立規則、開始短暫互動</td><td>急著介紹給所有人</td></tr><tr><th>3 個月</th><td>建立信任、顯露個性</td><td>穩定作息、增加豐富化</td><td>頻繁變動環境</td></tr><tr><th>3 個月後</th><td>仍有個體差異</td><td>持續觀察、必要時尋求協助</td><td>用「別人家的」比較</td></tr></tbody></table><p class="cmp-note">這三個數字是<strong>節奏參考，不是期限</strong>。有些動物需要更久。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>3-3-3 法則三階段<span>每個階段的重點不同</span></caption><thead><tr><th>階段</th><th>常見表現</th><th>飼主該做</th><th>不要做</th></tr></thead><tbody><tr><th>前 3 天</th><td data-label="常見表現">躲藏、拒食、僵住</td><td data-label="飼主該做">縮小空間、安靜、固定作息</td><td data-label="不要做">抱出來、邀朋友來看</td></tr><tr><th>3 週</th><td data-label="常見表現">開始探索、測試界線</td><td data-label="飼主該做">建立規則、開始短暫互動</td><td data-label="不要做">急著介紹給所有人</td></tr><tr><th>3 個月</th><td data-label="常見表現">建立信任、顯露個性</td><td data-label="飼主該做">穩定作息、增加豐富化</td><td data-label="不要做">頻繁變動環境</td></tr><tr><th>3 個月後</th><td data-label="常見表現">仍有個體差異</td><td data-label="飼主該做">持續觀察、必要時尋求協助</td><td data-label="不要做">用「別人家的」比較</td></tr></tbody></table><p class="cmp-note">這三個數字是<strong>節奏參考，不是期限</strong>。有些動物需要更久。</p></div>
 <h2>二、前三天：把刺激降到最低</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>前三天環境安排對照<span>越簡單越好</span></caption><thead><tr><th>項目</th><th>建議</th><th>原因</th><th>常見錯誤</th></tr></thead><tbody><tr><th>空間</th><td>一個小房間</td><td>降低探索負擔</td><td>整屋開放</td></tr><tr><th>光線</th><td>柔和、有遮蔽</td><td>減少警戒</td><td>全亮</td></tr><tr><th>聲音</th><td>安靜、固定</td><td>降低驚嚇</td><td>開電視整天</td></tr><tr><th>食物</th><td>原食物、少量多次</td><td>避免腸胃負擔</td><td>立刻換高級飼料</td></tr><tr><th>砂盆</th><td>就近、低門檻</td><td>方便使用</td><td>放很遠</td></tr><tr><th>接觸</th><td>不主動抱</td><td>讓牠決定</td><td>一直探望</td></tr></tbody></table><p class="cmp-note">「牠不出來」是正常的。<strong>你越安靜，牠越快出來</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>前三天環境安排對照<span>越簡單越好</span></caption><thead><tr><th>項目</th><th>建議</th><th>原因</th><th>常見錯誤</th></tr></thead><tbody><tr><th>空間</th><td data-label="建議">一個小房間</td><td data-label="原因">降低探索負擔</td><td data-label="常見錯誤">整屋開放</td></tr><tr><th>光線</th><td data-label="建議">柔和、有遮蔽</td><td data-label="原因">減少警戒</td><td data-label="常見錯誤">全亮</td></tr><tr><th>聲音</th><td data-label="建議">安靜、固定</td><td data-label="原因">降低驚嚇</td><td data-label="常見錯誤">開電視整天</td></tr><tr><th>食物</th><td data-label="建議">原食物、少量多次</td><td data-label="原因">避免腸胃負擔</td><td data-label="常見錯誤">立刻換高級飼料</td></tr><tr><th>砂盆</th><td data-label="建議">就近、低門檻</td><td data-label="原因">方便使用</td><td data-label="常見錯誤">放很遠</td></tr><tr><th>接觸</th><td data-label="建議">不主動抱</td><td data-label="原因">讓牠決定</td><td data-label="常見錯誤">一直探望</td></tr></tbody></table><p class="cmp-note">「牠不出來」是正常的。<strong>你越安靜，牠越快出來</strong>。</p></div>
 <h2>三、三週：開始建立規則</h2>
 <p>這個階段牠會測試：能不能上桌、能不能咬手、晚上能不能叫。你的回應要一致，不要今天可以明天不行。</p>
 <p>同時開始短暫互動：坐在附近、說話、丟零食。讓「你出現」變成好事。</p>

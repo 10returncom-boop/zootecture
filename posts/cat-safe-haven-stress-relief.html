@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -444,7 +458,7 @@ main.container article{min-width:0;max-width:100%}
 <p>貓的安全感，跟狗的邏輯完全相反。狗緊張會跑去找人，靠在你腳邊；貓緊張的第一個動作是——退到一個別人碰不到牠的位置，確認沒事了才出來。躲，不是不愛你，是牠調節情緒的方式。</p>
 <p>如果家裡沒有這樣的地方，牠就會長期處在一種「隨時要警戒」的狀態。接下來的事你應該很熟：亂尿、過度舔毛、躲著不吃、突然對其他貓兇。</p>
 <h2>合格的避難窩，長什麼樣子</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>避難窩的四個必備條件<span>少一項，牠就會去找別的地方（通常是你的衣櫃）</span></caption><thead><tr><th>條件</th><th>合格標準</th><th>不合格的常見例子</th></tr></thead><tbody><tr><th>位置</th><td>安靜、人不會一直經過</td><td>客廳正中央、玄關旁、電視音響邊</td></tr><tr><th>結構</th><td>有頂、只有一個出入口</td><td>開放式軟墊、四面通的洞</td></tr><tr><th>高度</th><td>高處與地面各至少一處</td><td>只有地面墊子，沒有垂直點</td></tr><tr><th>邊界</th><td>躲進去就不被打擾</td><td>客人一來就被抱出來展示</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>能「背靠牆、面朝外」的，才算避難窩</strong>。牠需要看得見外面，但不想被看見。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>避難窩的四個必備條件<span>少一項，牠就會去找別的地方（通常是你的衣櫃）</span></caption><thead><tr><th>條件</th><th>合格標準</th><th>不合格的常見例子</th></tr></thead><tbody><tr><th>位置</th><td data-label="合格標準">安靜、人不會一直經過</td><td data-label="不合格的常見例子">客廳正中央、玄關旁、電視音響邊</td></tr><tr><th>結構</th><td data-label="合格標準">有頂、只有一個出入口</td><td data-label="不合格的常見例子">開放式軟墊、四面通的洞</td></tr><tr><th>高度</th><td data-label="合格標準">高處與地面各至少一處</td><td data-label="不合格的常見例子">只有地面墊子，沒有垂直點</td></tr><tr><th>邊界</th><td data-label="合格標準">躲進去就不被打擾</td><td data-label="不合格的常見例子">客人一來就被抱出來展示</td></tr></tbody></table><p class="cmp-note">判讀重點：<strong>能「背靠牆、面朝外」的，才算避難窩</strong>。牠需要看得見外面，但不想被看見。</p></div>
 <h3>為什麼「有頂、單一出口」這麼重要</h3>
 <p>貓在野外既是獵人也是獵物。對牠來說，最容易受傷的位置是「背後」。所以牠會選一個背後有牆、只有前方一個開口的地方——這樣只要盯住一個方向，就安全了。</p>
 <p>封閉紙箱、封閉式貓窩、櫃子裡的空格，都符合。開放式軟墊不符合，因為牠躺上去，四面都可能來人。</p>
@@ -454,7 +468,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>四種常見佈置的實際效果</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-safe-haven-stress-relief-2.webp" alt="開放式軟墊只能算休息區，不能當避難窩，因為牠無處可退｜貓咪物語" title="開放式軟墊只能算休息區，不能當避難窩，因為牠無處可退" loading="lazy"><figcaption>開放式軟墊只能算休息區，不能當避難窩，因為牠無處可退</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>四種貓窩配置比較<span>價格不代表安全感</span></caption><thead><tr><th>配置</th><th>安全感</th><th>成本</th><th>適合情境</th><th>備註</th></tr></thead><tbody><tr><th>封閉紙箱（挖單孔）</th><td>★★★★★</td><td class="good">零</td><td>剛搬家、新成員加入</td><td>壞了就換，貓最買單</td></tr><tr><th>封閉式貓窩（有頂）</th><td>★★★★★</td><td>中</td><td>客廳、房間角落</td><td>要選可拆洗的</td></tr><tr><th>櫃內空格（打通一格）</th><td>★★★★</td><td>中</td><td>空間小、需要隱蔽</td><td>要注意通風</td></tr><tr><th>開放式軟墊</th><td>★★</td><td class="good">低</td><td>曬太陽、休息</td><td>不能當避難窩</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>先放紙箱測試</strong>。如果牠馬上進去、待很久，就代表你家缺的是「封閉感」，不是「更貴的貓窩」。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四種貓窩配置比較<span>價格不代表安全感</span></caption><thead><tr><th>配置</th><th>安全感</th><th>成本</th><th>適合情境</th><th>備註</th></tr></thead><tbody><tr><th>封閉紙箱（挖單孔）</th><td data-label="安全感">★★★★★</td><td class="good" data-label="成本">零</td><td data-label="適合情境">剛搬家、新成員加入</td><td data-label="備註">壞了就換，貓最買單</td></tr><tr><th>封閉式貓窩（有頂）</th><td data-label="安全感">★★★★★</td><td data-label="成本">中</td><td data-label="適合情境">客廳、房間角落</td><td data-label="備註">要選可拆洗的</td></tr><tr><th>櫃內空格（打通一格）</th><td data-label="安全感">★★★★</td><td data-label="成本">中</td><td data-label="適合情境">空間小、需要隱蔽</td><td data-label="備註">要注意通風</td></tr><tr><th>開放式軟墊</th><td data-label="安全感">★★</td><td class="good" data-label="成本">低</td><td data-label="適合情境">曬太陽、休息</td><td data-label="備註">不能當避難窩</td></tr></tbody></table><p class="cmp-note">實務建議：<strong>先放紙箱測試</strong>。如果牠馬上進去、待很久，就代表你家缺的是「封閉感」，不是「更貴的貓窩」。</p></div>
 <h2>多貓家庭：避難點要「比貓多」</h2>
 <p>這是最容易出問題的地方。多貓家庭常有「一隻霸佔最好位置」的狀況，弱勢的貓無處可退，長期被壓迫，就會出現亂尿與過度舔毛。</p>
 <p>原則是：<strong>避難點數量 ≥ 貓的數量</strong>，而且要分散在不同房間、不同高度，不要全部集中在客廳一面牆。</p>

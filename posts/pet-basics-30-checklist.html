@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,9 +455,9 @@ main.container article{min-width:0;max-width:100%}
 <p>該先買的沒買，可以晚點買的買一堆。結果錢花了，牠還是不安。</p>
 <p>這篇把 30 項基礎分成四階段。</p>
 <h2>一、四階段任務表</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>四階段準備重點<span>按時間推進</span></caption><thead><tr><th>階段</th><th>時間</th><th>核心任務</th><th>容易漏</th></tr></thead><tbody><tr><th>進家前</th><td>前 1 週</td><td>安全防護、用品、獸醫</td><td>紗窗、電線</td></tr><tr><th>第一週</th><td>Day 1–7</td><td>小空間適應、固定作息</td><td>給太多空間</td></tr><tr><th>第一個月</th><td>Week 2–4</td><td>疫苗、驅蟲、社會化</td><td>紀錄</td></tr><tr><th>第一年</th><td>Month 2–12</td><td>結紮、訓練、例行檢查</td><td>體重管理</td></tr></tbody></table><p class="cmp-note">順序錯了會加倍辛苦。<strong>先安全，再適應，最後才擴充。</strong></p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>四階段準備重點<span>按時間推進</span></caption><thead><tr><th>階段</th><th>時間</th><th>核心任務</th><th>容易漏</th></tr></thead><tbody><tr><th>進家前</th><td data-label="時間">前 1 週</td><td data-label="核心任務">安全防護、用品、獸醫</td><td data-label="容易漏">紗窗、電線</td></tr><tr><th>第一週</th><td data-label="時間">Day 1–7</td><td data-label="核心任務">小空間適應、固定作息</td><td data-label="容易漏">給太多空間</td></tr><tr><th>第一個月</th><td data-label="時間">Week 2–4</td><td data-label="核心任務">疫苗、驅蟲、社會化</td><td data-label="容易漏">紀錄</td></tr><tr><th>第一年</th><td data-label="時間">Month 2–12</td><td data-label="核心任務">結紮、訓練、例行檢查</td><td data-label="容易漏">體重管理</td></tr></tbody></table><p class="cmp-note">順序錯了會加倍辛苦。<strong>先安全，再適應，最後才擴充。</strong></p></div>
 <h2>二、30 項清單</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>30 項基礎清單<span>打勾用</span></caption><thead><tr><th>類別</th><th>項目</th><th>必要性</th><th>備註</th></tr></thead><tbody><tr><th>安全</th><td>紗窗防護、電線收納、危險物品收高</td><td class="warn">必備</td><td>貓狗皆同</td></tr><tr><th>空間</th><td>睡窩、躲藏處、止滑墊</td><td>必備</td><td>—</td></tr><tr><th>如廁</th><td>砂盆／尿墊、清潔工具</td><td>必備</td><td>砂盆數＝貓數＋1</td></tr><tr><th>飲食</th><td>主食、碗、水盆或飲水機</td><td>必備</td><td>不突然換食</td></tr><tr><th>醫療</th><td>獸醫、疫苗、驅蟲、結紮規劃</td><td>必備</td><td>建立病歷</td></tr><tr><th>外出</th><td>提籠、牽繩或胸背</td><td>必備</td><td>固定放置</td></tr><tr><th>清潔</th><td>梳毛工具、指甲剪、無香清潔劑</td><td>需要</td><td>—</td></tr><tr><th>豐富化</th><td>抓柱、玩具、嗅聞遊戲</td><td>需要</td><td>輪替使用</td></tr><tr><th>紀錄</th><td>體重、食量、排便、疫苗日期</td><td>建議</td><td>手機備忘錄即可</td></tr><tr><th>緊急</th><td>24 小時醫院、急救包、備用鑰匙</td><td class="warn">必備</td><td>貼在冰箱</td></tr></tbody></table><p class="cmp-note">最常被漏掉的是<strong>紗窗、24 小時醫院與備用鑰匙</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>30 項基礎清單<span>打勾用</span></caption><thead><tr><th>類別</th><th>項目</th><th>必要性</th><th>備註</th></tr></thead><tbody><tr><th>安全</th><td data-label="項目">紗窗防護、電線收納、危險物品收高</td><td class="warn" data-label="必要性">必備</td><td data-label="備註">貓狗皆同</td></tr><tr><th>空間</th><td data-label="項目">睡窩、躲藏處、止滑墊</td><td data-label="必要性">必備</td><td data-label="備註">—</td></tr><tr><th>如廁</th><td data-label="項目">砂盆／尿墊、清潔工具</td><td data-label="必要性">必備</td><td data-label="備註">砂盆數＝貓數＋1</td></tr><tr><th>飲食</th><td data-label="項目">主食、碗、水盆或飲水機</td><td data-label="必要性">必備</td><td data-label="備註">不突然換食</td></tr><tr><th>醫療</th><td data-label="項目">獸醫、疫苗、驅蟲、結紮規劃</td><td data-label="必要性">必備</td><td data-label="備註">建立病歷</td></tr><tr><th>外出</th><td data-label="項目">提籠、牽繩或胸背</td><td data-label="必要性">必備</td><td data-label="備註">固定放置</td></tr><tr><th>清潔</th><td data-label="項目">梳毛工具、指甲剪、無香清潔劑</td><td data-label="必要性">需要</td><td data-label="備註">—</td></tr><tr><th>豐富化</th><td data-label="項目">抓柱、玩具、嗅聞遊戲</td><td data-label="必要性">需要</td><td data-label="備註">輪替使用</td></tr><tr><th>紀錄</th><td data-label="項目">體重、食量、排便、疫苗日期</td><td data-label="必要性">建議</td><td data-label="備註">手機備忘錄即可</td></tr><tr><th>緊急</th><td data-label="項目">24 小時醫院、急救包、備用鑰匙</td><td class="warn" data-label="必要性">必備</td><td data-label="備註">貼在冰箱</td></tr></tbody></table><p class="cmp-note">最常被漏掉的是<strong>紗窗、24 小時醫院與備用鑰匙</strong>。</p></div>
 <h2>三、第一週不要做的三件事</h2>
 <p><strong>不要一次開放全家</strong>：先一個小空間，再逐步擴張。</p>
 <p><strong>不要邀請朋友來訪</strong>：等穩定再說。</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,12 +454,12 @@ main.container article{min-width:0;max-width:100%}
 <p>多寵家庭最常忽略的日常，是「吃飯」。</p>
 <p>一碗放著大家一起吃，看起來和諧，實際上是每天一次的資源爭奪。吃得快的多吃，吃得慢的吃不飽，弱勢的那隻可能整天不敢靠近。</p>
 <h2>一、混餵的四個問題</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>混餵的常見後果<span>不是只有吃得多少</span></caption><thead><tr><th>問題</th><th>表現</th><th>長期影響</th><th>解法</th></tr></thead><tbody><tr><th>搶食</th><td>吃太快、嘔吐</td><td>腸胃負擔</td><td>分開餵</td></tr><tr><th>營養不均</th><td>某隻過胖、某隻過瘦</td><td>體態失控</td><td>各自定量</td></tr><tr><th>壓力</th><td>吃飯時警戒、偷看</td><td>不敢進食</td><td>視線遮蔽</td></tr><tr><th>特殊配方飼料誤食</th><td>吃到別人的</td><td class="warn">需求不同卻吃錯</td><td>完全分開</td></tr></tbody></table><p class="cmp-note">若有一隻需要特定飲食，<strong>分食就是必要的，不是選項</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>混餵的常見後果<span>不是只有吃得多少</span></caption><thead><tr><th>問題</th><th>表現</th><th>長期影響</th><th>解法</th></tr></thead><tbody><tr><th>搶食</th><td data-label="表現">吃太快、嘔吐</td><td data-label="長期影響">腸胃負擔</td><td data-label="解法">分開餵</td></tr><tr><th>營養不均</th><td data-label="表現">某隻過胖、某隻過瘦</td><td data-label="長期影響">體態失控</td><td data-label="解法">各自定量</td></tr><tr><th>壓力</th><td data-label="表現">吃飯時警戒、偷看</td><td data-label="長期影響">不敢進食</td><td data-label="解法">視線遮蔽</td></tr><tr><th>特殊配方飼料誤食</th><td data-label="表現">吃到別人的</td><td class="warn" data-label="長期影響">需求不同卻吃錯</td><td data-label="解法">完全分開</td></tr></tbody></table><p class="cmp-note">若有一隻需要特定飲食，<strong>分食就是必要的，不是選項</strong>。</p></div>
 <h2>二、分食的空間配置</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/multi-pet-separate-feeding-2.webp" alt="想要徹底杜絕搶食，最有效的方式就是獨立空間進食。將每一隻毛孩分開房間、柵欄、獨立籠區，關好隔離區域再擺放專屬飼料｜萌寵日常" title="想要徹底杜絕搶食，最有效的方式就是獨立空間進食。將每一隻毛孩分開房間、柵欄、獨立籠區，關好隔離區域再擺放專屬飼料" loading="lazy"><figcaption>想要徹底杜絕搶食，最有效的方式就是獨立空間進食。將每一隻毛孩分開房間、柵欄、獨立籠區，關好隔離區域再擺放專屬飼料</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/multi-pet-separate-feeding-3.webp" alt="多寵分食的核心關鍵就是空間隔離、錯峰進食、限時定量、專糧專吃。只要做好分食流程，就能徹底解決搶食、挑食、營養不均、腸胃受損等問題｜萌寵日常" title="多寵分食的核心關鍵就是空間隔離、錯峰進食、限時定量、專糧專吃。只要做好分食流程，就能徹底解決搶食、挑食、營養不均、腸胃受損等問題" loading="lazy"><figcaption>多寵分食的核心關鍵就是空間隔離、錯峰進食、限時定量、專糧專吃。只要做好分食流程，就能徹底解決搶食、挑食、營養不均、腸胃受損等問題</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>分食配置方式比較<span>依家庭空間選擇</span></caption><thead><tr><th>方式</th><th>做法</th><th>效果</th><th>適合</th></tr></thead><tbody><tr><th>不同房間</th><td>關門各自吃</td><td class="good">最好</td><td>有衝突史</td></tr><tr><th>視線遮蔽</th><td>屏風、家具隔開</td><td>好</td><td>空間有限</td></tr><tr><th>高低分層</th><td>貓在高處、狗在地面</td><td>好</td><td>貓狗家庭</td></tr><tr><th>距離拉開</th><td>至少 2 公尺</td><td>中</td><td>溫和組合</td></tr><tr><th>同時混餵</th><td>同一區一起吃</td><td class="warn">差</td><td>不建議</td></tr></tbody></table><p class="cmp-note">「看不到對方」比「離很遠」有效。<strong>視線遮蔽是關鍵</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>分食配置方式比較<span>依家庭空間選擇</span></caption><thead><tr><th>方式</th><th>做法</th><th>效果</th><th>適合</th></tr></thead><tbody><tr><th>不同房間</th><td data-label="做法">關門各自吃</td><td class="good" data-label="效果">最好</td><td data-label="適合">有衝突史</td></tr><tr><th>視線遮蔽</th><td data-label="做法">屏風、家具隔開</td><td data-label="效果">好</td><td data-label="適合">空間有限</td></tr><tr><th>高低分層</th><td data-label="做法">貓在高處、狗在地面</td><td data-label="效果">好</td><td data-label="適合">貓狗家庭</td></tr><tr><th>距離拉開</th><td data-label="做法">至少 2 公尺</td><td data-label="效果">中</td><td data-label="適合">溫和組合</td></tr><tr><th>同時混餵</th><td data-label="做法">同一區一起吃</td><td class="warn" data-label="效果">差</td><td data-label="適合">不建議</td></tr></tbody></table><p class="cmp-note">「看不到對方」比「離很遠」有效。<strong>視線遮蔽是關鍵</strong>。</p></div>
 <h2>三、進食速度：快慢差是衝突來源</h2>
 <ol>
 <li><strong>慢食碗</strong>：給吃太快的那隻。</li>

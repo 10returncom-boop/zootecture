@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,9 +455,9 @@ main.container article{min-width:0;max-width:100%}
 <p>這件事每天都在發生，但很少人想過殘留問題。</p>
 <p>清潔本身是好事，關鍵是<strong>選對產品與順序</strong>。</p>
 <h2>一、五類清潔用品的選擇</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>五類清潔用品怎麼挑<span>簡單為上</span></caption><thead><tr><th>類別</th><th>原則</th><th>避免</th><th>備註</th></tr></thead><tbody><tr><th>地板</th><td>中性、無香</td><td>強香、厚重亮光劑</td><td>拖完再清水一次</td></tr><tr><th>砂盆周邊</th><td>溫和、可沖淨</td><td>刺激性強的味道</td><td>清完要乾</td></tr><tr><th>布料</th><td>可拆洗、日曬</td><td>長期潮濕</td><td>每週一次</td></tr><tr><th>餐具水碗</th><td>清水＋中性洗劑</td><td>與地板清潔混用</td><td>每天洗</td></tr><tr><th>空氣</th><td>通風、循環扇</td><td>香氛蠟燭、噴霧</td><td>對貓負擔大</td></tr></tbody></table><p class="cmp-note">最該避免的是<strong>香氛類</strong>。貓的代謝能力與人不一樣。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五類清潔用品怎麼挑<span>簡單為上</span></caption><thead><tr><th>類別</th><th>原則</th><th>避免</th><th>備註</th></tr></thead><tbody><tr><th>地板</th><td data-label="原則">中性、無香</td><td data-label="避免">強香、厚重亮光劑</td><td data-label="備註">拖完再清水一次</td></tr><tr><th>砂盆周邊</th><td data-label="原則">溫和、可沖淨</td><td data-label="避免">刺激性強的味道</td><td data-label="備註">清完要乾</td></tr><tr><th>布料</th><td data-label="原則">可拆洗、日曬</td><td data-label="避免">長期潮濕</td><td data-label="備註">每週一次</td></tr><tr><th>餐具水碗</th><td data-label="原則">清水＋中性洗劑</td><td data-label="避免">與地板清潔混用</td><td data-label="備註">每天洗</td></tr><tr><th>空氣</th><td data-label="原則">通風、循環扇</td><td data-label="避免">香氛蠟燭、噴霧</td><td data-label="備註">對貓負擔大</td></tr></tbody></table><p class="cmp-note">最該避免的是<strong>香氛類</strong>。貓的代謝能力與人不一樣。</p></div>
 <h2>二、使用順序與安全做法</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>清潔流程對照<span>順序錯了等於白做</span></caption><thead><tr><th>步驟</th><th>做法</th><th>原因</th><th>注意</th></tr></thead><tbody><tr><th>1. 收納</th><td>先收碗、玩具</td><td>避免沾染</td><td>—</td></tr><tr><th>2. 乾清</th><td>先吸再拖</td><td>濕拖會把毛推開</td><td>—</td></tr><tr><th>3. 濕清</th><td>稀釋使用</td><td>濃度過高難沖淨</td><td>依標示</td></tr><tr><th>4. 清水</th><td>再拖一次</td><td>降低殘留</td><td>貓常舔地</td></tr><tr><th>5. 乾燥</th><td>通風或除濕</td><td>潮濕易滑與悶</td><td>—</td></tr><tr><th>6. 隔離</th><td>乾了再放牠進來</td><td>避免接觸</td><td>10–20 分</td></tr></tbody></table><p class="cmp-note">「清水再拖一次」是最容易被省略、卻最有效的一步。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>清潔流程對照<span>順序錯了等於白做</span></caption><thead><tr><th>步驟</th><th>做法</th><th>原因</th><th>注意</th></tr></thead><tbody><tr><th>1. 收納</th><td data-label="做法">先收碗、玩具</td><td data-label="原因">避免沾染</td><td data-label="注意">—</td></tr><tr><th>2. 乾清</th><td data-label="做法">先吸再拖</td><td data-label="原因">濕拖會把毛推開</td><td data-label="注意">—</td></tr><tr><th>3. 濕清</th><td data-label="做法">稀釋使用</td><td data-label="原因">濃度過高難沖淨</td><td data-label="注意">依標示</td></tr><tr><th>4. 清水</th><td data-label="做法">再拖一次</td><td data-label="原因">降低殘留</td><td data-label="注意">貓常舔地</td></tr><tr><th>5. 乾燥</th><td data-label="做法">通風或除濕</td><td data-label="原因">潮濕易滑與悶</td><td data-label="注意">—</td></tr><tr><th>6. 隔離</th><td data-label="做法">乾了再放牠進來</td><td data-label="原因">避免接觸</td><td data-label="注意">10–20 分</td></tr></tbody></table><p class="cmp-note">「清水再拖一次」是最容易被省略、卻最有效的一步。</p></div>
 <h2>三、三個常見風險</h2>
 <p><strong>地板濕滑</strong>：老犬與短腿犬容易滑倒。拖完務必乾燥。</p>
 <p><strong>噴霧吸入</strong>：清潔時把毛孩移到別的空間。</p>

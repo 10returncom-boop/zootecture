@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,12 +454,12 @@ main.container article{min-width:0;max-width:100%}
 <p>每年春秋兩次，家裡像下雪。</p>
 <p>多數人以為換毛季只能認命，其實工具與順序對了，掉毛量可以少很多。</p>
 <h2>一、三把梳子的分工</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>三種梳子怎麼用<span>不是越多越好</span></caption><thead><tr><th>工具</th><th>用途</th><th>頻率</th><th>注意</th></tr></thead><tbody><tr><th>針梳</th><td>日常表層、鬆開打結</td><td>每天</td><td>輕手、別壓皮膚</td></tr><tr><th>排梳</th><td>檢查底層、梳理長毛</td><td>每天</td><td>長毛必備</td></tr><tr><th>除廢毛梳</th><td>換毛季帶走底絨</td><td>每週 2–3 次</td><td class="warn">不可天天用力刮</td></tr><tr><th>濕紙巾</th><td>擦拭身體浮毛</td><td>需要時</td><td>無香為主</td></tr><tr><th>黏毛滾筒</th><td>家具、衣物</td><td>每天</td><td>—</td></tr></tbody></table><p class="cmp-note">最常被誤用的是<strong>除廢毛梳</strong>。用力刮會刺激皮膚，反而掉更多。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三種梳子怎麼用<span>不是越多越好</span></caption><thead><tr><th>工具</th><th>用途</th><th>頻率</th><th>注意</th></tr></thead><tbody><tr><th>針梳</th><td data-label="用途">日常表層、鬆開打結</td><td data-label="頻率">每天</td><td data-label="注意">輕手、別壓皮膚</td></tr><tr><th>排梳</th><td data-label="用途">檢查底層、梳理長毛</td><td data-label="頻率">每天</td><td data-label="注意">長毛必備</td></tr><tr><th>除廢毛梳</th><td data-label="用途">換毛季帶走底絨</td><td data-label="頻率">每週 2–3 次</td><td class="warn" data-label="注意">不可天天用力刮</td></tr><tr><th>濕紙巾</th><td data-label="用途">擦拭身體浮毛</td><td data-label="頻率">需要時</td><td data-label="注意">無香為主</td></tr><tr><th>黏毛滾筒</th><td data-label="用途">家具、衣物</td><td data-label="頻率">每天</td><td data-label="注意">—</td></tr></tbody></table><p class="cmp-note">最常被誤用的是<strong>除廢毛梳</strong>。用力刮會刺激皮膚，反而掉更多。</p></div>
 <h2>二、每天十分鐘流程</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-shedding-season-tools-2.webp" alt="梳毛順序：背部 → 身體兩側 → 腹部 → 四肢 → 脖子。腹部與大腿皮膚比較薄，動作放輕，不要拉扯。｜貓咪物語" title="梳毛順序：背部 → 身體兩側 → 腹部 → 四肢 → 脖子。腹部與大腿皮膚比較薄，動作放輕，不要拉扯。" loading="lazy"><figcaption>梳毛順序：背部 → 身體兩側 → 腹部 → 四肢 → 脖子。腹部與大腿皮膚比較薄，動作放輕，不要拉扯。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/cat-shedding-season-tools-3.webp" alt="長毛貓、老年貓、有便秘體質、喜歡過度舔毛的壓力型貓咪，毛球症風險更高，需要更密集護理｜貓咪物語" title="長毛貓、老年貓、有便秘體質、喜歡過度舔毛的壓力型貓咪，毛球症風險更高，需要更密集護理" loading="lazy"><figcaption>長毛貓、老年貓、有便秘體質、喜歡過度舔毛的壓力型貓咪，毛球症風險更高，需要更密集護理</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>每日梳毛流程<span>順序決定效果</span></caption><thead><tr><th>步驟</th><th>時間</th><th>做法</th><th>目的</th></tr></thead><tbody><tr><th>安撫</th><td>30 秒</td><td>輕撫、讓牠趴好</td><td>降低抗拒</td></tr><tr><th>背部</th><td>3 分</td><td>順毛方向輕梳</td><td>帶走浮毛</td></tr><tr><th>腹部與腋下</th><td>2 分</td><td>分小區、慢梳</td><td>防打結</td></tr><tr><th>尾巴與後腿</th><td>2 分</td><td>分段梳</td><td>易忽略區</td></tr><tr><th>獎勵</th><td>30 秒</td><td>給零食</td><td>建立好感</td></tr><tr><th>環境</th><td>2 分</td><td>黏毛、吸地</td><td>減少二次附著</td></tr></tbody></table><p class="cmp-note">梳毛後立刻清環境，效果才完整。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>每日梳毛流程<span>順序決定效果</span></caption><thead><tr><th>步驟</th><th>時間</th><th>做法</th><th>目的</th></tr></thead><tbody><tr><th>安撫</th><td data-label="時間">30 秒</td><td data-label="做法">輕撫、讓牠趴好</td><td data-label="目的">降低抗拒</td></tr><tr><th>背部</th><td data-label="時間">3 分</td><td data-label="做法">順毛方向輕梳</td><td data-label="目的">帶走浮毛</td></tr><tr><th>腹部與腋下</th><td data-label="時間">2 分</td><td data-label="做法">分小區、慢梳</td><td data-label="目的">防打結</td></tr><tr><th>尾巴與後腿</th><td data-label="時間">2 分</td><td data-label="做法">分段梳</td><td data-label="目的">易忽略區</td></tr><tr><th>獎勵</th><td data-label="時間">30 秒</td><td data-label="做法">給零食</td><td data-label="目的">建立好感</td></tr><tr><th>環境</th><td data-label="時間">2 分</td><td data-label="做法">黏毛、吸地</td><td data-label="目的">減少二次附著</td></tr></tbody></table><p class="cmp-note">梳毛後立刻清環境，效果才完整。</p></div>
 <h2>三、環境除毛三件事</h2>
 <ol>
 <li><strong>空氣</strong>：清淨機或開窗通風，減少懸浮毛。</li>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,11 +454,11 @@ main.container article{min-width:0;max-width:100%}
 <p>英短的形象太強烈：圓臉、胖腮、藍灰毛。</p>
 <p>但這個品種有很多細節，是照片看不出來的。</p>
 <h2>一、身體類五則</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>英短身體冷知識<span>看骨架與被毛</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>實用意義</th></tr></thead><tbody><tr><th>發育</th><td>成熟慢，三歲才完全定型</td><td>一歲不算成貓體態</td></tr><tr><th>被毛</th><td>雙層，底絨厚如絨布</td><td>掉毛量比看起來多</td></tr><tr><th>骨架</th><td>骨量重，體重常被低估</td><td>看體態不看數字</td></tr><tr><th>腮</th><td>公貓腮較明顯，與荷爾蒙有關</td><td>結紮後變化正常</td></tr><tr><th>尾巴</th><td>根部粗、末端圓</td><td>與體型比例相關</td></tr></tbody></table><p class="cmp-note">「一歲還小」是英短飼主的常見錯覺。<strong>牠長得慢</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>英短身體冷知識<span>看骨架與被毛</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>實用意義</th></tr></thead><tbody><tr><th>發育</th><td data-label="冷知識">成熟慢，三歲才完全定型</td><td data-label="實用意義">一歲不算成貓體態</td></tr><tr><th>被毛</th><td data-label="冷知識">雙層，底絨厚如絨布</td><td data-label="實用意義">掉毛量比看起來多</td></tr><tr><th>骨架</th><td data-label="冷知識">骨量重，體重常被低估</td><td data-label="實用意義">看體態不看數字</td></tr><tr><th>腮</th><td data-label="冷知識">公貓腮較明顯，與荷爾蒙有關</td><td data-label="實用意義">結紮後變化正常</td></tr><tr><th>尾巴</th><td data-label="冷知識">根部粗、末端圓</td><td data-label="實用意義">與體型比例相關</td></tr></tbody></table><p class="cmp-note">「一歲還小」是英短飼主的常見錯覺。<strong>牠長得慢</strong>。</p></div>
 <h2>二、行為類五則</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-little-known-facts-2.webp" alt="英短外表討喜的網紅貓，背後有著漫長的品種歷史。能理解牠的天性，用適合的方式與牠相處。｜貓咪物語" title="英短外表討喜的網紅貓，背後有著漫長的品種歷史。能理解牠的天性，用適合的方式與牠相處。" loading="lazy"><figcaption>英短外表討喜的網紅貓，背後有著漫長的品種歷史。能理解牠的天性，用適合的方式與牠相處。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>英短行為冷知識<span>安靜但不冷淡</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>你可能誤會</th></tr></thead><tbody><tr><th>叫聲</th><td>少而細，不愛長期喵叫</td><td>以為不親人</td></tr><tr><th>陪伴方式</th><td>同空間待著，不一定貼身</td><td>以為不理你</td></tr><tr><th>活動</th><td>短爆發，之後長時間休息</td><td>以為不愛玩</td></tr><tr><th>耐受度</th><td>對觸碰容忍度高</td><td>以為沒脾氣</td></tr><tr><th>變化反應</th><td>對環境變動較敏感</td><td>以為淡定</td></tr></tbody></table><p class="cmp-note">英短的愛是<strong>「在同一空間」</strong>，不是「掛在你身上」。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>英短行為冷知識<span>安靜但不冷淡</span></caption><thead><tr><th>項目</th><th>冷知識</th><th>你可能誤會</th></tr></thead><tbody><tr><th>叫聲</th><td data-label="冷知識">少而細，不愛長期喵叫</td><td data-label="你可能誤會">以為不親人</td></tr><tr><th>陪伴方式</th><td data-label="冷知識">同空間待著，不一定貼身</td><td data-label="你可能誤會">以為不理你</td></tr><tr><th>活動</th><td data-label="冷知識">短爆發，之後長時間休息</td><td data-label="你可能誤會">以為不愛玩</td></tr><tr><th>耐受度</th><td data-label="冷知識">對觸碰容忍度高</td><td data-label="你可能誤會">以為沒脾氣</td></tr><tr><th>變化反應</th><td data-label="冷知識">對環境變動較敏感</td><td data-label="你可能誤會">以為淡定</td></tr></tbody></table><p class="cmp-note">英短的愛是<strong>「在同一空間」</strong>，不是「掛在你身上」。</p></div>
 <h2>三、三個容易被誇大的說法</h2>
 <p><strong>「英短完全不掉毛」</strong>：錯。雙層被毛，換毛季掉得很有感。</p>
 <p><strong>「英短不需要陪」</strong>：錯。安靜不等於不需要互動。</p>

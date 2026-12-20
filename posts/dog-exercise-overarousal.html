@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,13 +455,13 @@ main.container article{min-width:0;max-width:100%}
 <p>這句話點出一個常見誤區：把所有問題都當成運動不足。</p>
 <p>有些狗不是體力太多，是<strong>情緒停不下來</strong>。</p>
 <h2>一、累與過度興奮的差別</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>疲累與過度興奮的辨識<span>處理方向相反</span></caption><thead><tr><th>項目</th><th>疲累</th><th>過度興奮</th><th>判斷</th></tr></thead><tbody><tr><th>呼吸</th><td>慢慢平復</td><td>長時間急促</td><td>—</td></tr><tr><th>行為</th><td>趴下、想睡</td><td>來回走、找事做</td><td>—</td></tr><tr><th>反應</th><td>變慢</td><td class="warn">更敏感</td><td>—</td></tr><tr><th>咬東西</th><td>少</td><td>增加</td><td>—</td></tr><tr><th>叫聲</th><td>少</td><td>增加</td><td>—</td></tr><tr><th>可安撫</th><td>可以</td><td>難以中斷</td><td>—</td></tr></tbody></table><p class="cmp-note">關鍵差異：<strong>累的狗能休息，興奮的狗不會停</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>疲累與過度興奮的辨識<span>處理方向相反</span></caption><thead><tr><th>項目</th><th>疲累</th><th>過度興奮</th><th>判斷</th></tr></thead><tbody><tr><th>呼吸</th><td data-label="疲累">慢慢平復</td><td data-label="過度興奮">長時間急促</td><td data-label="判斷">—</td></tr><tr><th>行為</th><td data-label="疲累">趴下、想睡</td><td data-label="過度興奮">來回走、找事做</td><td data-label="判斷">—</td></tr><tr><th>反應</th><td data-label="疲累">變慢</td><td class="warn" data-label="過度興奮">更敏感</td><td data-label="判斷">—</td></tr><tr><th>咬東西</th><td data-label="疲累">少</td><td data-label="過度興奮">增加</td><td data-label="判斷">—</td></tr><tr><th>叫聲</th><td data-label="疲累">少</td><td data-label="過度興奮">增加</td><td data-label="判斷">—</td></tr><tr><th>可安撫</th><td data-label="疲累">可以</td><td data-label="過度興奮">難以中斷</td><td data-label="判斷">—</td></tr></tbody></table><p class="cmp-note">關鍵差異：<strong>累的狗能休息，興奮的狗不會停</strong>。</p></div>
 <h2>二、為什麼運動越多越亢奮</h2>
 <p>激烈活動會讓肾上腺素與皮質醇上升。若沒有「降溫」的過程，身體會維持在高警覺狀態。</p>
 <p>而且體能會進步：今天跑五公裡，兩週後同樣距離就不夠了。於是你不斷加量，牠越來越難安靜。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/dog-exercise-overarousal-2.webp" alt="「聞」比「跑」更重要｜寵物教育" title="「聞」比「跑」更重要" loading="lazy"><figcaption>「聞」比「跑」更重要</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>從亢奮到安定的流程<span>運動後必須有收尾</span></caption><thead><tr><th>階段</th><th>做法</th><th>時間</th><th>目的</th></tr></thead><tbody><tr><th>運動</th><td>奔跑、丟接</td><td>20–30 分</td><td>放電</td></tr><tr><th>緩和</th><td>慢走、嗅聞</td><td>10 分</td><td>降心率</td></tr><tr><th>咀嚼</th><td>咬骨、益智玩具</td><td>10–15 分</td><td>安定情緒</td></tr><tr><th>休息</th><td>固定睡窩、安靜空間</td><td>—</td><td>真正恢復</td></tr><tr><th>規律</th><td>每天固定順序</td><td>—</td><td>可預測</td></tr></tbody></table><p class="cmp-note">最常被跳過的是<strong>緩和與咀嚼</strong>。這兩段才是讓牠真正停下來的關鍵。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>從亢奮到安定的流程<span>運動後必須有收尾</span></caption><thead><tr><th>階段</th><th>做法</th><th>時間</th><th>目的</th></tr></thead><tbody><tr><th>運動</th><td data-label="做法">奔跑、丟接</td><td data-label="時間">20–30 分</td><td data-label="目的">放電</td></tr><tr><th>緩和</th><td data-label="做法">慢走、嗅聞</td><td data-label="時間">10 分</td><td data-label="目的">降心率</td></tr><tr><th>咀嚼</th><td data-label="做法">咬骨、益智玩具</td><td data-label="時間">10–15 分</td><td data-label="目的">安定情緒</td></tr><tr><th>休息</th><td data-label="做法">固定睡窩、安靜空間</td><td data-label="時間">—</td><td data-label="目的">真正恢復</td></tr><tr><th>規律</th><td data-label="做法">每天固定順序</td><td data-label="時間">—</td><td data-label="目的">可預測</td></tr></tbody></table><p class="cmp-note">最常被跳過的是<strong>緩和與咀嚼</strong>。這兩段才是讓牠真正停下來的關鍵。</p></div>
 <h2>三、五個降頻做法</h2>
 <ol>
 <li><strong>降低強度、增加頻率</strong>：兩次二十分鐘，勝過一次一小時。</li>

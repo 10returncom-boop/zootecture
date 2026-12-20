@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,13 +455,13 @@ main.container article{min-width:0;max-width:100%}
 <p>犬貓登記數已經超過新生兒數量，這件事在政策、產業與日常層面同時發酵。</p>
 <p>但把它簡化成「年輕人不生小孩改養狗」，太粗糙了。</p>
 <h2>一、數字背後的三個結構</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>毛孩家庭增加的三個結構因素<span>不是單一原因</span></caption><thead><tr><th>因素</th><th>內容</th><th>影響</th><th>備註</th></tr></thead><tbody><tr><th>晚婚與單身</th><td>成家時間延後</td><td>陪伴需求上升</td><td>—</td></tr><tr><th>居住型態</th><td>小宅、租屋</td><td>養寵比養小孩門檻低</td><td>空間仍是限制</td></tr><tr><th>經濟壓力</th><td>育兒成本高</td><td>選擇不同形式的照顧</td><td>寵物支出也不低</td></tr><tr><th>情感需求</th><td>陪伴與日常節奏</td><td>毛孩成為家庭成員</td><td>—</td></tr><tr><th>制度變化</th><td>登記與管理強化</td><td>飼主責任被看見</td><td>—</td></tr></tbody></table><p class="cmp-note">關鍵不是「取代」，是<strong>家庭定義在改變</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>毛孩家庭增加的三個結構因素<span>不是單一原因</span></caption><thead><tr><th>因素</th><th>內容</th><th>影響</th><th>備註</th></tr></thead><tbody><tr><th>晚婚與單身</th><td data-label="內容">成家時間延後</td><td data-label="影響">陪伴需求上升</td><td data-label="備註">—</td></tr><tr><th>居住型態</th><td data-label="內容">小宅、租屋</td><td data-label="影響">養寵比養小孩門檻低</td><td data-label="備註">空間仍是限制</td></tr><tr><th>經濟壓力</th><td data-label="內容">育兒成本高</td><td data-label="影響">選擇不同形式的照顧</td><td data-label="備註">寵物支出也不低</td></tr><tr><th>情感需求</th><td data-label="內容">陪伴與日常節奏</td><td data-label="影響">毛孩成為家庭成員</td><td data-label="備註">—</td></tr><tr><th>制度變化</th><td data-label="內容">登記與管理強化</td><td data-label="影響">飼主責任被看見</td><td data-label="備註">—</td></tr></tbody></table><p class="cmp-note">關鍵不是「取代」，是<strong>家庭定義在改變</strong>。</p></div>
 <h2>二、飼主型態的變化</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-parenting-trend-taiwan-2.webp" alt="養毛孩既能滿足被需要、照顧依戀者的本能，又不用放棄個人生活，是理想的「折中方案」｜萌寵日常" title="養毛孩既能滿足被需要、照顧依戀者的本能，又不用放棄個人生活，是理想的「折中方案」" loading="lazy"><figcaption>養毛孩既能滿足被需要、照顧依戀者的本能，又不用放棄個人生活，是理想的「折中方案」</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-parenting-trend-taiwan-3.webp" alt="毛孩：每天餵食、散步、清理即可，可出門、可旅行、可加班，彈性高、不綁死人生｜萌寵日常" title="毛孩：每天餵食、散步、清理即可，可出門、可旅行、可加班，彈性高、不綁死人生" loading="lazy"><figcaption>毛孩：每天餵食、散步、清理即可，可出門、可旅行、可加班，彈性高、不綁死人生</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-parenting-trend-taiwan-4.webp" alt="- 養毛孩：貓狗每月花費，醫療、伙食相對可控，沒有學費、房產等重擔。｜萌寵日常" title="- 養毛孩：貓狗每月花費，醫療、伙食相對可控，沒有學費、房產等重擔。" loading="lazy"><figcaption>- 養毛孩：貓狗每月花費，醫療、伙食相對可控，沒有學費、房產等重擔。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>飼主型態與需求變化<span>市場也跟著變</span></caption><thead><tr><th>型態</th><th>特徵</th><th>需求</th><th>痛點</th></tr></thead><tbody><tr><th>單身飼主</th><td>一人一寵</td><td>到府照護、 daycare</td><td>出差無人接手</td></tr><tr><th>雙薪無子女</th><td>毛孩為核心</td><td>高品質食品、醫療</td><td>時間不足</td></tr><tr><th>有子女家庭</th><td>共同照顧</td><td>安全、教育</td><td>小孩與寵物磨合</td></tr><tr><th>熟齡飼主</th><td>退休陪伴</td><td>高齡照護</td><td>自身體力</td></tr><tr><th>租屋飼主</th><td>空間受限</td><td>可逆改造</td><td>房東限制</td></tr></tbody></table><p class="cmp-note">最多人低估的是<strong>「時間」</strong>。毛孩要的不是錢，是規律。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>飼主型態與需求變化<span>市場也跟著變</span></caption><thead><tr><th>型態</th><th>特徵</th><th>需求</th><th>痛點</th></tr></thead><tbody><tr><th>單身飼主</th><td data-label="特徵">一人一寵</td><td data-label="需求">到府照護、 daycare</td><td data-label="痛點">出差無人接手</td></tr><tr><th>雙薪無子女</th><td data-label="特徵">毛孩為核心</td><td data-label="需求">高品質食品、醫療</td><td data-label="痛點">時間不足</td></tr><tr><th>有子女家庭</th><td data-label="特徵">共同照顧</td><td data-label="需求">安全、教育</td><td data-label="痛點">小孩與寵物磨合</td></tr><tr><th>熟齡飼主</th><td data-label="特徵">退休陪伴</td><td data-label="需求">高齡照護</td><td data-label="痛點">自身體力</td></tr><tr><th>租屋飼主</th><td data-label="特徵">空間受限</td><td data-label="需求">可逆改造</td><td data-label="痛點">房東限制</td></tr></tbody></table><p class="cmp-note">最多人低估的是<strong>「時間」</strong>。毛孩要的不是錢，是規律。</p></div>
 <h2>三、把毛孩當家人的三個現實</h2>
 <p><strong>一、壽命</strong>：貓狗十幾年的承諾，比多數租約、工作都長。</p>
 <p><strong>二、費用</strong>：日常、醫療、意外，加起來是一筆長期支出。</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>隨手給一口滷肉、零食當飯吃、飼料沒了直接換品牌、睡覺的窩放在洗衣機旁。這些都不會立刻出事，所以也沒人提醒你。</p>
 <p>這篇把新手最常踩的四個坑整理成一張表，並附上可以直接照做的替代方案。</p>
 <h2>一、四大誤區總覽</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>新手四大誤區與正確做法<span>不是知識不足，是習慣沒建立</span></caption><thead><tr><th>類別</th><th>常見錯誤</th><th>短期後果</th><th>正確做法</th></tr></thead><tbody><tr><th>飲食</th><td>隨手餵人食、零食過量</td><td>挑食、軟便、淚痕</td><td>零食不超過每日熱量一成</td></tr><tr><th>換食</th><td>飼料見底直接換品牌</td><td>拉稀、嘔吐</td><td>七天漸進換食</td></tr><tr><th>環境</th><td>窩放在走道、家電旁</td><td>不敢睡、躲藏、緊繃</td><td>安靜、有遮蔽、遠離噪音</td></tr><tr><th>互動</th><td>想到才玩、玩到過頭</td><td>半夜暴走、亂咬</td><td>每天固定短時間互動</td></tr></tbody></table><p class="cmp-note">四項裡最容易改、效果最大的是第一項。很多人光是<strong>停止隨手餵人食</strong>，兩週內就看到排便與食慾改善。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>新手四大誤區與正確做法<span>不是知識不足，是習慣沒建立</span></caption><thead><tr><th>類別</th><th>常見錯誤</th><th>短期後果</th><th>正確做法</th></tr></thead><tbody><tr><th>飲食</th><td data-label="常見錯誤">隨手餵人食、零食過量</td><td data-label="短期後果">挑食、軟便、淚痕</td><td data-label="正確做法">零食不超過每日熱量一成</td></tr><tr><th>換食</th><td data-label="常見錯誤">飼料見底直接換品牌</td><td data-label="短期後果">拉稀、嘔吐</td><td data-label="正確做法">七天漸進換食</td></tr><tr><th>環境</th><td data-label="常見錯誤">窩放在走道、家電旁</td><td data-label="短期後果">不敢睡、躲藏、緊繃</td><td data-label="正確做法">安靜、有遮蔽、遠離噪音</td></tr><tr><th>互動</th><td data-label="常見錯誤">想到才玩、玩到過頭</td><td data-label="短期後果">半夜暴走、亂咬</td><td data-label="正確做法">每天固定短時間互動</td></tr></tbody></table><p class="cmp-note">四項裡最容易改、效果最大的是第一項。很多人光是<strong>停止隨手餵人食</strong>，兩週內就看到排便與食慾改善。</p></div>
 <h2>二、飲食：人食不是愛，是負擔</h2>
 <p>人類的食物對貓狗來說，鹽分、油脂、調味都過高。長期下來常見的是淚痕明顯、體味變重、腸胃不穩。</p>
 <p>更麻煩的是零食。零食給多了，正餐吃不下，營養就不均衡。建議抓一個原則：<strong>零食不超過每日總熱量的一成</strong>，且不能取代主食。</p>
@@ -459,7 +473,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>四、環境：牠的安全感來自「可以退」</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/beginner-pet-care-pitfalls-2.webp" alt="常見的貓狗問題，多半可以透過正確的日常照顧提前避免｜萌寵日常" title="常見的貓狗問題，多半可以透過正確的日常照顧提前避免" loading="lazy"><figcaption>常見的貓狗問題，多半可以透過正確的日常照顧提前避免</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>居家環境檢核表<span>貓與狗的需求不同，但原則相同</span></caption><thead><tr><th>項目</th><th>貓咪</th><th>狗狗</th><th>不合格的訊號</th></tr></thead><tbody><tr><th>休息點</th><td>高處＋可躲的箱</td><td>安静角落的窩</td><td>不肯睡、一直換位置</td></tr><tr><th>動線</th><td>不必落地也能移動</td><td>不被櫃子卡住的走道</td><td>走一半就停住</td></tr><tr><th>噪音</th><td>遠離洗衣機、冰箱</td><td>遠離大門與電梯</td><td>聲音一響就發抖</td></tr><tr><th>氣味</th><td>不用濃香清潔劑</td><td>不用刺鼻地板清潔</td><td>一直打噴嚏、舔腳</td></tr></tbody></table><p class="cmp-note">嗅覺是貓狗的主要資訊來源。<strong>香味太重的家，對牠們等於天天被廣播</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>居家環境檢核表<span>貓與狗的需求不同，但原則相同</span></caption><thead><tr><th>項目</th><th>貓咪</th><th>狗狗</th><th>不合格的訊號</th></tr></thead><tbody><tr><th>休息點</th><td data-label="貓咪">高處＋可躲的箱</td><td data-label="狗狗">安静角落的窩</td><td data-label="不合格的訊號">不肯睡、一直換位置</td></tr><tr><th>動線</th><td data-label="貓咪">不必落地也能移動</td><td data-label="狗狗">不被櫃子卡住的走道</td><td data-label="不合格的訊號">走一半就停住</td></tr><tr><th>噪音</th><td data-label="貓咪">遠離洗衣機、冰箱</td><td data-label="狗狗">遠離大門與電梯</td><td data-label="不合格的訊號">聲音一響就發抖</td></tr><tr><th>氣味</th><td data-label="貓咪">不用濃香清潔劑</td><td data-label="狗狗">不用刺鼻地板清潔</td><td data-label="不合格的訊號">一直打噴嚏、舔腳</td></tr></tbody></table><p class="cmp-note">嗅覺是貓狗的主要資訊來源。<strong>香味太重的家，對牠們等於天天被廣播</strong>。</p></div>
 <h2>五、互動：固定比熱情重要</h2>
 <p>很多人平時忙，週末補償式地玩兩小時。對毛孩來說，這種落差比不玩更難適應。</p>
 <p>比較好的做法是每天兩段、每段十到十五分鐘，時間固定。貓用逗貓棒跑完整個狩獵流程，狗用嗅聞散步或訓練遊戲。</p>

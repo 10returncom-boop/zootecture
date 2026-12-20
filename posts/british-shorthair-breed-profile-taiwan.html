@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,12 +454,12 @@ main.container article{min-width:0;max-width:100%}
 <p>英短在台灣幾乎是「國民貓」等級的熱門。</p>
 <p>但熱門不等於好養。氣候、空間、預算這三件事，決定了你養得順不順。</p>
 <h2>一、三項環境條件評估</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>台灣飼養的三項條件<span>先評估再養</span></caption><thead><tr><th>條件</th><th>台灣現況</th><th>影響</th><th>做法</th></tr></thead><tbody><tr><th>濕度</th><td>全年偏高</td><td>皮膚與被毛負擔</td><td>除濕維持 50–60%</td></tr><tr><th>溫度</th><td>夏季悶熱</td><td>食慾與活動下降</td><td>涼感區、飲水多點</td></tr><tr><th>空間</th><td>多為小宅</td><td>垂直空間不足</td><td>三層高度配置</td></tr><tr><th>噪音</th><td>都市密集</td><td>壓力累積</td><td>躲藏處＋厚窗簾</td></tr><tr><th>時間</th><td>工時長</td><td>互動不足</td><td>固定 15 分鐘遊戲</td></tr></tbody></table><p class="cmp-note">最關鍵的是<strong>除濕</strong>。台灣的潮濕對雙層被毛是長期負擔。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>台灣飼養的三項條件<span>先評估再養</span></caption><thead><tr><th>條件</th><th>台灣現況</th><th>影響</th><th>做法</th></tr></thead><tbody><tr><th>濕度</th><td data-label="台灣現況">全年偏高</td><td data-label="影響">皮膚與被毛負擔</td><td data-label="做法">除濕維持 50–60%</td></tr><tr><th>溫度</th><td data-label="台灣現況">夏季悶熱</td><td data-label="影響">食慾與活動下降</td><td data-label="做法">涼感區、飲水多點</td></tr><tr><th>空間</th><td data-label="台灣現況">多為小宅</td><td data-label="影響">垂直空間不足</td><td data-label="做法">三層高度配置</td></tr><tr><th>噪音</th><td data-label="台灣現況">都市密集</td><td data-label="影響">壓力累積</td><td data-label="做法">躲藏處＋厚窗簾</td></tr><tr><th>時間</th><td data-label="台灣現況">工時長</td><td data-label="影響">互動不足</td><td data-label="做法">固定 15 分鐘遊戲</td></tr></tbody></table><p class="cmp-note">最關鍵的是<strong>除濕</strong>。台灣的潮濕對雙層被毛是長期負擔。</p></div>
 <h2>二、每月預算規劃</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-breed-profile-taiwan-2.webp" alt="英短天生容易發胖，尤其是公貓，過胖容易引發心臟、關節問題，所以要控制飲食，別讓牠們吃太多零食，搭配適量的運動（比如用逗貓棒引導牠們跑動）。｜貓咪物語" title="英短天生容易發胖，尤其是公貓，過胖容易引發心臟、關節問題，所以要控制飲食，別讓牠們吃太多零食，搭配適量的運動（比如用逗貓棒引導牠們跑動）。" loading="lazy"><figcaption>英短天生容易發胖，尤其是公貓，過胖容易引發心臟、關節問題，所以要控制飲食，別讓牠們吃太多零食，搭配適量的運動（比如用逗貓棒引導牠們跑動）。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-breed-profile-taiwan-3.webp" alt="英短在台灣怎麼養？氣候、空間與預算的完整評估｜貓咪物語" title="英短在台灣怎麼養？氣候、空間與預算的完整評估" loading="lazy"><figcaption></figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>每月支出估算<span>依生活方式調整</span></caption><thead><tr><th>項目</th><th>基本</th><th>舒適</th><th>備註</th></tr></thead><tbody><tr><th>主食</th><td>1,500–2,500</td><td>3,000–4,500</td><td>濕食比例提高</td></tr><tr><th>貓砂</th><td>400–800</td><td>800–1,500</td><td>粉塵與凝結力</td></tr><tr><th>醫療預備</th><td>500–1,000</td><td>1,500 以上</td><td>建議另存預備金</td></tr><tr><th>用品耗材</th><td>200–500</td><td>500–1,000</td><td>抓柱、玩具輪替</td></tr><tr><th>電費（除濕、冷氣）</th><td>300–800</td><td>800–1,500</td><td>夏季較高</td></tr></tbody></table><p class="cmp-note">建議另備<strong>三個月支出的緊急金</strong>，應付突發狀況。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>每月支出估算<span>依生活方式調整</span></caption><thead><tr><th>項目</th><th>基本</th><th>舒適</th><th>備註</th></tr></thead><tbody><tr><th>主食</th><td data-label="基本">1,500–2,500</td><td data-label="舒適">3,000–4,500</td><td data-label="備註">濕食比例提高</td></tr><tr><th>貓砂</th><td data-label="基本">400–800</td><td data-label="舒適">800–1,500</td><td data-label="備註">粉塵與凝結力</td></tr><tr><th>醫療預備</th><td data-label="基本">500–1,000</td><td data-label="舒適">1,500 以上</td><td data-label="備註">建議另存預備金</td></tr><tr><th>用品耗材</th><td data-label="基本">200–500</td><td data-label="舒適">500–1,000</td><td data-label="備註">抓柱、玩具輪替</td></tr><tr><th>電費（除濕、冷氣）</th><td data-label="基本">300–800</td><td data-label="舒適">800–1,500</td><td data-label="備註">夏季較高</td></tr></tbody></table><p class="cmp-note">建議另備<strong>三個月支出的緊急金</strong>，應付突發狀況。</p></div>
 <h2>三、小宅的三個配置重點</h2>
 <ol>
 <li><strong>垂直</strong>：三個高度層次，能俯瞰主要區域。</li>

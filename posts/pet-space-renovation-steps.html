@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,10 +454,10 @@ main.container article{min-width:0;max-width:100%}
 <p>「裝潢好了，才發現砂盆只能放客廳。」</p>
 <p>這是寵物宅最常見的遺憾。問題不在預算，在<strong>順序</strong>。</p>
 <h2>一、五個改造步驟</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>改造五步驟<span>順序不能換</span></caption><thead><tr><th>步驟</th><th>做什麼</th><th>重點</th><th>常見失誤</th></tr></thead><tbody><tr><th>1. 需求盤點</th><td>列出所有日常行為</td><td>吃、睡、如廁、躲藏、遊戲</td><td>只看美觀</td></tr><tr><th>2. 動線規劃</th><td>畫出家裡路線</td><td>避免死路與對峙點</td><td>走道太窄</td></tr><tr><th>3. 安全防護</th><td>紗窗、電線、縫隙</td><td>先做再談其他</td><td>最後才補</td></tr><tr><th>4. 結構配置</th><td>垂直、躲藏、資源</td><td>分散、有退路</td><td>全部集中</td></tr><tr><th>5. 收納與清潔</th><td>用品收納、好清理</td><td>可拆洗材質</td><td>難清就放棄</td></tr></tbody></table><p class="cmp-note">第 1 步決定後面全部。先列行為，再畫空間。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>改造五步驟<span>順序不能換</span></caption><thead><tr><th>步驟</th><th>做什麼</th><th>重點</th><th>常見失誤</th></tr></thead><tbody><tr><th>1. 需求盤點</th><td data-label="做什麼">列出所有日常行為</td><td data-label="重點">吃、睡、如廁、躲藏、遊戲</td><td data-label="常見失誤">只看美觀</td></tr><tr><th>2. 動線規劃</th><td data-label="做什麼">畫出家裡路線</td><td data-label="重點">避免死路與對峙點</td><td data-label="常見失誤">走道太窄</td></tr><tr><th>3. 安全防護</th><td data-label="做什麼">紗窗、電線、縫隙</td><td data-label="重點">先做再談其他</td><td data-label="常見失誤">最後才補</td></tr><tr><th>4. 結構配置</th><td data-label="做什麼">垂直、躲藏、資源</td><td data-label="重點">分散、有退路</td><td data-label="常見失誤">全部集中</td></tr><tr><th>5. 收納與清潔</th><td data-label="做什麼">用品收納、好清理</td><td data-label="重點">可拆洗材質</td><td data-label="常見失誤">難清就放棄</td></tr></tbody></table><p class="cmp-note">第 1 步決定後面全部。先列行為，再畫空間。</p></div>
 <h2>二、各區域的配置重點</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-space-renovation-steps-2.webp" alt="ooTecture = Zoology (動物學) + Architecture (建築學)。 這是一門將「動物行為邏輯」寫入「空間建築藍圖」的科學。我們主張環境不只是背景，而是行為的外部硬碟。｜寵物空間規劃" title="ooTecture = Zoology (動物學) + Architecture (建築學)。 這是一門將「動物行為邏輯」寫入「空間建築藍圖」的科學。我們主張環境不只是背景，而是行為的外部硬碟。" loading="lazy"><figcaption>ooTecture = Zoology (動物學) + Architecture (建築學)。 這是一門將「動物行為邏輯」寫入「空間建築藍圖」的科學。我們主張環境不只是背景，而是行為的外部硬碟。</figcaption></figure>
-<div class="cmp-wrap"><table class="cmp-table"><caption>五大區域怎麼配<span>分區比面積重要</span></caption><thead><tr><th>區域</th><th>重點</th><th>位置建議</th><th>避免</th></tr></thead><tbody><tr><th>如廁</th><td>通風、隱蔽、遠離食物</td><td>陽台或衛浴旁</td><td>廚房、餐廳旁</td></tr><tr><th>飲食</th><td>安靜、固定</td><td>牆邊、避開動線</td><td>走道中央</td></tr><tr><th>休息</th><td>高處或角落</td><td>有視野、少干擾</td><td>電視正前方</td></tr><tr><th>躲藏</th><td>封閉、可退出</td><td>櫃內、床下</td><td>只有一個出口的密閉櫃</td></tr><tr><th>遊戲</th><td>有高低差</td><td>客廳主要區</td><td>易碎品旁</td></tr></tbody></table><p class="cmp-note">多寵家庭每個區域都要<strong>成倍配置</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>五大區域怎麼配<span>分區比面積重要</span></caption><thead><tr><th>區域</th><th>重點</th><th>位置建議</th><th>避免</th></tr></thead><tbody><tr><th>如廁</th><td data-label="重點">通風、隱蔽、遠離食物</td><td data-label="位置建議">陽台或衛浴旁</td><td data-label="避免">廚房、餐廳旁</td></tr><tr><th>飲食</th><td data-label="重點">安靜、固定</td><td data-label="位置建議">牆邊、避開動線</td><td data-label="避免">走道中央</td></tr><tr><th>休息</th><td data-label="重點">高處或角落</td><td data-label="位置建議">有視野、少干擾</td><td data-label="避免">電視正前方</td></tr><tr><th>躲藏</th><td data-label="重點">封閉、可退出</td><td data-label="位置建議">櫃內、床下</td><td data-label="避免">只有一個出口的密閉櫃</td></tr><tr><th>遊戲</th><td data-label="重點">有高低差</td><td data-label="位置建議">客廳主要區</td><td data-label="避免">易碎品旁</td></tr></tbody></table><p class="cmp-note">多寵家庭每個區域都要<strong>成倍配置</strong>。</p></div>
 <h2>三、預算分配的實際比例</h2>
 <ol>
 <li><strong>安全 30%</strong>：紗窗、防護、止滑。</li>

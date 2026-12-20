@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -441,9 +455,9 @@ main.container article{min-width:0;max-width:100%}
 <p>你會覺得牠不領情。但牠只是用另一套邏輯在運作。</p>
 <p>這篇把兩套邏輯並排放，讓你看見落差在哪裡。</p>
 <h2>一、四個維度的邏輯差異</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>人類邏輯與毛孩邏輯對照<span>同一件事，兩種判準</span></caption><thead><tr><th>維度</th><th>人類邏輯</th><th>毛孩邏輯</th><th>落差</th></tr></thead><tbody><tr><th>空間</th><td>大、漂亮、明亮</td><td>有牆、有退路、可觀察</td><td>開放不等於舒服</td></tr><tr><th>時間</th><td>週末補償式陪伴</td><td>每天固定的小段落</td><td>規律大於總量</td></tr><tr><th>觸碰</th><td>抱緊表示愛</td><td>能自己決定距離</td><td>限制＝壓力</td></tr><tr><th>食物</th><td>多樣、豐盛</td><td>穩定、可預測</td><td>變化＝腸胃負擔</td></tr><tr><th>溝通</th><td>語言解釋</td><td>語調、氣味、肢體</td><td>說服無效</td></tr><tr><th>錯誤</th><td>處罰讓牠記住</td><td>經驗連結形成行為</td><td>處罰常反向</td></tr></tbody></table><p class="cmp-note">最常見的落差是<strong>「總量 vs 規律」</strong>。週末陪八小時，不如每天二十分鐘。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>人類邏輯與毛孩邏輯對照<span>同一件事，兩種判準</span></caption><thead><tr><th>維度</th><th>人類邏輯</th><th>毛孩邏輯</th><th>落差</th></tr></thead><tbody><tr><th>空間</th><td data-label="人類邏輯">大、漂亮、明亮</td><td data-label="毛孩邏輯">有牆、有退路、可觀察</td><td data-label="落差">開放不等於舒服</td></tr><tr><th>時間</th><td data-label="人類邏輯">週末補償式陪伴</td><td data-label="毛孩邏輯">每天固定的小段落</td><td data-label="落差">規律大於總量</td></tr><tr><th>觸碰</th><td data-label="人類邏輯">抱緊表示愛</td><td data-label="毛孩邏輯">能自己決定距離</td><td data-label="落差">限制＝壓力</td></tr><tr><th>食物</th><td data-label="人類邏輯">多樣、豐盛</td><td data-label="毛孩邏輯">穩定、可預測</td><td data-label="落差">變化＝腸胃負擔</td></tr><tr><th>溝通</th><td data-label="人類邏輯">語言解釋</td><td data-label="毛孩邏輯">語調、氣味、肢體</td><td data-label="落差">說服無效</td></tr><tr><th>錯誤</th><td data-label="人類邏輯">處罰讓牠記住</td><td data-label="毛孩邏輯">經驗連結形成行為</td><td data-label="落差">處罰常反向</td></tr></tbody></table><p class="cmp-note">最常見的落差是<strong>「總量 vs 規律」</strong>。週末陪八小時，不如每天二十分鐘。</p></div>
 <h2>二、好意變壓力的六個場景</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>好意與實際效果的落差<span>換一種做法，效果差很多</span></caption><thead><tr><th>你的好意</th><th>牠的感受</th><th>調整做法</th><th>結果</th></tr></thead><tbody><tr><th>抱緊拍照</th><td>被限制、無法逃</td><td>讓牠自己上來</td><td class="good">更願靠近</td></tr><tr><th>買新玩具</th><td>陌生、需要適應</td><td>舊玩具輪替使用</td><td>接受度高</td></tr><tr><th>帶去公園玩</th><td>噪音、陌生人</td><td>先短時、離遠一點</td><td>降低恐懼</td></tr><tr><th>換高級飼料</th><td>突然改變、腸胃不適</td><td>七天漸進混食</td><td>穩定</td></tr><tr><th>多養一隻陪牠</th><td>領域壓力</td><td>先評估、慢介紹</td><td>避免衝突</td></tr><tr><th>處罰亂尿</th><td>更焦慮、躲更遠</td><td>找原因、改環境</td><td>真正改善</td></tr></tbody></table><p class="cmp-note">原則：<strong>先降低不確定性，再談豐富化</strong>。順序反了，好意會變成負擔。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>好意與實際效果的落差<span>換一種做法，效果差很多</span></caption><thead><tr><th>你的好意</th><th>牠的感受</th><th>調整做法</th><th>結果</th></tr></thead><tbody><tr><th>抱緊拍照</th><td data-label="牠的感受">被限制、無法逃</td><td data-label="調整做法">讓牠自己上來</td><td class="good" data-label="結果">更願靠近</td></tr><tr><th>買新玩具</th><td data-label="牠的感受">陌生、需要適應</td><td data-label="調整做法">舊玩具輪替使用</td><td data-label="結果">接受度高</td></tr><tr><th>帶去公園玩</th><td data-label="牠的感受">噪音、陌生人</td><td data-label="調整做法">先短時、離遠一點</td><td data-label="結果">降低恐懼</td></tr><tr><th>換高級飼料</th><td data-label="牠的感受">突然改變、腸胃不適</td><td data-label="調整做法">七天漸進混食</td><td data-label="結果">穩定</td></tr><tr><th>多養一隻陪牠</th><td data-label="牠的感受">領域壓力</td><td data-label="調整做法">先評估、慢介紹</td><td data-label="結果">避免衝突</td></tr><tr><th>處罰亂尿</th><td data-label="牠的感受">更焦慮、躲更遠</td><td data-label="調整做法">找原因、改環境</td><td data-label="結果">真正改善</td></tr></tbody></table><p class="cmp-note">原則：<strong>先降低不確定性，再談豐富化</strong>。順序反了，好意會變成負擔。</p></div>
 <h2>三、時間的邏輯：牠不懂「等一下」</h2>
 <p>貓狗沒有「今晚會補償你」的概念。牠們靠預測運作：固定時間吃飯、固定時間散步、固定時間互動。</p>
 <p>這也是為什麼<strong>不固定的作息，比少量陪伴更讓牠不安</strong>。</p>

@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>這個循環一旦開始，就很難停。</p>
 <p>狗挑食的原因比貓單純，但也更容易被誤判。先把「行為」與「身體」分開，再談怎麼調。</p>
 <h2>一、先分兩類：行為型與身體型</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>狗不吃飯的兩類原因<span>最愛的零食還吃不吃，是關鍵分水嶺</span></caption><thead><tr><th>類型</th><th>表現</th><th>精神狀態</th><th>處理</th></tr></thead><tbody><tr><th>行為型</th><td>只吃加料的、等零食、吃飯分心</td><td>活潑正常</td><td>調整節奏與規則</td></tr><tr><th>身體型</th><td>連最愛的也不吃、咀嚼慢、流口水</td><td class="warn">低落、躲藏</td><td class="warn">直接就醫</td></tr></tbody></table><p class="cmp-note">如果牠願意吃你手上的雞肉，卻不吃碗裡的飯，那八成是行為。<strong>願意吃＝胃口還在</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>狗不吃飯的兩類原因<span>最愛的零食還吃不吃，是關鍵分水嶺</span></caption><thead><tr><th>類型</th><th>表現</th><th>精神狀態</th><th>處理</th></tr></thead><tbody><tr><th>行為型</th><td data-label="表現">只吃加料的、等零食、吃飯分心</td><td data-label="精神狀態">活潑正常</td><td data-label="處理">調整節奏與規則</td></tr><tr><th>身體型</th><td data-label="表現">連最愛的也不吃、咀嚼慢、流口水</td><td class="warn" data-label="精神狀態">低落、躲藏</td><td class="warn" data-label="處理">直接就醫</td></tr></tbody></table><p class="cmp-note">如果牠願意吃你手上的雞肉，卻不吃碗裡的飯，那八成是行為。<strong>願意吃＝胃口還在</strong>。</p></div>
 <h2>二、最常見的原因：動得太少</h2>
 <p>整天躺著、只出門上廁所十分鐘的狗，代謝低、消耗少，自然沒有明顯飢餓感。</p>
 <p>建議的基本量：</p>
@@ -455,7 +469,7 @@ main.container article{min-width:0;max-width:100%}
 <h2>三、中段：四個步驟的矯正流程</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/dog-picky-eating-correction-2.webp" alt="運動不足、整天躺臥的狗狗，代謝慢、消耗少，自然沒有胃口。每天固定早晚遛狗、互動玩耍，適度消耗體力，能有效促進腸胃蠕動、提升飢餓感，讓狗狗正餐食慾大幅提升。｜寵物健康" title="運動不足、整天躺臥的狗狗，代謝慢、消耗少，自然沒有胃口。每天固定早晚遛狗、互動玩耍，適度消耗體力，能有效促進腸胃蠕動、提升飢餓感，讓狗狗正餐食慾大幅提升。" loading="lazy"><figcaption>運動不足、整天躺臥的狗狗，代謝慢、消耗少，自然沒有胃口。每天固定早晚遛狗、互動玩耍，適度消耗體力，能有效促進腸胃蠕動、提升飢餓感，讓狗狗正餐食慾大幅提升。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>狗挑食矯正四步驟<span>一致性比方法更重要</span></caption><thead><tr><th>步驟</th><th>做法</th><th>時間</th><th>注意</th></tr></thead><tbody><tr><th>1. 定時定量</th><td>每天兩餐，20 分鐘收碗</td><td>3–5 天</td><td>全家都要遵守</td></tr><tr><th>2. 零食歸零</th><td>矯正期暫停零食與人食</td><td>1 週</td><td>包含訓練用的</td></tr><tr><th>3. 增加消耗</th><td>每天加一段嗅聞散步</td><td>同時進行</td><td>不要睡前激烈運動</td></tr><tr><th>4. 穩定維持</th><td>固定時間、固定位置</td><td>長期</td><td>零食回到一成以內</td></tr></tbody></table><p class="cmp-note">最常見的失敗原因是<strong>家中有人偷偷加料</strong>。狗很快學會「只要撐著，就有人會心軟」。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>狗挑食矯正四步驟<span>一致性比方法更重要</span></caption><thead><tr><th>步驟</th><th>做法</th><th>時間</th><th>注意</th></tr></thead><tbody><tr><th>1. 定時定量</th><td data-label="做法">每天兩餐，20 分鐘收碗</td><td data-label="時間">3–5 天</td><td data-label="注意">全家都要遵守</td></tr><tr><th>2. 零食歸零</th><td data-label="做法">矯正期暫停零食與人食</td><td data-label="時間">1 週</td><td data-label="注意">包含訓練用的</td></tr><tr><th>3. 增加消耗</th><td data-label="做法">每天加一段嗅聞散步</td><td data-label="時間">同時進行</td><td data-label="注意">不要睡前激烈運動</td></tr><tr><th>4. 穩定維持</th><td data-label="做法">固定時間、固定位置</td><td data-label="時間">長期</td><td data-label="注意">零食回到一成以內</td></tr></tbody></table><p class="cmp-note">最常見的失敗原因是<strong>家中有人偷偷加料</strong>。狗很快學會「只要撐著，就有人會心軟」。</p></div>
 <h2>四、吃飯環境的三個調整</h2>
 <ol>
 <li><strong>安靜</strong>：遠離電視、走道、其他寵物。競爭感會讓牠吃得更急或更抗拒。</li>

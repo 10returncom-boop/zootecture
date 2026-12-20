@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -440,12 +454,12 @@ main.container article{min-width:0;max-width:100%}
 <p>英短最常見的健康隱憂不是遺傳，是<strong>體重</strong>。</p>
 <p>牠不吵不鬧，胖得安靜。等到明顯圓一圈，通常已超標一成以上。</p>
 <h2>一、熱量估算三步驟</h2>
-<div class="cmp-wrap"><table class="cmp-table"><caption>每日熱量怎麼算<span>先算再餵</span></caption><thead><tr><th>步驟</th><th>做法</th><th>例子（4 公斤成貓）</th><th>備註</th></tr></thead><tbody><tr><th>1. 基礎需求</th><td>體重 × 約 50</td><td>約 200 大卡</td><td>依活動調整</td></tr><tr><th>2. 活動係數</th><td>低活動 ×0.9</td><td>約 180 大卡</td><td>英短多屬此類</td></tr><tr><th>3. 減重</th><td>再減 10–20%</td><td>約 150–160 大卡</td><td>需獸醫評估</td></tr><tr><th>換算</th><td>依包裝熱量換克數</td><td>—</td><td>濕食含水量高</td></tr></tbody></table><p class="cmp-note">數字是起點，不是答案。<strong>每兩週依體重修正</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>每日熱量怎麼算<span>先算再餵</span></caption><thead><tr><th>步驟</th><th>做法</th><th>例子（4 公斤成貓）</th><th>備註</th></tr></thead><tbody><tr><th>1. 基礎需求</th><td data-label="做法">體重 × 約 50</td><td data-label="例子（4 公斤成貓）">約 200 大卡</td><td data-label="備註">依活動調整</td></tr><tr><th>2. 活動係數</th><td data-label="做法">低活動 ×0.9</td><td data-label="例子（4 公斤成貓）">約 180 大卡</td><td data-label="備註">英短多屬此類</td></tr><tr><th>3. 減重</th><td data-label="做法">再減 10–20%</td><td data-label="例子（4 公斤成貓）">約 150–160 大卡</td><td data-label="備註">需獸醫評估</td></tr><tr><th>換算</th><td data-label="做法">依包裝熱量換克數</td><td data-label="例子（4 公斤成貓）">—</td><td data-label="備註">濕食含水量高</td></tr></tbody></table><p class="cmp-note">數字是起點，不是答案。<strong>每兩週依體重修正</strong>。</p></div>
 <h2>二、餵食節奏與方式</h2>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-diet-care-2.webp" alt="英短給人的第一印象就是安靜、穩重，不像部分品種貓過度活潑愛亂跑。大多數英短個性溫和，不會隨便亂攻擊人，適合居家生活，也能和小孩、其他寵物和平共處。｜寵物健康" title="英短給人的第一印象就是安靜、穩重，不像部分品種貓過度活潑愛亂跑。大多數英短個性溫和，不會隨便亂攻擊人，適合居家生活，也能和小孩、其他寵物和平共處。" loading="lazy"><figcaption>英短給人的第一印象就是安靜、穩重，不像部分品種貓過度活潑愛亂跑。大多數英短個性溫和，不會隨便亂攻擊人，適合居家生活，也能和小孩、其他寵物和平共處。</figcaption></figure>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/british-shorthair-diet-care-3.webp" alt="很多人誤解，短毛貓不用梳毛，這是常見錯誤。英短屬於雙層被毛，底毛豐厚，換毛季會大量掉毛。｜寵物健康" title="很多人誤解，短毛貓不用梳毛，這是常見錯誤。英短屬於雙層被毛，底毛豐厚，換毛季會大量掉毛。" loading="lazy"><figcaption>很多人誤解，短毛貓不用梳毛，這是常見錯誤。英短屬於雙層被毛，底毛豐厚，換毛季會大量掉毛。</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>三種餵食方式比較<span>依作息選</span></caption><thead><tr><th>方式</th><th>優點</th><th>缺點</th><th>適合</th></tr></thead><tbody><tr><th>定時定量</th><td class="good">最好控量</td><td>需配合時間</td><td>減重期</td></tr><tr><th>任食</th><td>方便</td><td>易過量</td><td>幼貓、瘦貓</td></tr><tr><th>混合（濕＋乾）</th><td>水分與飽足兼顧</td><td>需精算</td><td>多數成貓</td></tr><tr><th>慢食盤</th><td>延長進食時間</td><td>需適應</td><td>吃太快的貓</td></tr></tbody></table><p class="cmp-note">英短建議<strong>定時定量＋每日至少一餐濕食</strong>。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>三種餵食方式比較<span>依作息選</span></caption><thead><tr><th>方式</th><th>優點</th><th>缺點</th><th>適合</th></tr></thead><tbody><tr><th>定時定量</th><td class="good" data-label="優點">最好控量</td><td data-label="缺點">需配合時間</td><td data-label="適合">減重期</td></tr><tr><th>任食</th><td data-label="優點">方便</td><td data-label="缺點">易過量</td><td data-label="適合">幼貓、瘦貓</td></tr><tr><th>混合（濕＋乾）</th><td data-label="優點">水分與飽足兼顧</td><td data-label="缺點">需精算</td><td data-label="適合">多數成貓</td></tr><tr><th>慢食盤</th><td data-label="優點">延長進食時間</td><td data-label="缺點">需適應</td><td data-label="適合">吃太快的貓</td></tr></tbody></table><p class="cmp-note">英短建議<strong>定時定量＋每日至少一餐濕食</strong>。</p></div>
 <h2>三、體重監控方式</h2>
 <ol>
 <li><strong>每週同一時間量</strong>，記錄在手機。</li>

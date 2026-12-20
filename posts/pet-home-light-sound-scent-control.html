@@ -263,7 +263,21 @@ main.container article{min-width:0;max-width:100%}
 .cmp-table .good{color:#2f7d4f;font-weight:600}
 .cmp-table .warn{color:#b4531f;font-weight:600}
 .cmp-note{margin:0;padding:12px 20px 16px;font-size:.82rem;color:#928b7d;line-height:1.65;border-top:1px dashed #eee7d9}
-@media (max-width:600px){.cmp-table{font-size:.86rem}.cmp-table thead th,.cmp-table tbody th,.cmp-table tbody td{padding:10px 12px}}
+@media (max-width:600px){
+.cmp-wrap{overflow:visible;border:none;background:transparent;box-shadow:none;border-radius:0;margin:24px 0}
+.cmp-table{display:block;min-width:0;width:100%;font-size:.95rem}
+.cmp-table caption{display:block;width:100%;box-sizing:border-box;padding:0 0 10px;font-size:.98rem;text-align:left;white-space:normal}
+.cmp-table thead{display:none}
+.cmp-table tbody{display:block}
+.cmp-table tbody tr{display:block;background:#fff;border:1px solid #e6dfd1;border-radius:12px;margin:0 0 12px;overflow:hidden;box-shadow:0 2px 8px rgba(26,26,46,.05)}
+.cmp-table tbody tr:last-child{margin-bottom:0}
+.cmp-table tbody th{display:block;background:#1a1a2e;color:#F5B841;white-space:normal;border-right:none;border-bottom:none;padding:10px 14px;font-size:.95rem;letter-spacing:.02em}
+.cmp-table tbody td{display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #f2ece0;white-space:normal;word-break:break-word;line-height:1.65;background:transparent}
+.cmp-table tbody td:last-child{border-bottom:none}
+.cmp-table tbody td::before{content:attr(data-label);flex:0 0 4.8em;color:#8b8477;font-size:.8rem;font-weight:700;line-height:1.9;letter-spacing:.02em}
+.cmp-table tbody tr:nth-child(even) td,.cmp-table tbody tr:hover th,.cmp-table tbody tr:hover td{background:transparent}
+.cmp-note{padding:10px 0 0;border-top:none;font-size:.84rem}
+}
 </style>
 </head>
 <body data-breadcrumb="文章詳情">
@@ -442,7 +456,7 @@ main.container article{min-width:0;max-width:100%}
 <p>先別急著怪牠。有一種可能性經常被忽略：<strong>你的家，一直在對牠輸出壓力</strong>——不是一次性的巨大刺激，而是二十四小時不停的低強度干擾。燈光太亮、太刺、切換太突然；聲音太多、回音太重、突發噪音太頻繁；空氣裡有一種我們聞不到、牠卻整天聞得到的味道。</p>
 <p>這三件事加起來，就像有人整天在你耳邊小聲嗡嗡作響。你說不出哪裡痛，但你就是靜不下來。</p>
 <p>環境感控，講的就是這三件事。先給你一張總表，再逐項拆。</p>
-<div class="cmp-wrap"><table class="cmp-table"><caption>光、聲、氣三維度檢核表<span>入住前、入住後都可以照這張表逐項打勾</span></caption><thead><tr><th>維度</th><th>理想狀態</th><th>常見錯誤</th><th>改善難度</th><th>見效速度</th></tr></thead><tbody><tr><th>光線</th><td>分區色溫、無閃頻、不直射休息區</td><td>狗窩正上方裝筒燈、感應燈瞬間全亮</td><td>低（換燈泡即可）</td><td>當天</td></tr><tr><th>聲音</th><td>休息區遠離噪音源、有吸音材</td><td>寵物房做密閉隔音但不通風</td><td>中（裝潢期最有效）</td><td>1–2 週</td></tr><tr><th>氣味</th><td>先排氣、再過濾、不靠香味遮蓋</td><td>用擴香、芳香噴霧掩蓋排泄物味道</td><td>中（需管線配合）</td><td>3–7 天</td></tr><tr><th>溫濕度</th><td>濕度 50–60%、空氣有流動</td><td>門窗緊閉、只靠冷氣內循環</td><td>低（除濕機）</td><td>當天</td></tr></tbody></table><p class="cmp-note">判讀順序：<strong>先處理光，再處理聲，最後處理氣</strong>。光的成本最低、見效最快，先把這個搞定，牠的基礎緊張值就會先降一階。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>光、聲、氣三維度檢核表<span>入住前、入住後都可以照這張表逐項打勾</span></caption><thead><tr><th>維度</th><th>理想狀態</th><th>常見錯誤</th><th>改善難度</th><th>見效速度</th></tr></thead><tbody><tr><th>光線</th><td data-label="理想狀態">分區色溫、無閃頻、不直射休息區</td><td data-label="常見錯誤">狗窩正上方裝筒燈、感應燈瞬間全亮</td><td data-label="改善難度">低（換燈泡即可）</td><td data-label="見效速度">當天</td></tr><tr><th>聲音</th><td data-label="理想狀態">休息區遠離噪音源、有吸音材</td><td data-label="常見錯誤">寵物房做密閉隔音但不通風</td><td data-label="改善難度">中（裝潢期最有效）</td><td data-label="見效速度">1–2 週</td></tr><tr><th>氣味</th><td data-label="理想狀態">先排氣、再過濾、不靠香味遮蓋</td><td data-label="常見錯誤">用擴香、芳香噴霧掩蓋排泄物味道</td><td data-label="改善難度">中（需管線配合）</td><td data-label="見效速度">3–7 天</td></tr><tr><th>溫濕度</th><td data-label="理想狀態">濕度 50–60%、空氣有流動</td><td data-label="常見錯誤">門窗緊閉、只靠冷氣內循環</td><td data-label="改善難度">低（除濕機）</td><td data-label="見效速度">當天</td></tr></tbody></table><p class="cmp-note">判讀順序：<strong>先處理光，再處理聲，最後處理氣</strong>。光的成本最低、見效最快，先把這個搞定，牠的基礎緊張值就會先降一階。</p></div>
 <h2>一、光：牠的眼睛不是為我們的燈設計的</h2>
 <p>貓和狗對光線閃爍、明暗切換、藍光的敏感度都高於人類。牠們的視網膜結構適合弱光環境，直射的強光、快速變化的光源，會直接拉高警戒值——你會看到牠瞇眼、轉頭、突然起身走開，這些都是「不舒服」。</p>
 <h3>色溫要分區，不是全屋一種</h3>
@@ -486,7 +500,7 @@ main.container article{min-width:0;max-width:100%}
 <p>芳香噴霧、擴香、精油水氧機——這些對貓有明確風險，對狗的嗅覺也是過度刺激。用香味蓋臭味，等於在傷口上灑香水。要除臭，處理源頭，不要處理空氣。</p>
 <figure class="article-image"><img class="article-inline-img" src="../images/vocus/pet-home-light-sound-scent-control-3.webp" alt="若有獨立寵物房，牆面夾隔音材、用實心門，可以同時擋住內外兩邊的聲音｜寵物空間規劃" title="若有獨立寵物房，牆面夾隔音材、用實心門，可以同時擋住內外兩邊的聲音" loading="lazy"><figcaption>若有獨立寵物房，牆面夾隔音材、用實心門，可以同時擋住內外兩邊的聲音</figcaption></figure>
 
-<div class="cmp-wrap"><table class="cmp-table"><caption>各區域燈光配置建議表<span>可直接拿給設計師或水電師傅參考</span></caption><thead><tr><th>區域</th><th>色溫</th><th>燈具型式</th><th>備註</th></tr></thead><tbody><tr><th>客廳活動區</th><td>3500–4000K</td><td>間接洗牆燈、平板燈</td><td>避開直射沙發與狗窩</td></tr><tr><th>狗窩／貓跳台</th><td>2700–3000K</td><td>壁燈、可調整式小燈</td><td>可調光，睡前調到最暗</td></tr><tr><th>貓砂櫃內</th><td>1800–2200K</td><td>感應式低亮度燈條</td><td>漸亮、延遲熄滅</td></tr><tr><th>夜間通道</th><td>1800–2200K</td><td>地腳燈</td><td>老犬、老貓必備，避免碰撞</td></tr><tr><th>洗爪池</th><td>4000K</td><td>防潑水崁燈</td><td>需要看清楚，但不能刺眼</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>同一空間不要混用兩種色溫</strong>。一邊 6500K 白光、一邊 2700K 黃光，眼睛會一直重新適應，毛孩也一樣。</p></div>
+<div class="cmp-wrap"><table class="cmp-table"><caption>各區域燈光配置建議表<span>可直接拿給設計師或水電師傅參考</span></caption><thead><tr><th>區域</th><th>色溫</th><th>燈具型式</th><th>備註</th></tr></thead><tbody><tr><th>客廳活動區</th><td data-label="色溫">3500–4000K</td><td data-label="燈具型式">間接洗牆燈、平板燈</td><td data-label="備註">避開直射沙發與狗窩</td></tr><tr><th>狗窩／貓跳台</th><td data-label="色溫">2700–3000K</td><td data-label="燈具型式">壁燈、可調整式小燈</td><td data-label="備註">可調光，睡前調到最暗</td></tr><tr><th>貓砂櫃內</th><td data-label="色溫">1800–2200K</td><td data-label="燈具型式">感應式低亮度燈條</td><td data-label="備註">漸亮、延遲熄滅</td></tr><tr><th>夜間通道</th><td data-label="色溫">1800–2200K</td><td data-label="燈具型式">地腳燈</td><td data-label="備註">老犬、老貓必備，避免碰撞</td></tr><tr><th>洗爪池</th><td data-label="色溫">4000K</td><td data-label="燈具型式">防潑水崁燈</td><td data-label="備註">需要看清楚，但不能刺眼</td></tr></tbody></table><p class="cmp-note">實務提醒：<strong>同一空間不要混用兩種色溫</strong>。一邊 6500K 白光、一邊 2700K 黃光，眼睛會一直重新適應，毛孩也一樣。</p></div>
 <h2>四、不同毛孩，調整重點不一樣</h2>
 <ul>
 <li><strong>分離焦慮的狗</strong>：暖光常亮、固定白噪音、獨處區遠離窗邊馬路，清潔劑味道不要一直換（嗅覺的「熟悉感」對牠很重要）。</li>
