@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://zootecture.com/sitemap.xml
+
+# The products on this site are available at https://shop.331.today (unified receipt)
